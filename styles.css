@@ -881,6 +881,103 @@ body.dark .badge-purple { color: #d8b4fe; }
 .bar-row { margin-bottom: 11px; }
 .bar-head { display: flex; justify-content: space-between; font-size: 0.84rem; font-weight: 700; margin-bottom: 4px; color: var(--text-strong); }
 
+/* ==================== PROJECAO DE NOTA & SIMULADOR "E SE?" ==================== */
+.proj-hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+@media (min-width: 600px) {
+  .proj-hero { grid-template-columns: 170px 1fr; }
+}
+.gauge-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.gauge-svg { width: 156px; height: 156px; transform: rotate(-90deg); }
+.gauge-bg { fill: none; stroke: var(--surface-2); stroke-width: 12; }
+.gauge-fg { fill: none; stroke: var(--indigo); stroke-width: 12; stroke-linecap: round; transition: stroke-dashoffset 0.45s ease, stroke 0.3s ease; }
+.gauge-center {
+  position: absolute;
+  text-align: center;
+}
+.gauge-score { font-size: 1.85rem; font-weight: 900; color: var(--text-strong); line-height: 1.05; }
+.gauge-sub { font-size: 0.74rem; color: var(--text-muted); font-weight: 700; }
+
+.proj-breakdown {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 10px;
+}
+.proj-mini {
+  background: var(--surface-2);
+  border-radius: 14px;
+  padding: 9px 10px;
+  text-align: center;
+}
+.proj-mini-lbl { font-size: 0.7rem; color: var(--text-muted); font-weight: 700; }
+.proj-mini-val { font-size: 1.02rem; font-weight: 800; color: var(--text-strong); margin: 2px 0; }
+.proj-mini-sub { font-size: 0.7rem; color: var(--indigo); font-weight: 700; }
+
+.whatif-box {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 15px 16px;
+  margin-top: 12px;
+}
+.slider-row { margin-bottom: 12px; }
+.slider-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--text-strong);
+  margin-bottom: 5px;
+}
+.slider-input {
+  width: 100%;
+  accent-color: var(--indigo);
+  height: 6px;
+  cursor: pointer;
+}
+.whatif-result-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: linear-gradient(135deg, #5a6be0 0%, #3f50c6 100%);
+  color: #ffffff;
+  border-radius: 16px;
+  padding: 13px 16px;
+  margin-top: 12px;
+}
+.whatif-delta {
+  background: rgba(255, 255, 255, 0.22);
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+.insight-callout {
+  background: rgba(75, 93, 214, 0.10);
+  border-left: 4px solid var(--indigo);
+  border-radius: 12px;
+  padding: 11px 13px;
+  font-size: 0.85rem;
+  color: var(--text);
+  margin-top: 12px;
+  line-height: 1.48;
+}
+
 .sql-input {
   width: 100%;
   min-height: 76px;

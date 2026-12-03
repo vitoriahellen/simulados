@@ -134,10 +134,10 @@
 
       <!-- KPIs Compactos -->
       <div class="kpi-grid">
-        <div class="kpi">
-          <div class="kpi-label">Para Revisar</div>
-          <div id="kpiDue" class="kpi-value" style="color:var(--indigo);">300</div>
-          <div class="kpi-sub">Fila Anki ativa</div>
+        <div class="kpi" id="kpiProjShortcut" style="cursor:pointer;" title="Abrir Projeção de Nota e Simulador E se?">
+          <div class="kpi-label">Nota Projetada</div>
+          <div id="kpiProjScore" class="kpi-value" style="color:var(--indigo);">0,00</div>
+          <div id="kpiProjSub" class="kpi-sub">Meta: 8,40+ / 10 →</div>
         </div>
         <div class="kpi">
           <div class="kpi-label">Acerto Global</div>
@@ -147,7 +147,7 @@
         <div class="kpi">
           <div class="kpi-label">Dominadas</div>
           <div id="kpiMastered" class="kpi-value">0 / 300</div>
-          <div class="kpi-sub">Fixadas</div>
+          <div id="kpiDueSubHome" class="kpi-sub">300 para revisar</div>
         </div>
         <div class="kpi">
           <div class="kpi-label">Críticas</div>
@@ -210,6 +210,103 @@
 
     <!-- ==================== VIEW 3: RELATÓRIOS & FALHAS ==================== -->
     <section id="view-reports" class="view">
+      <!-- PROJEÇÃO DE NOTA REAL DE LIMEIRA + SIMULADOR "E SE?" -->
+      <div class="panel" style="border-left: 4px solid var(--indigo);">
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; margin-bottom:12px;">
+          <div>
+            <h2 style="margin:0;">🎯 Projeção de Nota Real — Limeira 01/2026</h2>
+            <p class="muted" style="margin:2px 0 0 0;">Fórmula oficial do edital: <strong>10 Port (2,0 pts) + 10 Mat/RL (2,0 pts) + 30 TI (6,0 pts)</strong> = 10,00 pts (corte: 5,00).</p>
+          </div>
+          <span id="projTierBadge" class="badge badge-indigo">Aguardando dados</span>
+        </div>
+
+        <div class="proj-hero">
+          <div class="gauge-wrap">
+            <svg class="gauge-svg" viewBox="0 0 140 140">
+              <circle class="gauge-bg" cx="70" cy="70" r="58"></circle>
+              <circle id="projGaugeRing" class="gauge-fg" cx="70" cy="70" r="58" stroke-dasharray="364.42" stroke-dashoffset="364.42"></circle>
+            </svg>
+            <div class="gauge-center">
+              <div id="projScoreBig" class="gauge-score">0,00</div>
+              <div id="projHitsSmall" class="gauge-sub">0,0 / 50 acertos</div>
+            </div>
+          </div>
+
+          <div>
+            <div id="projNarrative" style="font-size:0.9rem; font-weight:600; color:var(--text-strong);">
+              Responda cartas das 3 matérias para calibrar sua nota real projetada!
+            </div>
+            <div class="proj-breakdown">
+              <div class="proj-mini">
+                <div class="proj-mini-lbl">Português (20%)</div>
+                <div id="projPtsPort" class="proj-mini-val">0,00</div>
+                <div id="projPctPort" class="proj-mini-sub">de 2,00 pts</div>
+              </div>
+              <div class="proj-mini">
+                <div class="proj-mini-lbl">Mat/RL (20%)</div>
+                <div id="projPtsMat" class="proj-mini-val">0,00</div>
+                <div id="projPctMat" class="proj-mini-sub">de 2,00 pts</div>
+              </div>
+              <div class="proj-mini">
+                <div class="proj-mini-lbl">TI Espec. (60%)</div>
+                <div id="projPtsTI" class="proj-mini-val">0,00</div>
+                <div id="projPctTI" class="proj-mini-sub">de 6,00 pts</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SIMULADOR INTERATIVO "E SE?" -->
+        <div class="whatif-box">
+          <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; margin-bottom:10px;">
+            <strong style="font-size:0.92rem; color:var(--text-strong);">🎛️ Simulador "E se?" — Teste cenários até 13/12</strong>
+            <button id="btnResetWhatIf" class="btn btn-surface btn-sm">↺ Voltar aos meus dados reais</button>
+          </div>
+
+          <div class="slider-row">
+            <div class="slider-head">
+              <span>📘 Se meu Português chegar em:</span>
+              <span id="lblSimPort" style="color:var(--indigo);">0% (0,00 pts)</span>
+            </div>
+            <input id="simSliderPort" class="slider-input" type="range" min="0" max="100" step="1" value="0" />
+          </div>
+
+          <div class="slider-row">
+            <div class="slider-head">
+              <span>📐 Se Matemática/RL chegar em:</span>
+              <span id="lblSimMat" style="color:var(--indigo);">0% (0,00 pts)</span>
+            </div>
+            <input id="simSliderMat" class="slider-input" type="range" min="0" max="100" step="1" value="0" />
+          </div>
+
+          <div class="slider-row">
+            <div class="slider-head">
+              <span>💻 Se Conhecimentos Específicos (TI) chegar em:</span>
+              <span id="lblSimTI" style="color:var(--indigo);">0% (0,00 pts)</span>
+            </div>
+            <input id="simSliderTI" class="slider-input" type="range" min="0" max="100" step="1" value="0" />
+          </div>
+
+          <div class="chip-row" id="titleBonusChips" style="margin-bottom:4px;">
+            <button class="chip active" data-bonus="0">Sem Títulos (+0,0)</button>
+            <button class="chip" data-bonus="0.2">Especialização (+0,2)</button>
+            <button class="chip" data-bonus="0.3">Mestrado (+0,3)</button>
+            <button class="chip" data-bonus="0.5">Doutorado (+0,5)</button>
+          </div>
+
+          <div class="whatif-result-bar">
+            <div>
+              <div style="font-size:0.74rem; opacity:0.86; text-transform:uppercase; font-weight:700;">Nota Simulada (Objetiva + Títulos)</div>
+              <div id="whatIfScoreText" style="font-size:1.35rem; font-weight:900;">0,00 / 10,00</div>
+              <div id="whatIfSubText" style="font-size:0.78rem; opacity:0.9;">0,0 acertos de 50 • Abaixo do corte mínimo (5,00)</div>
+            </div>
+            <div id="whatIfDeltaBadge" class="whatif-delta">+0,00 pt</div>
+          </div>
+
+          <div id="whatIfInsight" class="insight-callout"></div>
+        </div>
+      </div>
+
       <div class="panel" style="border-left: 4px solid var(--danger);">
         <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-bottom:10px;">
           <div>

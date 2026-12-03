@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ankiti-limeira-2026-v4';
+const CACHE_NAME = 'ankiti-limeira-2026-v5';
 const STATIC_ASSETS = [
   './',
   './index.html',

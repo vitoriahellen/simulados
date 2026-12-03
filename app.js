@@ -14,6 +14,8 @@ const state = {
   filterType: 'all', // all | mcq | yesno | open
   filterLevel: 'all',
   filterSim: 'all',
+  titleBonus: 0,
+  lastRealProjection: null,
   localServerSync: false,
   lastSavedAt: null,
   deferredInstallPrompt: null,
@@ -364,10 +366,15 @@ function refreshDashboard() {
   const critical = stats.critical || 0;
   const due = dueRow ? dueRow.cnt : totalQ;
 
-  $('kpiDue').textContent = due;
+  const proj = computeRealProjection();
+  $('kpiProjScore').textContent = proj.totalScore.toFixed(2).replace('.', ',');
+  $('kpiProjSub').textContent = proj.totalAttempts > 0
+    ? `${proj.estHits.toFixed(1)}/50 • Ver simulador →`
+    : 'Meta: 8,40+ / 10 →';
   $('kpiAcc').textContent = `${acc}%`;
   $('kpiAccSub').textContent = `${att} tentativa(s)`;
   $('kpiMastered').textContent = `${mastered} / ${totalQ}`;
+  $('kpiDueSubHome').textContent = `${due} para revisar`;
   $('kpiCritical').textContent = critical;
 
   // Featured white continue card
@@ -1018,8 +1025,148 @@ function finishSession() {
   refreshAllViews();
 }
 
+// -------------------- Limeira Real Score Projection & "What-If" Simulator --------------------
+function computeRealProjection() {
+  const discs = sqlAll(`SELECT * FROM v_discipline_summary`);
+  const dMap = new Map(discs.map((d) => [d.discipline, d]));
+
+  const pRow = dMap.get('Língua Portuguesa') || { accuracy_pct: 0, total_attempts: 0 };
+  const mRow = dMap.get('Matemática e Raciocínio Lógico') || { accuracy_pct: 0, total_attempts: 0 };
+  const tRow = dMap.get('Conhecimentos Específicos') || { accuracy_pct: 0, total_attempts: 0 };
+
+  const portPct = pRow.total_attempts > 0 ? Number(pRow.accuracy_pct || 0) : 0;
+  const matPct = mRow.total_attempts > 0 ? Number(mRow.accuracy_pct || 0) : 0;
+  const tiPct = tRow.total_attempts > 0 ? Number(tRow.accuracy_pct || 0) : 0;
+
+  const portPts = (portPct / 100) * 2.0;
+  const matPts = (matPct / 100) * 2.0;
+  const tiPts = (tiPct / 100) * 6.0;
+  const totalScore = portPts + matPts + tiPts;
+  const estHits = totalScore / 0.2;
+  const totalAttempts = (pRow.total_attempts || 0) + (mRow.total_attempts || 0) + (tRow.total_attempts || 0);
+
+  return {
+    portPct, matPct, tiPct,
+    portAtt: pRow.total_attempts || 0,
+    matAtt: mRow.total_attempts || 0,
+    tiAtt: tRow.total_attempts || 0,
+    portPts, matPts, tiPts,
+    totalScore, estHits, totalAttempts
+  };
+}
+
+function classifyLimeiraTier(score) {
+  if (score >= 8.4) return { label: '🟢 Zona da 1ª Vaga (Top AVANÇASP!)', cls: 'badge-green', color: '#22c55e' };
+  if (score >= 7.0) return { label: '🔵 Competitiva (Cadastro Reserva Forte)', cls: 'badge-indigo', color: '#4b5dd6' };
+  if (score >= 5.0) return { label: '🟡 Habilitada (precisa acelerar p/ vaga)', cls: 'badge-amber', color: '#f59e0b' };
+  return { label: '🔴 Abaixo do corte mínimo (5,00)', cls: 'badge-red', color: '#ef4444' };
+}
+
+function renderScoreProjectionPanel() {
+  const proj = computeRealProjection();
+  state.lastRealProjection = proj;
+
+  const fmt = (n) => n.toFixed(2).replace('.', ',');
+  const tier = classifyLimeiraTier(proj.totalScore);
+
+  // Gauge ring (circumference = 2 * pi * 58 = 364.42)
+  const C = 364.42;
+  const ratio = Math.max(0, Math.min(1, proj.totalScore / 10));
+  const ring = $('projGaugeRing');
+  ring.style.strokeDashoffset = (C * (1 - ratio)).toFixed(1);
+  ring.style.stroke = proj.totalAttempts > 0 ? tier.color : '#94a3b8';
+
+  $('projScoreBig').textContent = fmt(proj.totalScore);
+  $('projHitsSmall').textContent = `${proj.estHits.toFixed(1).replace('.', ',')} / 50 acertos`;
+
+  const badge = $('projTierBadge');
+  badge.className = `badge ${proj.totalAttempts > 0 ? tier.cls : 'badge-indigo'}`;
+  badge.textContent = proj.totalAttempts > 0 ? tier.label : 'Responda cartas p/ calibrar';
+
+  $('projPtsPort').textContent = fmt(proj.portPts);
+  $('projPctPort').textContent = proj.portAtt > 0 ? `${Math.round(proj.portPct)}% (${proj.portAtt}t)` : 'Sem dados ainda';
+  $('projPtsMat').textContent = fmt(proj.matPts);
+  $('projPctMat').textContent = proj.matAtt > 0 ? `${Math.round(proj.matPct)}% (${proj.matAtt}t)` : 'Sem dados ainda';
+  $('projPtsTI').textContent = fmt(proj.tiPts);
+  $('projPctTI').textContent = proj.tiAtt > 0 ? `${Math.round(proj.tiPct)}% (${proj.tiAtt}t)` : 'Sem dados ainda';
+
+  if (proj.totalAttempts === 0) {
+    $('projNarrative').innerHTML = `Responda algumas cartas das 3 matérias para calibrar sua projeção real — ou já brinque no <strong>Simulador "E se?"</strong> abaixo para planejar sua meta até 13/12!`;
+  } else {
+    const missing = [];
+    if (proj.portAtt === 0) missing.push('Português');
+    if (proj.matAtt === 0) missing.push('Matemática/RL');
+    if (proj.tiAtt === 0) missing.push('TI Específicos');
+    const missingNote = missing.length
+      ? ` <span style="color:var(--warning);">(Falta calibrar: ${missing.join(', ')})</span>`
+      : '';
+    const gapToTop = Math.max(0, 8.4 - proj.totalScore);
+    $('projNarrative').innerHTML = gapToTop > 0
+      ? `Com seu aproveitamento atual, sua nota estimada é <strong>${fmt(proj.totalScore)} / 10,00</strong>. Faltam <strong>+${fmt(gapToTop)} pts</strong> (~${Math.ceil(gapToTop / 0.2)} acertos) para atingir a zona competitiva de <strong>8,40+</strong>.${missingNote}`
+      : `Excelente! Sua projeção atual (<strong>${fmt(proj.totalScore)} / 10,00</strong>) já está na <strong>zona de disputa pela 1ª vaga</strong> da AVANÇASP!${missingNote}`;
+  }
+
+  syncWhatIfSlidersToReal();
+}
+
+function syncWhatIfSlidersToReal() {
+  const proj = state.lastRealProjection || computeRealProjection();
+  // If user has 0 attempts in all subjects, prefill a helpful example (Port 60%, Mat 70%, TI 85%)
+  const hasAny = proj.totalAttempts > 0;
+  $('simSliderPort').value = hasAny ? Math.round(proj.portPct) : 60;
+  $('simSliderMat').value = hasAny ? Math.round(proj.matPct) : 70;
+  $('simSliderTI').value = hasAny ? Math.round(proj.tiPct) : 85;
+  updateWhatIfSimulation();
+}
+
+function updateWhatIfSimulation() {
+  const proj = state.lastRealProjection || computeRealProjection();
+  const fmt = (n) => n.toFixed(2).replace('.', ',');
+
+  const p = Number($('simSliderPort').value);
+  const m = Number($('simSliderMat').value);
+  const t = Number($('simSliderTI').value);
+
+  const pPts = (p / 100) * 2.0;
+  const mPts = (m / 100) * 2.0;
+  const tPts = (t / 100) * 6.0;
+  const objScore = pPts + mPts + tPts;
+  const finalScore = objScore + (state.titleBonus || 0);
+  const estHits = objScore / 0.2;
+
+  $('lblSimPort').textContent = `${p}% (${fmt(pPts)} / 2,00 pts)`;
+  $('lblSimMat').textContent = `${m}% (${fmt(mPts)} / 2,00 pts)`;
+  $('lblSimTI').textContent = `${t}% (${fmt(tPts)} / 6,00 pts)`;
+
+  const tier = classifyLimeiraTier(objScore);
+  const maxLabel = state.titleBonus > 0 ? '10,50' : '10,00';
+  $('whatIfScoreText').textContent = `${fmt(finalScore)} / ${maxLabel}${state.titleBonus > 0 ? ` (Obj: ${fmt(objScore)} + Tít: ${fmt(state.titleBonus)})` : ''}`;
+  $('whatIfSubText').textContent = `${estHits.toFixed(1).replace('.', ',')} de 50 acertos • ${tier.label}`;
+
+  const delta = objScore - proj.totalScore;
+  const sign = delta >= 0 ? '+' : '';
+  $('whatIfDeltaBadge').textContent = proj.totalAttempts > 0
+    ? `${sign}${fmt(delta)} pt vs real`
+    : `Cenário simulado`;
+
+  // Smart ROI insight based on edital weights + SQLite weak topics
+  const weakTop = sqlAll(`SELECT category, discipline, accuracy_pct FROM v_weak_topics LIMIT 2`);
+  const gainTI = ((Math.min(100, proj.tiPct + 10) - proj.tiPct) / 100) * 6.0;
+  const gainPort = ((Math.min(100, proj.portPct + 20) - proj.portPct) / 100) * 2.0;
+
+  let insight = `<strong>💡 Onde está o maior ganho de nota na prova de Limeira:</strong> `;
+  if (weakTop.length) {
+    const nomes = weakTop.map((w) => `<strong>${escapeHtml(w.category)}</strong> (${w.accuracy_pct}%)`).join(' e ');
+    insight += `Seus pontos mais urgentes hoje são ${nomes}. `;
+  }
+  insight += `Lembre-se do peso do edital: subir <strong>+10% em TI</strong> rende até <strong>+${fmt(gainTI)} pt</strong> (3× mais impacto por % que Português/Mat!), enquanto subir <strong>+20% em Português</strong> soma <strong>+${fmt(gainPort)} pt</strong> (2 questões extras decisivas no desempate!).`;
+
+  $('whatIfInsight').innerHTML = insight;
+}
+
 // -------------------- Reports (Pure SQLite Views) --------------------
 function refreshReports() {
+  renderScoreProjectionPanel();
   const weakTopics = sqlAll(`SELECT * FROM v_weak_topics LIMIT 10`);
   if (!weakTopics.length) {
     $('reportPriorityList').innerHTML = `<p class="muted">Responda algumas cartas primeiro para o SQLite calcular seu ranking de falhas!</p>`;
@@ -1317,6 +1464,21 @@ function bindEvents() {
   $('btnStartMock').addEventListener('click', () => startAnkiSession('mock'));
   $('btnStartFiltered').addEventListener('click', () => startAnkiSession('anki'));
   $('btnOpenReportsFromHome').addEventListener('click', () => switchView('reports'));
+  $('kpiProjShortcut').addEventListener('click', () => switchView('reports'));
+
+  // What-if simulator sliders & title bonus chips
+  ['simSliderPort', 'simSliderMat', 'simSliderTI'].forEach((id) => {
+    $(id).addEventListener('input', updateWhatIfSimulation);
+  });
+  $('btnResetWhatIf').addEventListener('click', syncWhatIfSlidersToReal);
+  document.querySelectorAll('#titleBonusChips .chip').forEach((chip) => {
+    chip.addEventListener('click', () => {
+      document.querySelectorAll('#titleBonusChips .chip').forEach((c) => c.classList.remove('active'));
+      chip.classList.add('active');
+      state.titleBonus = Number(chip.dataset.bonus || 0);
+      updateWhatIfSimulation();
+    });
+  });
 
   document.querySelectorAll('#typeChips .chip').forEach((chip) => {
     chip.addEventListener('click', () => {
