@@ -1,13 +1,13 @@
 {
-  "name": "AnkiTI Limeira 2026 — Simulados AVANÇASP",
-  "short_name": "AnkiTI 2026",
-  "description": "PWA interativo de flashcards estilo Anki com 150 questões comentadas da AVANÇASP, SQLite integrado e relatórios automáticos de falhas para Analista de Sistemas (Limeira 01/2026).",
+  "name": "AnkiTI Limeira 2026 — Flashcards AVANÇASP",
+  "short_name": "AnkiTI",
+  "description": "PWA interativo estilo Anki com 300 cartas (Múltipla Escolha, Sim ou Não e Perguntas Abertas), banco SQLite real e relatórios automáticos de falhas.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#0b1120",
-  "theme_color": "#0f172a",
+  "background_color": "#eef3fc",
+  "theme_color": "#4b5dd6",
   "lang": "pt-BR",
   "categories": ["education", "productivity"],
   "icons": [

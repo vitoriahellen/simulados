@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>AnkiTI Limeira 2026 — Simulados Interativos AVANÇASP</title>
-  <meta name="description" content="PWA de Flashcards estilo Anki com 150 questões comentadas da AVANÇASP, banco SQLite real e relatórios automáticos de falhas para Analista de Sistemas (Limeira 01/2026)." />
-  <meta name="theme-color" content="#0f172a" />
+  <title>AnkiTI Limeira — Flashcards AVANÇASP (300 Cartas)</title>
+  <meta name="description" content="PWA interativo estilo Anki com 300 cartas (Múltipla Escolha, Sim ou Não e Perguntas Abertas), banco SQLite real e relatórios automáticos de falhas para Analista de Sistemas (Limeira 01/2026)." />
+  <meta name="theme-color" content="#4b5dd6" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="apple-mobile-web-app-title" content="AnkiTI 2026" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="AnkiTI" />
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/png" href="./assets/icons/icon-192.png" />
   <link rel="apple-touch-icon" href="./assets/icons/icon-192.png" />
@@ -18,164 +18,191 @@
   <header class="topbar">
     <div class="brand">
       <img src="./assets/icons/icon-192.png" alt="AnkiTI" />
-      <div>
-        AnkiTI Limeira 2026
-        <small>AVANÇASP • 240 Cartas (150 MCQ + 90 Abertas)</small>
-      </div>
+      <span><b>Anki</b>TI <small>Limeira 2026 • 300 Cartas</small></span>
     </div>
 
     <nav class="desktop-nav" aria-label="Navegação principal">
       <button class="nav-pill active" data-view="home">Início</button>
-      <button class="nav-pill" data-view="study">Estudar (Anki)</button>
-      <button class="nav-pill" data-view="reports">Relatórios &amp; Falhas</button>
-      <button class="nav-pill" data-view="database">Banco SQLite</button>
+      <button class="nav-pill" data-view="study">Estudar</button>
+      <button class="nav-pill" data-view="reports">Relatórios</button>
+      <button class="nav-pill" data-view="database">SQLite</button>
     </nav>
 
     <div class="top-actions">
-      <button id="btnInstallTop" class="icon-btn install-btn hidden">📲 Instalar App</button>
-      <button id="btnTheme" class="icon-btn" title="Alternar tema claro/escuro">☀️ Tema</button>
+      <button id="btnInstallTop" class="icon-btn install-btn hidden">📲 Instalar</button>
+      <button id="btnTheme" class="icon-btn" title="Alternar tema claro/escuro">🌙</button>
+      <button id="btnQuickPlus" class="circle-action" title="Iniciar Revisão Rápida">+</button>
     </div>
   </header>
 
   <main>
-    <!-- ==================== VIEW 1: INÍCIO / DASHBOARD ==================== -->
+    <!-- ==================== VIEW 1: INÍCIO (SOFT-INDIGO MINIMALIST) ==================== -->
     <section id="view-home" class="view active">
-      <div class="hero">
-        <img class="hero-img" src="./assets/img/hero-banner.jpg" alt="Painel Analista de Sistemas" />
-        <div class="hero-overlay">
-          <div class="hero-top">
-            <span class="badge badge-cyan">🎯 Limeira/SP 01/2026 — Analista de Sistemas</span>
-            <span id="countdownBadge" class="badge badge-amber">⏳ Prova: 13/12/2026 às 09h00</span>
+      <div class="home-top-meta">
+        <span class="badge badge-indigo">🎯 Limeira/SP • Analista de Sistemas</span>
+        <span id="countdownBadge" class="badge badge-amber">⏳ Prova: 13/12 às 09h00</span>
+      </div>
+
+      <!-- Gráfico Semanal em Pílulas (como na referência!) -->
+      <div class="weekly-card">
+        <div class="weekly-head">
+          <h2>Atividade dos Últimos 7 Dias</h2>
+          <span id="weeklySummaryText" class="badge badge-green">0 cartas hoje</span>
+        </div>
+        <div id="weeklyBars" class="weekly-bars"></div>
+      </div>
+
+      <!-- Card Branco de Progresso Contínuo (como "Listen" na referência!) -->
+      <div id="btnStartAnki" class="continue-card">
+        <div id="continueFillBg" class="continue-fill-bg" style="width: 12%;"></div>
+        <div class="continue-info">
+          <div class="continue-title">Continuar Revisão Inteligente</div>
+          <div id="continueSubText" class="continue-sub">Anki SM-2 • 0/300 dominadas • 300 para revisar</div>
+        </div>
+        <div class="continue-arrow">→</div>
+      </div>
+
+      <!-- Decks Principais em Blocos Índigo (como "Toefl" e "Kitchen" na referência!) -->
+      <div class="section-label">Modos de Memorização Rápida</div>
+      <div class="indigo-deck-list two-col">
+        <div id="btnStartPortOpen" class="indigo-deck accent-rose">
+          <img class="indigo-deck-thumb" src="./assets/img/topic-portugues.jpg" alt="" />
+          <div class="indigo-deck-body">
+            <div class="indigo-deck-title">Português Anti-Erro</div>
+            <div class="indigo-deck-meta">Virar cartão • explicação detalhada</div>
           </div>
-          <h1>Flashcards Inteligentes estilo Anki + SQLite</h1>
-          <p>Estude com <strong>150 questões de múltipla escolha</strong> e <strong>90 perguntas abertas (clique no cartão para virar!)</strong>, incluindo um <strong>super reforço de 42 flashcards anti-erro de Português</strong>.</p>
-          <div class="cta-row">
-            <button id="btnStartAnki" class="btn btn-primary">⚡ Revisão Inteligente</button>
-            <button id="btnStartPortOpen" class="btn btn-primary" style="background:linear-gradient(135deg,#9333ea,#db2777);">📘 Reforço Português (42 Abertas)</button>
-            <button id="btnStartOpen" class="btn btn-primary" style="background:linear-gradient(135deg,#4f46e5,#0284c7);">🃏 Todas Abertas (90)</button>
-            <button id="btnStartWeak" class="btn btn-danger">🔥 Minhas Falhas</button>
-            <button id="btnStartMock" class="btn btn-ghost">⏱️ Simulado 50q</button>
+          <span class="indigo-deck-badge">42 cartas</span>
+        </div>
+
+        <div id="btnStartYesNo" class="indigo-deck accent-emerald">
+          <img class="indigo-deck-thumb" src="./assets/img/hero-banner.jpg" alt="" />
+          <div class="indigo-deck-body">
+            <div class="indigo-deck-title">Sim ou Não (✕ / ✓)</div>
+            <div class="indigo-deck-meta">Pegadinhas AVANÇASP rápidas</div>
           </div>
+          <span class="indigo-deck-badge">60 cartas</span>
+        </div>
+
+        <div id="btnStartOpen" class="indigo-deck">
+          <img class="indigo-deck-thumb" src="./assets/img/topic-ti.jpg" alt="" />
+          <div class="indigo-deck-body">
+            <div class="indigo-deck-title">Perguntas Abertas</div>
+            <div class="indigo-deck-meta">Clique no cartão para virar 3D</div>
+          </div>
+          <span class="indigo-deck-badge">90 cartas</span>
+        </div>
+
+        <div id="btnStartWeak" class="indigo-deck accent-coral">
+          <div class="indigo-deck-body">
+            <div class="indigo-deck-title">Treinar Minhas Falhas</div>
+            <div id="weakDeckMeta" class="indigo-deck-meta">Repetição focada nos erros</div>
+          </div>
+          <span id="weakDeckBadge" class="indigo-deck-badge">0 críticas</span>
         </div>
       </div>
 
-      <!-- KPIs -->
+      <!-- Decks por Disciplina -->
+      <div class="section-label">Decks por Matéria do Edital</div>
+      <div class="indigo-deck-list">
+        <div class="indigo-deck deck-card" data-discipline="Conhecimentos Específicos">
+          <img class="indigo-deck-thumb" src="./assets/img/topic-ti.jpg" alt="" />
+          <div class="indigo-deck-body">
+            <div class="indigo-deck-title">Conhecimentos Específicos (TI • 60%)</div>
+            <div id="deckMetaTI" class="indigo-deck-meta">90 Múltipla Escolha • 36 Abertas • 24 Sim/Não</div>
+          </div>
+          <span id="deckBadgeTI" class="indigo-deck-badge">150 total</span>
+        </div>
+
+        <div class="indigo-deck accent-rose deck-card" data-discipline="Língua Portuguesa">
+          <img class="indigo-deck-thumb" src="./assets/img/topic-portugues.jpg" alt="" />
+          <div class="indigo-deck-body">
+            <div class="indigo-deck-title">Língua Portuguesa &amp; Redação (20%)</div>
+            <div id="deckMetaPort" class="indigo-deck-meta">30 Múltipla Escolha • 42 Abertas • 24 Sim/Não</div>
+          </div>
+          <span id="deckBadgePort" class="indigo-deck-badge">96 total</span>
+        </div>
+
+        <div class="indigo-deck accent-teal deck-card" data-discipline="Matemática e Raciocínio Lógico">
+          <img class="indigo-deck-thumb" src="./assets/img/topic-matematica.jpg" alt="" />
+          <div class="indigo-deck-body">
+            <div class="indigo-deck-title">Matemática &amp; Raciocínio Lógico (20%)</div>
+            <div id="deckMetaMat" class="indigo-deck-meta">30 Múltipla Escolha • 12 Abertas • 12 Sim/Não</div>
+          </div>
+          <span id="deckBadgeMat" class="indigo-deck-badge">54 total</span>
+        </div>
+      </div>
+
+      <!-- KPIs Compactos -->
       <div class="kpi-grid">
         <div class="kpi">
-          <div class="kpi-label">Para Revisar Hoje</div>
-          <div id="kpiDue" class="kpi-value" style="color: var(--primary-bright);">210</div>
-          <div id="kpiDueSub" class="kpi-sub">Novas + vencidas</div>
+          <div class="kpi-label">Para Revisar</div>
+          <div id="kpiDue" class="kpi-value" style="color:var(--indigo);">300</div>
+          <div class="kpi-sub">Fila Anki ativa</div>
         </div>
         <div class="kpi">
-          <div class="kpi-label">Taxa de Acerto</div>
-          <div id="kpiAcc" class="kpi-value" style="color: var(--success);">0%</div>
-          <div id="kpiAccSub" class="kpi-sub">0 tentativas gravadas</div>
+          <div class="kpi-label">Acerto Global</div>
+          <div id="kpiAcc" class="kpi-value" style="color:var(--success-dark);">0%</div>
+          <div id="kpiAccSub" class="kpi-sub">0 tentativas</div>
         </div>
         <div class="kpi">
           <div class="kpi-label">Dominadas</div>
-          <div id="kpiMastered" class="kpi-value" style="color: var(--accent);">0 / 210</div>
-          <div class="kpi-sub">Memória consolidada</div>
+          <div id="kpiMastered" class="kpi-value">0 / 300</div>
+          <div class="kpi-sub">Fixadas</div>
         </div>
         <div class="kpi">
-          <div class="kpi-label">Críticas (Repetir!)</div>
-          <div id="kpiCritical" class="kpi-value" style="color: var(--danger);">0</div>
-          <div class="kpi-sub">Com erros ou lapses</div>
+          <div class="kpi-label">Críticas</div>
+          <div id="kpiCritical" class="kpi-value" style="color:var(--danger);">0</div>
+          <div class="kpi-sub">Prioridade alta</div>
         </div>
       </div>
 
-      <!-- Filtro de Formato, Nível e Simulado -->
+      <!-- Filtros Personalizados + Simulado Oficial 50q -->
       <div class="panel">
-        <h2>🎚️ Filtrar por Formato, Nível de Dificuldade &amp; Caderno</h2>
+        <h2>🎚️ Montar Sessão Personalizada</h2>
         <div class="chip-row" id="typeChips">
-          <button class="chip active" data-qtype="all">Todos os Formatos (240)</button>
+          <button class="chip active" data-qtype="all">Todos (300)</button>
           <button class="chip" data-qtype="mcq">📝 Múltipla Escolha (150)</button>
-          <button class="chip" data-qtype="open">🃏 Perguntas Abertas — Virar Cartão (90)</button>
+          <button class="chip" data-qtype="yesno">✓✕ Sim ou Não (60)</button>
+          <button class="chip" data-qtype="open">🃏 Abertas (90)</button>
         </div>
         <div class="chip-row" id="levelChips">
-          <button class="chip active" data-level="all">Todos os Níveis (240)</button>
-          <button class="chip" data-level="facil">🟢 Nível Fácil (<span id="cntFacil">0</span>)</button>
-          <button class="chip" data-level="medio">🟡 Nível Médio (<span id="cntMedio">0</span>)</button>
-          <button class="chip" data-level="dificil">🔴 Difícil / Pegadinha (<span id="cntDificil">0</span>)</button>
+          <button class="chip active" data-level="all">Todos os Níveis</button>
+          <button class="chip" data-level="facil">🟢 Fácil (<span id="cntFacil">0</span>)</button>
+          <button class="chip" data-level="medio">🟡 Médio (<span id="cntMedio">0</span>)</button>
+          <button class="chip" data-level="dificil">🔴 Difícil (<span id="cntDificil">0</span>)</button>
         </div>
         <div class="chip-row" id="simChips">
-          <button class="chip active" data-sim="all">Todos os Cadernos</button>
-          <button class="chip" data-sim="1">Simulado 01 (Q001–050)</button>
-          <button class="chip" data-sim="2">Simulado 02 (Q051–100)</button>
-          <button class="chip" data-sim="3">Simulado 03 — Reta Final (Q101–150)</button>
-          <button class="chip" data-sim="0">Deck Aberto (F001–090)</button>
+          <button class="chip active" data-sim="all">Todos Cadernos</button>
+          <button class="chip" data-sim="1">Simulado 01</button>
+          <button class="chip" data-sim="2">Simulado 02</button>
+          <button class="chip" data-sim="3">Simulado 03</button>
         </div>
         <div class="cta-row">
-          <button id="btnStartFiltered" class="btn btn-primary btn-sm">▶ Estudar com estes Filtros</button>
-          <button id="btnOpenReportsFromHome" class="btn btn-surface btn-sm">📊 Ver Diagnóstico do que Estudar</button>
+          <button id="btnStartFiltered" class="btn btn-primary btn-sm">▶ Estudar Filtrado</button>
+          <button id="btnStartMock" class="btn btn-surface btn-sm">⏱️ Simulado 50q (3h00)</button>
+          <button id="btnOpenReportsFromHome" class="btn btn-surface btn-sm">📊 Ver Falhas</button>
         </div>
       </div>
 
-      <!-- Visual Topic Decks -->
-      <div class="deck-grid">
-        <div class="deck-card" data-discipline="Conhecimentos Específicos">
-          <img class="deck-card-img" src="./assets/img/topic-ti.jpg" alt="Conhecimentos Específicos TI" />
-          <div class="deck-card-body">
-            <div>
-              <span class="badge badge-cyan" style="margin-bottom:6px;">60% da Prova • 90 MCQ + 36 Abertas</span>
-              <div class="deck-card-title">Conhecimentos Específicos (TI)</div>
-              <div id="deckMetaTI" class="deck-card-meta">UML, SQL, Redes, Linux/Win, Segurança, LGPD, ITIL/COBIT, Nuvem</div>
-            </div>
-            <div class="progress-bar"><div id="deckProgTI" class="progress-fill" style="width:0%"></div></div>
-          </div>
-        </div>
-
-        <div class="deck-card" data-discipline="Língua Portuguesa">
-          <img class="deck-card-img" src="./assets/img/topic-portugues.jpg" alt="Língua Portuguesa e Redação Oficial" />
-          <div class="deck-card-body">
-            <div>
-              <span class="badge badge-purple" style="margin-bottom:6px;">20% da Prova • 30 MCQ + 42 Abertas</span>
-              <div class="deck-card-title">Língua Portuguesa &amp; Redação Oficial</div>
-              <div id="deckMetaPort" class="deck-card-meta">Interpretação, Sintaxe, Crase, Regência, Figuras e Manual PR</div>
-            </div>
-            <div class="progress-bar"><div id="deckProgPort" class="progress-fill" style="width:0%"></div></div>
-          </div>
-        </div>
-
-        <div class="deck-card" data-discipline="Matemática e Raciocínio Lógico">
-          <img class="deck-card-img" src="./assets/img/topic-matematica.jpg" alt="Matemática e Raciocínio Lógico" />
-          <div class="deck-card-body">
-            <div>
-              <span class="badge badge-green" style="margin-bottom:6px;">20% da Prova • 30 MCQ + 12 Abertas</span>
-              <div class="deck-card-title">Matemática &amp; Raciocínio Lógico</div>
-              <div id="deckMetaMat" class="deck-card-meta">Porcentagem, Regra de 3, Juros, Pitágoras, Lógica e Diagramas</div>
-            </div>
-            <div class="progress-bar"><div id="deckProgMat" class="progress-fill" style="width:0%"></div></div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Alerta Crítico da Prova -->
-      <div class="panel" style="border-left: 4px solid var(--warning);">
-        <h3>📌 Lembretes Críticos — Limeira 01/2026 (AVANÇASP)</h3>
+      <div class="panel" style="border-left: 4px solid var(--indigo);">
         <p class="muted" style="margin:0;">
-          <strong>04/12/2026:</strong> conferir local de prova em <code>www.avancasp.org.br</code> •
-          <strong>13/12/2026 às 09h00:</strong> portões abrem às 08h00 •
-          <strong>Obrigatório:</strong> documento de identidade <strong>FÍSICO</strong> com foto (digital proibido!) + caneta esferográfica <strong>AZUL</strong>.
+          <strong>Lembretes Limeira 01/2026:</strong> Local de prova em <strong>04/12</strong> (<code>avancasp.org.br</code>) • Prova <strong>13/12 às 09h00</strong> • Leve <strong>RG/CNH FÍSICO</strong> (digital proibido!) + <strong>caneta AZUL</strong>.
         </p>
       </div>
     </section>
 
-    <!-- ==================== VIEW 2: ESTUDAR (FLASHCARD ANKI) ==================== -->
+    <!-- ==================== VIEW 2: ESTUDAR (ROYAL INDIGO + WHITE CARD STACK) ==================== -->
     <section id="view-study" class="view">
-      <div class="study-topbar">
-        <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
-          <span id="studyModeBadge" class="badge badge-cyan">⚡ Modo Anki Inteligente</span>
-          <span id="studyQueueInfo" class="muted">Carta 1 de 20</span>
-        </div>
-        <div style="display:flex; align-items:center; gap:8px;">
-          <span id="studyTimer" class="badge badge-amber">⏱️ 00:00</span>
-          <button id="btnFlipMode" class="btn btn-surface btn-sm" title="Virar carta diretamente sem marcar alternativa">🔄 Virar Carta</button>
-          <button id="btnExitStudy" class="btn btn-surface btn-sm">✕ Sair</button>
+      <div class="study-header-clean">
+        <button id="btnExitStudy" class="study-back-btn">← <span id="studyModeBadge">Revisão</span></button>
+        <div class="study-counter">
+          <span id="studyTimer" style="opacity:0.85; font-size:0.82rem;">00:00</span>
+          <span id="studyQueueInfo">1/20</span>
         </div>
       </div>
 
-      <div class="study-progress-wrap">
-        <div class="progress-bar"><div id="studyProgressFill" class="progress-fill" style="width:0%"></div></div>
+      <div class="study-progress-rail">
+        <div id="studyProgressFill" class="fill" style="width: 5%;"></div>
       </div>
 
       <div id="studyStage"></div>
@@ -186,36 +213,35 @@
       <div class="panel" style="border-left: 4px solid var(--danger);">
         <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-bottom:10px;">
           <div>
-            <h2 style="margin:0;">🚨 O que Você Precisa Estudar Principalmente Agora</h2>
-            <p class="muted" style="margin:2px 0 0 0;">Ranking gerado automaticamente via SQL (<code>v_weak_topics</code>) cruzando seus erros, repetições Anki (lapses) e o peso real no edital de Limeira.</p>
+            <h2 style="margin:0;">🚨 O que Você Precisa Estudar Agora</h2>
+            <p class="muted" style="margin:2px 0 0 0;">Calculado via SQL (<code>v_weak_topics</code>): erros × lapses Anki × peso no edital.</p>
           </div>
           <div class="cta-row">
-            <button id="btnTrainTopWeak" class="btn btn-danger btn-sm">🔥 Treinar Pontos Fracos</button>
-            <button id="btnExportReportMd" class="btn btn-surface btn-sm">📄 Baixar Relatório (.md)</button>
+            <button id="btnTrainTopWeak" class="btn btn-danger btn-sm">🔥 Treinar Falhas</button>
+            <button id="btnExportReportMd" class="btn btn-surface btn-sm">📄 Baixar .md</button>
           </div>
         </div>
         <div id="reportPriorityList"></div>
       </div>
 
-      <div class="deck-grid" style="grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));">
-        <div class="panel">
-          <h3>📊 Desempenho por Disciplina</h3>
-          <div id="reportByDiscipline"></div>
-        </div>
-        <div class="panel">
-          <h3>🎚️ Desempenho por Nível de Dificuldade</h3>
-          <div id="reportByDifficulty"></div>
-        </div>
+      <div class="panel">
+        <h3>📊 Desempenho por Disciplina</h3>
+        <div id="reportByDiscipline"></div>
       </div>
 
       <div class="panel">
-        <h3>🗺️ Mapa de Calor dos 25 Subtópicos (Clique para treinar!)</h3>
-        <p class="muted" style="margin:0 0 12px 0;">🟢 ≥ 80% Dominado • 🟡 60–79% Atenção • 🔴 &lt; 60% Crítico • ⚪ Ainda não estudado</p>
+        <h3>🎚️ Desempenho por Nível de Dificuldade</h3>
+        <div id="reportByDifficulty"></div>
+      </div>
+
+      <div class="panel">
+        <h3>🗺️ Mapa de Calor dos Subtópicos (Toque para treinar)</h3>
+        <p class="muted" style="margin:0 0 12px 0;">🟢 ≥ 80% • 🟡 60–79% • 🔴 &lt; 60% • ⚪ Não estudado</p>
         <div id="reportHeatmap" class="heatmap-grid"></div>
       </div>
 
       <div class="panel">
-        <h3>🎯 Questões Mais Erradas / Difíceis (<code>v_critical_questions</code>)</h3>
+        <h3>🎯 Questões Críticas (<code>v_critical_questions</code>)</h3>
         <div id="reportCriticalTable" class="table-wrap"></div>
       </div>
     </section>
@@ -223,31 +249,29 @@
     <!-- ==================== VIEW 4: BANCO SQLITE & SYNC ==================== -->
     <section id="view-database" class="view">
       <div class="panel">
-        <h2>🗄️ Banco de Dados SQLite (<code>db/estudos.sqlite</code>)</h2>
-        <p class="muted" style="margin:0 0 12px 0;">
-          Este app executa <strong>SQLite real (WebAssembly)</strong> direto no seu celular/navegador, persiste offline no dispositivo (IndexedDB) e permite exportar, importar ou enviar o arquivo <code>db/estudos.sqlite</code> diretamente para o seu repositório GitHub!
-        </p>
+        <h2>🗄️ Banco SQLite (<code>db/estudos.sqlite</code>)</h2>
+        <p class="muted" style="margin:0 0 12px 0;">SQLite3 real rodando 100% offline no celular (WebAssembly + IndexedDB), pronto para exportar, importar ou sincronizar com o GitHub.</p>
 
-        <div class="kpi-grid" style="margin-bottom:14px;">
+        <div class="kpi-grid">
           <div class="kpi">
-            <div class="kpi-label">Status SQLite</div>
-            <div id="dbStatusText" class="kpi-value" style="font-size:1.1rem; color:var(--success);">Ativo</div>
-            <div id="dbSyncMode" class="kpi-sub">Offline PWA + IndexedDB</div>
+            <div class="kpi-label">Status</div>
+            <div id="dbStatusText" class="kpi-value" style="font-size:1.05rem; color:var(--success-dark);">Ativo</div>
+            <div id="dbSyncMode" class="kpi-sub">PWA Offline</div>
           </div>
           <div class="kpi">
-            <div class="kpi-label">Tamanho do .sqlite</div>
-            <div id="dbSizeKb" class="kpi-value" style="font-size:1.25rem;">0 KB</div>
-            <div class="kpi-sub">Binário SQLite3 real</div>
+            <div class="kpi-label">Tamanho</div>
+            <div id="dbSizeKb" class="kpi-value" style="font-size:1.2rem;">0 KB</div>
+            <div class="kpi-sub">SQLite3 real</div>
           </div>
           <div class="kpi">
-            <div class="kpi-label">Registros em attempts</div>
-            <div id="dbAttemptsCount" class="kpi-value" style="font-size:1.25rem;">0</div>
-            <div class="kpi-sub">Histórico completo</div>
+            <div class="kpi-label">Tentativas</div>
+            <div id="dbAttemptsCount" class="kpi-value" style="font-size:1.2rem;">0</div>
+            <div class="kpi-sub">Em attempts</div>
           </div>
           <div class="kpi">
-            <div class="kpi-label">Último Salvamento</div>
-            <div id="dbLastSaved" class="kpi-value" style="font-size:1.05rem;">—</div>
-            <div class="kpi-sub">Automático por resposta</div>
+            <div class="kpi-label">Último Salvo</div>
+            <div id="dbLastSaved" class="kpi-value" style="font-size:1rem;">—</div>
+            <div class="kpi-sub">Automático</div>
           </div>
         </div>
 
@@ -257,58 +281,42 @@
             ⬆️ Importar .sqlite
             <input id="inputImportSqlite" type="file" accept=".sqlite,.db" class="hidden" />
           </label>
-          <button id="btnResetDb" class="btn btn-surface btn-sm" style="color:#f87171;">🗑️ Zerar Progresso</button>
+          <button id="btnResetDb" class="btn btn-surface btn-sm" style="color:var(--danger);">🗑️ Zerar</button>
         </div>
       </div>
 
-      <!-- Sincronização Direta com GitHub -->
       <div class="panel">
-        <h3>☁️ Sincronizar <code>db/estudos.sqlite</code> direto no GitHub (Celular ↔ Repositório)</h3>
-        <p class="muted" style="margin:0 0 10px 0;">
-          Opcional: informe um <em>GitHub Personal Access Token (Fine-grained, permissão Contents: Read &amp; Write no repo <code>simulados</code>)</em> — salvo apenas localmente neste aparelho — para commitar o arquivo <code>db/estudos.sqlite</code> direto do celular para o repositório!
-        </p>
+        <h3>☁️ Salvar <code>db/estudos.sqlite</code> direto no GitHub</h3>
         <input id="ghRepo" class="input-field" value="vitoriahellen/simulados" placeholder="usuario/repositorio" />
-        <input id="ghBranch" class="input-field" value="main" placeholder="Branch (ex.: main)" />
-        <input id="ghToken" type="password" class="input-field" placeholder="GitHub Token (ghp_... ou github_pat_...)" />
+        <input id="ghBranch" class="input-field" value="main" placeholder="Branch (main)" />
+        <input id="ghToken" type="password" class="input-field" placeholder="GitHub Token (salvo apenas localmente)" />
         <div class="cta-row">
-          <button id="btnSaveGhCfg" class="btn btn-surface btn-sm">💾 Salvar Config Local</button>
-          <button id="btnPushGithub" class="btn btn-primary btn-sm">☁️ Enviar db/estudos.sqlite ao GitHub</button>
+          <button id="btnSaveGhCfg" class="btn btn-surface btn-sm">💾 Salvar Config</button>
+          <button id="btnPushGithub" class="btn btn-primary btn-sm">☁️ Enviar ao GitHub</button>
           <button id="btnPullGithub" class="btn btn-surface btn-sm">📥 Puxar do GitHub</button>
         </div>
         <p id="ghStatusMsg" class="muted" style="margin-top:8px;"></p>
       </div>
 
-      <!-- Console SQL Embutido -->
       <div class="panel">
-        <h3>💻 Console SQL Ao Vivo (Explore seu <code>estudos.sqlite</code>)</h3>
+        <h3>💻 Console SQL Ao Vivo</h3>
         <div class="chip-row">
           <button class="chip sql-preset" data-sql="SELECT * FROM v_weak_topics;">v_weak_topics</button>
           <button class="chip sql-preset" data-sql="SELECT * FROM v_discipline_summary;">v_discipline_summary</button>
-          <button class="chip sql-preset" data-sql="SELECT * FROM v_difficulty_summary;">v_difficulty_summary</button>
-          <button class="chip sql-preset" data-sql="SELECT * FROM v_critical_questions LIMIT 20;">v_critical_questions</button>
-          <button class="chip sql-preset" data-sql="SELECT a.answered_at, q.code, q.category, a.selected_option, a.is_correct, a.anki_rating FROM attempts a JOIN questions q ON q.id = a.question_id ORDER BY a.id DESC LIMIT 20;">Últimas 20 tentativas</button>
+          <button class="chip sql-preset" data-sql="SELECT qtype, COUNT(*) AS total FROM questions GROUP BY qtype;">Por Formato</button>
+          <button class="chip sql-preset" data-sql="SELECT * FROM v_critical_questions LIMIT 20;">Críticas</button>
         </div>
         <textarea id="sqlInput" class="sql-input">SELECT * FROM v_discipline_summary;</textarea>
         <button id="btnRunSql" class="btn btn-primary btn-sm">▶ Executar SQL</button>
         <div id="sqlOutput" class="table-wrap" style="margin-top:12px;"></div>
       </div>
-
-      <!-- Instalação PWA -->
-      <div class="panel">
-        <h3>📲 Instalar como App no Celular (PWA Offline)</h3>
-        <ul class="muted" style="margin:6px 0 0 18px; padding:0;">
-          <li><strong>Android (Chrome/Edge):</strong> toque no botão <strong>"📲 Instalar App"</strong> no topo ou abra o menu <code>⋮</code> → <em>Adicionar à tela inicial / Instalar aplicativo</em>.</li>
-          <li><strong>iPhone (Safari):</strong> toque no botão <strong>Compartilhar</strong> (quadrado com seta para cima) → <em>Adicionar à Tela de Início</em>.</li>
-          <li><strong>No PC com salvamento automático direto no disco:</strong> execute <code>python server.py</code> na pasta do repositório e acesse <code>http://localhost:8000</code> — cada resposta já grava instantaneamente em <code>db/estudos.sqlite</code>!</li>
-        </ul>
-      </div>
     </section>
   </main>
 
-  <!-- Mobile Bottom Navigation -->
+  <!-- Minimalist Mobile Bottom Navigation -->
   <nav class="bottom-nav" aria-label="Menu inferior">
     <button class="bnav-btn active" data-view="home"><span class="ico">🏠</span><span>Início</span></button>
-    <button class="bnav-btn" data-view="study"><span class="ico">⚡</span><span>Estudar</span></button>
+    <button class="bnav-btn" data-view="study"><span class="ico">🃏</span><span>Estudar</span></button>
     <button class="bnav-btn" data-view="reports"><span class="ico">📊</span><span>Relatórios</span></button>
     <button class="bnav-btn" data-view="database"><span class="ico">🗄️</span><span>SQLite</span></button>
   </nav>
