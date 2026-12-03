@@ -23,7 +23,8 @@
     "answer": "D",
     "explanation": "O texto afirma literalmente: *\"Contudo, tecnologia sem planejamento apenas automatiza processos ineficientes\"*, o que confirma a alternativa D. As demais contradizem o texto: (A) e (E) negam a necessidade de repensar fluxos e capacitar equipes; (B) inverte o sentido, pois o texto diz que a integração *\"combate inconsistências cadastrais\"*; (C) contradiz o primeiro período (*\"deixou de ser promessa futura\"*).",
     "tip": "Em interpretação de texto, a AVANÇASP costuma cobrar paráfrases quase literais de uma frase central do texto e criar distratores por inversão direta (trocar \"combate\" por \"aumenta\", \"indispensável\" por \"dispensável\").",
-    "diagram_key": "gramatica"
+    "diagram_key": "gramatica",
+    "qtype": "mcq"
   },
   {
     "id": 2,
@@ -49,7 +50,8 @@
     "answer": "B",
     "explanation": "\"Robusto\" no contexto de sistemas significa forte, resistente, sólido, confiável. \"Indispensável\" significa essencial, imprescindível (o que não se pode dispensar). Pegadinha clássica: *prescindível* (letra C) é antônimo de *imprescindível* — significa dispensável!",
     "tip": "Memorize o par campeão de provas da AVANÇASP: **prescindir = dispensar** (prescindível = dispensável); **imprescindível = indispensável**.",
-    "diagram_key": "gramatica"
+    "diagram_key": "gramatica",
+    "qtype": "mcq"
   },
   {
     "id": 3,
@@ -75,7 +77,8 @@
     "answer": "C",
     "explanation": "A conjunção **\"Quando\"** introduz circunstância de tempo em relação à oração principal (*\"reduz filas\"*). Portanto, trata-se de **oração subordinada adverbial temporal**. Note também o uso obrigatório da vírgula quando a oração adverbial está deslocada antes da principal.",
     "tip": "Decore as principais conjunções subordinativas adverbiais: *quando/assim que* (temporal), *embora/conquanto/ainda que* (concessiva), *porque/visto que* (causal), *caso/desde que* (condicional), *a fim de que* (final).",
-    "diagram_key": "gramatica"
+    "diagram_key": "gramatica",
+    "qtype": "mcq"
   },
   {
     "id": 4,
@@ -101,7 +104,8 @@
     "answer": "B",
     "explanation": "**Eufemismo** consiste em suavizar uma expressão dura, desagradável ou trágica — *\"descansou em paz\"* suaviza a ideia de morrer/parar de funcionar definitivamente. Analisando os distratores: (A) **Hipérbole** (exagero: *rios de lágrimas*); (C) **Paradoxo/Antítese** (*silêncio gritava*); (D) **Metonímia** (autor pela obra: *Machado de Assis*); (E) **Prosopopeia/Personificação** (*relógio sorria*).",
     "tip": "Figuras de linguagem estão explicitamente destacadas no edital de Limeira. As 6 mais cobradas pela AVANÇASP são: metáfora, metonímia, hipérbole, eufemismo, antítese/paradoxo e prosopopeia.",
-    "diagram_key": "gramatica"
+    "diagram_key": "gramatica",
+    "qtype": "mcq"
   },
   {
     "id": 5,
@@ -127,7 +131,8 @@
     "answer": "A",
     "explanation": "Todas as formas da letra A estão corretas: **análise** (com S e acento por ser proparoxítona), **exceção** (com Ç), **privilégio** (com I na primeira sílaba, nunca *previlégio*) e **paralisação** (deriva de *paralisia*, logo mantém o S, nunca *paralização*).",
     "tip": "Atenção redobrada com derivados de palavras com S: *análise -> analisar*; *paralisia -> paralisar -> paralisação*; *pesquisa -> pesquisar*.",
-    "diagram_key": "gramatica"
+    "diagram_key": "gramatica",
+    "qtype": "mcq"
   },
   {
     "id": 6,
@@ -153,7 +158,8 @@
     "answer": "C",
     "explanation": "Usa-se crase obrigatoriamente antes de **horas exatas** (*às 14 horas*). Erros das demais: (A) proibido antes de verbo (*desenvolver*); (B) proibido antes de pronome indefinido masculino (*todos*); (D) proibido antes de pronomes de tratamento em geral (*Vossa Senhoria* — exceções: *Senhora, Senhorita, Dona, Madame*); (E) proibido entre palavras repetidas (*frente a frente*, *dia a dia*).",
     "tip": "As 4 proibições de crase que mais caem na AVANÇASP: antes de verbo, antes de palavra masculina, antes de palavras repetidas e antes de pronomes pessoais/indefinidos/tratamento.",
-    "diagram_key": "crase"
+    "diagram_key": "crase",
+    "qtype": "mcq"
   },
   {
     "id": 7,
@@ -179,7 +185,8 @@
     "answer": "D",
     "explanation": "Em (D), o verbo **tratar-se** é transitivo indireto com índice de indeterminação do sujeito (\"se\"), devendo permanecer obrigatoriamente na **3ª pessoa do singular** (*Trata-se de procedimentos...*). Erros das demais: (A) verbo *fazer* indicando tempo decorrido é impessoal -> **Faz** dois anos; (B) verbo *haver* no sentido de existir é impessoal -> **Houve** diversos chamados; (C) voz passiva sintética (VTD + se) concorda com o sujeito paciente plural -> **Alugam-se** servidores; (E) verbo *existir* é pessoal e concorda com o sujeito -> **Existiam** muitas vulnerabilidades.",
     "tip": "Contraste clássico de concurso: **VTD + SE** concorda (*Alugam-se casas / Vendem-se sistemas*); **VTI + SE** fica no singular (*Precisa-se de técnicos / Trata-se de dados*).",
-    "diagram_key": "gramatica"
+    "diagram_key": "gramatica",
+    "qtype": "mcq"
   },
   {
     "id": 8,
@@ -205,7 +212,8 @@
     "answer": "B",
     "explanation": "O verbo **aspirar** no sentido de *desejar/almejar* é transitivo indireto e exige a preposição **a** (*aspirar a algo* -> *o cargo a que ele aspira*). Erros das demais: (A) *assistir* no sentido de ver/presenciar exige preposição **a** (*O filme a que assistimos*); (C) *preferir* não admite *muito mais* nem *do que* (*preferiu Python a Java*); (D) *visar* no sentido de objetivar/ter em vista exige preposição **a** (*visou ao sucesso*); (E) *esquecer-se* (pronominal) exige preposição **de** (*esqueceu-se do manual*).",
     "tip": "Decore os 5 verbos queridinhos de regência da AVANÇASP: *assistir (a)*, *aspirar (a)*, *visar (a)*, *preferir (X a Y)* e *esquecer-se/lembrar-se (de)*.",
-    "diagram_key": "crase"
+    "diagram_key": "crase",
+    "qtype": "mcq"
   },
   {
     "id": 9,
@@ -231,7 +239,8 @@
     "answer": "C",
     "explanation": "A expressão **\"Em + pronome + gerúndio\"** (*Em se tratando...*) exige próclise obrigatória, estando a letra C perfeitamente correta. Erros das demais: (A) não se inicia período com pronome oblíquo átono (*Encaminhe-me*); (B) palavra negativa *\"Não\"* atrai o pronome (*Não nos enviaram*); (D) pronome indefinido *\"Tudo\"* atrai o pronome (*Tudo se resolveu*); (E) conjunção subordinativa *\"Embora\"* atrai o pronome e não se usa ênclise em particípio (*Embora se tivesse preparado* ou *Embora tivesse se preparado*).",
     "tip": "Fatores de atração para próclise (NAIPQ): Negativas (*não, nunca*), Advérbios sem vírgula, Indefinidos/Interrogativos (*tudo, ninguém, quem*), Preposição *em* + gerúndio, Conjunções subordinativas (*que, embora, quando*).",
-    "diagram_key": "gramatica"
+    "diagram_key": "gramatica",
+    "qtype": "mcq"
   },
   {
     "id": 10,
@@ -257,7 +266,8 @@
     "answer": "D",
     "explanation": "**Pegadinha clássica!** Embora os pronomes de tratamento comecem por *\"Vossa\"*, a concordância verbal e pronominal é feita sempre na **3ª pessoa** (singular ou plural), e **NUNCA** na 2ª pessoa! Exemplo correto: *\"Vossa Excelência **designará** o **seu** representante\"* (e não *designareis o vosso*). Todas as demais afirmações (A, B, C e E) reproduzem fielmente a 3ª edição do Manual de Redação da Presidência da República.",
     "tip": "Em Redação Oficial, 80% das questões da AVANÇASP cobram exatamente: (1) concordância em 3ª pessoa com pronomes de tratamento; (2) diferença entre *Vossa* (com quem se fala) e *Sua* (de quem se fala); (3) fechos *Atenciosamente* vs *Respeitosamente*; (4) atributos (clareza, precisão, objetividade, concisão, coesão, coerência, impessoalidade, formalidade e padronização, uso da norma padrão).\n\n---\n\n## BLOCO II — MATEMÁTICA E RACIOCÍNIO LÓGICO (Q011 a Q020)",
-    "diagram_key": "redacao_oficial"
+    "diagram_key": "redacao_oficial",
+    "qtype": "mcq"
   },
   {
     "id": 11,
@@ -283,7 +293,8 @@
     "answer": "B",
     "explanation": "Calculamos o MMC(12, 18, 30):\n- 12 = 2² × 3\n- 18 = 2 × 3²\n- 30 = 2 × 3 × 5\n- MMC(12, 18, 30) = 2² × 3² × 5 = 4 × 9 × 5 = 180 horas.\n\nConvertendo 180 horas em dias: 180 ÷ 24 = 7 dias inteiros (7 × 24 = 168 horas) e sobram 180 - 168 = 12 horas.\nSomando 7 dias a segunda-feira 08h00 -> próxima segunda-feira às 08h00. Somando mais 12 horas -> **segunda-feira seguinte, às 20h00**.",
     "tip": "Problemas de \"quando voltarão a coincidir/acontecer juntos\" = **MMC**. Problemas de \"dividir no maior tamanho igual possível sem sobras\" = **MDC**.",
-    "diagram_key": "math_formulas"
+    "diagram_key": "math_formulas",
+    "qtype": "mcq"
   },
   {
     "id": 12,
@@ -309,7 +320,8 @@
     "answer": "B",
     "explanation": "- Após aumento de 20%: 10.000 × 1,20 = \\text{R } 12.000,00.\n- Após desconto de 15%:12.000 \\times (1 - 0,15) = 12.000 \\times 0,85 = \\text{R} 10.200,00.\n- Fator acumulado: 1,20 × 0,85 = 1,02, que representa **aumento líquido de 2%**.\n- Erro clássico a evitar (letra A): nunca some ou subtraia porcentagens sucessivas (+20% - 15% ≠ +5%), pois a segunda incide sobre o novo valor!",
     "tip": "Use sempre fatores multiplicativos: aumentar p% é multiplicar por (1 + p/100); descontar p% é multiplicar por (1 - p/100).",
-    "diagram_key": "math_formulas"
+    "diagram_key": "math_formulas",
+    "qtype": "mcq"
   },
   {
     "id": 13,
@@ -335,7 +347,8 @@
     "answer": "D",
     "explanation": "Montando as grandezas em relação a **Dias** (x):\n- Analistas: 6 -> 8 (mais analistas = menos dias -> **inversamente proporcional**)\n- Módulos: 18 -> 30 (mais módulos = mais dias -> **diretamente proporcional**)\n- Horas/dia: 6 -> 5 (menos horas/dia = mais dias -> **inversamente proporcional**)\n\n(12 / x) = (8 / 6) × (18 / 30) × (5 / 6)\n\nSimplificando:\n(12 / x) = (4 / 3) × (3 / 5) × (5 / 6) = (4 / 6) = (2 / 3) ⇒ 2x = 36 ⇒ x = 18  dias.",
     "tip": "Método do \"Processo x Produto\" evita errar setas: multiplique os fatores do processo (Analistas × Dias × Horas) e iguale na razão direta do produto (Módulos): (6 × 12 × 6 / 18) = (8 × x × 5 / 30) ⇒ 24 = (40x / 30) ⇒ x = 18.",
-    "diagram_key": "math_formulas"
+    "diagram_key": "math_formulas",
+    "qtype": "mcq"
   },
   {
     "id": 14,
@@ -361,7 +374,8 @@
     "answer": "E",
     "explanation": "Somamos as partes proporcionais: 2 + 3 + 7 = 12 partes.\nCalculamos a constante de proporcionalidade k:\nk = (144.000 / 12) = 12.000\nPortanto:\n- Suporte: 2 × 12.000 = \\text{R } 24.000,00- Redes:3 \\times 12.000 = \\text{R} 36.000,00\n- **Desenvolvimento:** 7 × 12.000 = \\text{R } 84.000,00Conferência:24.000 + 36.000 + 84.000 = 144.000$.",
     "tip": "Sempre releia o comando final da questão para conferir **qual** setor/pessoa foi pedido (muitos candidatos calculam k certinho e marcam o valor do primeiro setor por distração).",
-    "diagram_key": "math_formulas"
+    "diagram_key": "math_formulas",
+    "qtype": "mcq"
   },
   {
     "id": 15,
@@ -387,7 +401,8 @@
     "answer": "C",
     "explanation": "Aplicando a fórmula da média ponderada:\nM_p = ((7,5 × 2) + (8,0 × 3) + (9,2 × 5) / 2 + 3 + 5) = (15,0 + 24,0 + 46,0 / 10) = (85,0 / 10) = 8,50",
     "tip": "Atenção para não dividir pela quantidade de provas (3) em vez da **soma dos pesos** (10).",
-    "diagram_key": "math_formulas"
+    "diagram_key": "math_formulas",
+    "qtype": "mcq"
   },
   {
     "id": 16,
@@ -413,7 +428,8 @@
     "answer": "D",
     "explanation": "Em juros simples, J = C × i × t e M = C + J:\n- J = 8.000 × 0,015 × 10 = 8.000 × 0,15 = \\text{R } 1.200,00.\n-M = 8.000 + 1.200 = \\text{R} 9.200,00.\n- Atenção à pegadinha da letra A: R$ 1.200,00 são apenas os **juros**, enquanto a questão pediu o **montante**!",
     "tip": "Destaque no enunciado se a banca pede **Juros (J)** ou **Montante (M = C + J)** e confira se taxa (i) e tempo (t) estão na mesma unidade (mês/mês ou ano/ano).",
-    "diagram_key": "math_formulas"
+    "diagram_key": "math_formulas",
+    "qtype": "mcq"
   },
   {
     "id": 17,
@@ -439,7 +455,8 @@
     "answer": "D",
     "explanation": "Seja R = servidores rack e S = switches:\n1. R + S = 42\n2. R = 2S + 6\n\nSubstituindo (2) em (1):\n(2S + 6) + S = 42 ⇒ 3S = 36 ⇒ S = 12\nLogo: R = 2(12) + 6 = 30 servidores rack.\nConferência: 30 + 12 = 42.",
     "tip": "Note que 12 está na letra A para pegar quem encontra S e marca direto sem voltar para achar R.",
-    "diagram_key": "math_formulas"
+    "diagram_key": "math_formulas",
+    "qtype": "mcq"
   },
   {
     "id": 18,
@@ -465,7 +482,8 @@
     "answer": "C",
     "explanation": "A diagonal divide o retângulo em dois triângulos retângulos. Pelo Teorema de Pitágoras (a² = b² + c²):\n15² = 12² + L² ⇒ 225 = 144 + L² ⇒ L² = 81 ⇒ L = 9  m\n(Também reconhecível imediatamente pelo triângulo pitagórico 3-4-5 multiplicado por 3: 9-12-15!)\nÁrea do retângulo: A = comprimento × largura = 12 × 9 = 108 m².",
     "tip": "Memorize os ternos pitagóricos mais usados pela banca: **(3, 4, 5)** e seus múltiplos (6-8-10, 9-12-15, 12-16-20), e **(5, 12, 13)**. Economiza muito tempo na prova!",
-    "diagram_key": "math_formulas"
+    "diagram_key": "math_formulas",
+    "qtype": "mcq"
   },
   {
     "id": 19,
@@ -491,7 +509,8 @@
     "answer": "D",
     "explanation": "A proposição tem estrutura condicional P → Q (*P = o backup falhar*; *Q = o administrador será alertado*).\nA regra da negação da condicional (regra do **\"MANÉ\"** — MAntém a primeira E NEga a segunda) é:\n¬(P → Q) ≡ P ∧ ¬ Q\nPortanto: **\"O backup falhou e o administrador não foi alertado\"** (letra D).\nAtenção aos distratores clássicos: (B) é a contrapositiva (¬ Q → ¬ P, que é **equivalente**, não negação); (E) é a disjuntiva equivalente (¬ P ∨ Q, também **equivalente**, não negação).",
     "tip": "Não confunda **negação** com **equivalência**!\n- Equivalências de P → Q: ¬ Q → ¬ P (contrapositiva) e ¬ P ∨ Q (regra do Neymar: Nega ou Mantém).\n- Negação de P → Q: P ∧ ¬ Q (regra do Mané: Mantém E Nega).",
-    "diagram_key": "logic_table"
+    "diagram_key": "logic_table",
+    "qtype": "mcq"
   },
   {
     "id": 20,
@@ -517,7 +536,8 @@
     "answer": "D",
     "explanation": "Observando o padrão entre termos consecutivos:\n- 3 × 2 + 1 = 7\n- 7 × 2 + 1 = 15\n- 15 × 2 + 1 = 31\n- 31 × 2 + 1 = 63\n- 63 × 2 + 1 = 127\n\nOutra forma de enxergar: as diferenças dobram a cada passo (+4, +8, +16, +32, +64 ⇒ 63 + 64 = 127), ou ainda 2^n - 1 para n = 2, 3, 4, 5, 6, 7 (2^7 - 1 = 127).",
     "tip": "Em sequências numéricas, sempre teste primeiro as diferenças sucessivas; se elas dobrarem ou formarem uma PA, o padrão salta aos olhos imediatamente.\n\n---\n\n## BLOCO III — CONHECIMENTOS ESPECÍFICOS: ANALISTA DE SISTEMAS (Q021 a Q050)",
-    "diagram_key": "logic_table"
+    "diagram_key": "logic_table",
+    "qtype": "mcq"
   },
   {
     "id": 21,
@@ -543,7 +563,8 @@
     "answer": "B",
     "explanation": "No Scrum existem apenas 3 responsabilidades (papéis): **Product Owner** (maximiza valor e gerencia o Product Backlog), **Scrum Master** (promove e suporta o Scrum, remove impedimentos e facilita eventos) e **Developers** (criam o incremento utilizável a cada Sprint e gerenciam o Sprint Backlog). Tech Lead e Project Sponsor não são papéis do Scrum.",
     "tip": "Lembre da tríade de artefatos + compromissos do Guia Scrum 2020: Product Backlog (Meta do Produto), Sprint Backlog (Meta da Sprint) e Incremento (Definição de Pronto / DoD).",
-    "diagram_key": "eng_sw"
+    "diagram_key": "eng_sw",
+    "qtype": "mcq"
   },
   {
     "id": 22,
@@ -569,7 +590,8 @@
     "answer": "C",
     "explanation": "**Requisitos funcionais** descrevem *o que* o sistema faz (serviços, operações, entradas e saídas, como \"emitir guia de IPTU\"). **Requisitos não funcionais** definem *restrições ou atributos de qualidade* sobre como o sistema opera — desempenho (tempo de resposta), escalabilidade, disponibilidade, segurança, usabilidade e portabilidade.",
     "tip": "Palavras-chave como *tempo de resposta, disponibilidade (99,9%), criptografia, compatibilidade com navegadores, usabilidade e número de usuários simultâneos* indicam **Requisito Não Funcional**.",
-    "diagram_key": "eng_sw"
+    "diagram_key": "eng_sw",
+    "qtype": "mcq"
   },
   {
     "id": 23,
@@ -595,7 +617,8 @@
     "answer": "B",
     "explanation": "Os 4 diagramas expressamente citados no edital de Limeira são:\n- **Estrutural:** Diagrama de **Classes** (além de Objetos, Componentes, Implantação, Pacotes).\n- **Comportamentais:** Diagrama de **Casos de Uso**, Diagrama de **Sequência** e Diagrama de **Atividades** (além de Máquina de Estados, Comunicação, Tempo).\nLogo, somente a letra B traz exclusivamente diagramas comportamentais.",
     "tip": "Decore os 4 diagramas citados no edital: Classes (estrutura estática, atributos/métodos), Casos de Uso (visão externa/atores), Sequência (ordem temporal das mensagens entre objetos) e Atividades (fluxo de trabalho/decisões/paralelismo).",
-    "diagram_key": "uml_diagram"
+    "diagram_key": "uml_diagram",
+    "qtype": "mcq"
   },
   {
     "id": 24,
@@ -621,7 +644,8 @@
     "answer": "C",
     "explanation": "- **`<<include>>`** (inclusão): comportamento **obrigatório**; a seta tracejada aponta **do caso base PARA o caso incluído** (`Emitir Certidão --- <<include>> ---> Autenticar Usuário`).\n- **`<<extend>>`** (extensão): comportamento **opcional/condicional**; a seta tracejada aponta **do caso extensor PARA o caso base** (`Aplicar Desconto --- <<extend>> ---> Realizar Pagamento`).",
     "tip": "A direção da seta em `<<include>>` e `<<extend>>` é uma das pegadinhas favoritas de todas as bancas de TI! Macete: **I**nclude vai para **I**ncluído (Base -> Incluído); **E**xtend volta para a Bas**E** (Extensão -> Base).",
-    "diagram_key": "uml_diagram"
+    "diagram_key": "uml_diagram",
+    "qtype": "mcq"
   },
   {
     "id": 25,
@@ -647,7 +671,8 @@
     "answer": "C",
     "explanation": "Classificação clássica de manutenção de software:\n- **Corretiva:** corrige defeitos/bugs descobertos em produção.\n- **Adaptativa:** adapta o software a mudanças no **ambiente externo** (nova legislação, novo SO, novo SGBD, novo hardware).\n- **Evolutiva (ou Perfectiva):** adiciona novas funcionalidades ou melhora desempenho/usabilidade a pedido dos usuários.\n- **Preventiva:** reestrutura/refatora o código para facilitar manutenções futuras e prevenir falhas.",
     "tip": "O edital cita explicitamente *\"manutenção corretiva, adaptativa e evolutiva\"*. Mudança de lei, SO ou banco de dados = **Adaptativa**. Erro/bug = **Corretiva**. Nova funcionalidade/melhoria = **Evolutiva**.",
-    "diagram_key": "eng_sw"
+    "diagram_key": "eng_sw",
+    "qtype": "mcq"
   },
   {
     "id": 26,
@@ -673,7 +698,8 @@
     "answer": "B",
     "explanation": "- **Pilha (Stack):** política **LIFO** (*Last In, First Out* — o último a entrar é o primeiro a sair). Inserção (`push`) e remoção (`pop`) ocorrem no **topo**. Uso clássico: pilha de chamadas de funções/recursão, botão Desfazer (Ctrl+Z), avaliação de expressões.\n- **Fila (Queue):** política **FIFO** (*First In, First Out* — o primeiro a entrar é o primeiro a sair). Inserção (`enqueue`) no final e remoção (`dequeue`) no início. Uso clássico: spool de impressão, escalonamento de processos.\nAmbas podem ser implementadas com vetores (arrays) ou listas encadeadas (errada a D).",
     "tip": "Lembre: **Pilha = LIFO** (pilha de pratos); **Fila = FIFO** (fila de banco).",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 27,
@@ -699,7 +725,8 @@
     "answer": "C",
     "explanation": "Os quatro pilares clássicos da POO são:\n- **Abstração:** modelar apenas os atributos e comportamentos essenciais do mundo real.\n- **Encapsulamento:** proteger o estado interno do objeto (ocultação de informação) expondo interface pública controlada.\n- **Herança:** reutilização e especialização de classes (subclasse herda de superclasse).\n- **Polimorfismo:** capacidade de objetos de classes diferentes responderem de maneiras distintas à mesma mensagem/método (ex.: sobrescrita `@Override` e sobrecarga).",
     "tip": "Palavras-chave: \"ocultar detalhes internos / modificadores de acesso\" = **Encapsulamento**; \"mesmo método, comportamentos diferentes\" = **Polimorfismo**; \"reutilizar características de classe-mãe\" = **Herança**.",
-    "diagram_key": "eng_sw"
+    "diagram_key": "eng_sw",
+    "qtype": "mcq"
   },
   {
     "id": 28,
@@ -725,7 +752,8 @@
     "answer": "C",
     "explanation": "Em JavaScript, `==` faz coerção de tipos (`\"5\" == 5` é `true`), enquanto `===` compara **valor e tipo** (`\"5\" === 5` é `false`). Erros das demais: (A) são exatamente as tags **semânticas** do HTML5; (B) invertido: `#` seleciona **id** e `.` seleciona **classe**; (D) `getElementById` retorna um único elemento (ou `null`) pelo `id`; (E) quem oculta mantendo o espaço no layout é `visibility: hidden` — `display: none` remove o elemento do fluxo de layout.",
     "tip": "Guarde dois pares muito cobrados em front-end: `#id` vs `.classe`, `==` vs `===`, e `display: none` vs `visibility: hidden`.",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 29,
@@ -751,7 +779,8 @@
     "answer": "B",
     "explanation": "Resumo dos métodos HTTP em REST:\n- **`GET`**: leitura/consulta — **seguro e idempotente**.\n- **`POST`**: criação de novo recurso — **não seguro e não idempotente** (chamar 2x cria 2 recursos).\n- **`PUT`**: substituição completa de recurso — **não seguro, porém idempotente**.\n- **`PATCH`**: atualização parcial de recurso.\n- **`DELETE`**: remoção de recurso — **não seguro, porém idempotente**.\nSobre (E): `404` é *Not Found* (recurso não encontrado — erro do cliente); erro interno do servidor é **`500 Internal Server Error`**.",
     "tip": "Decore as famílias de códigos HTTP: `2xx` Sucesso (`200 OK`, `201 Created`), `3xx` Redirecionamento, `4xx` Erro do Cliente (`400 Bad Request`, `401 Unauthorized`, `403 Forbidden`, `404 Not Found`), `5xx` Erro do Servidor (`500`, `502`, `503`).",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 30,
@@ -777,7 +806,8 @@
     "answer": "C",
     "explanation": "- **`git clone <url>`**: clona (cria cópia completa) de um repositório remoto para a máquina local.\n- **`git add`**: envia arquivos modificados para a *staging area* (index).\n- **`git commit`**: grava um snapshot permanente das alterações da *staging area* no repositório local.\n- **`git push`**: envia commits locais para o repositório remoto.\n- **`git fetch`**: baixa alterações do remoto sem mesclar; **`git pull`** = `git fetch` + `git merge`.",
     "tip": "Saiba distinguir `git fetch` (só baixa) de `git pull` (baixa + mescla automaticamente), e `git commit` (local) de `git push` (remoto).",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 31,
@@ -803,7 +833,8 @@
     "answer": "B",
     "explanation": "Em Python, listas são indexadas a partir de **0**:\n- `i = 0`: `0 % 2 == 0` (True) -> `soma = 0 + valores[0] = 0 + 10 = 10`\n- `i = 1`: `1 % 2 == 0` (False) -> ignora\n- `i = 2`: `2 % 2 == 0` (True) -> `soma = 10 + valores[2] = 10 + 30 = 40`\n- `i = 3`: `3 % 2 == 0` (False) -> ignora\nAo final, `print(soma)` exibe **40**.",
     "tip": "Em questões de teste de mesa, faça a tabelinha com os valores das variáveis a cada iteração e nunca esqueça que índices começam em **0** (e `range(4)` gera `0, 1, 2, 3`, sem incluir o 4).",
-    "diagram_key": "dev_web"
+    "diagram_key": "dev_web",
+    "qtype": "mcq"
   },
   {
     "id": 32,
@@ -829,7 +860,8 @@
     "answer": "B",
     "explanation": "- **Conceitual (MER/DER):** alto nível, independente de paradigma e SGBD (entidades, atributos, relacionamentos, cardinalidades).\n- **Lógico (Relacional):** tabelas, colunas, PK, FK, normalização — dependente do paradigma (relacional), independente do SGBD específico.\n- **Físico:** scripts DDL específicos do SGBD (PostgreSQL, Oracle etc.), tipos concretos, índices, tablespaces, particionamento.\nErros: (D) quem impede repetição é `UNIQUE`/`PRIMARY KEY`, já a FK garante **integridade referencial**; (E) entidade fraca depende de uma entidade forte (proprietária) para existir e ser identificada.",
     "tip": "Associe direto: **Conceitual** = MER/DER (negócio); **Lógico** = Tabelas/PK/FK/Normalização; **Físico** = SGBD/Índices/Armazenamento.",
-    "diagram_key": "sql_joins"
+    "diagram_key": "sql_joins",
+    "qtype": "mcq"
   },
   {
     "id": 33,
@@ -855,7 +887,8 @@
     "answer": "B",
     "explanation": "As três formas normais clássicas cobradas em concurso:\n- **1FN:** elimina atributos multivalorados/compostos (todos os valores devem ser **atômicos**).\n- **2FN:** está na 1FN e elimina **dependências parciais** (nenhum atributo não-chave pode depender apenas de *parte* de uma chave primária composta). É exatamente o caso de `nome_produto` dependendo só de `id_produto`!\n- **3FN:** está na 2FN e elimina **dependências transitivas** (nenhum atributo não-chave pode depender de outro atributo não-chave, ex.: `id_cidade -> nome_cidade` dentro da tabela `CLIENTE`).",
     "tip": "Macete imbatível: **1FN = Atômico** | **2FN = Parcial (chave composta)** | **3FN = Transitiva (não-chave -> não-chave)**.",
-    "diagram_key": "sql_joins"
+    "diagram_key": "sql_joins",
+    "qtype": "mcq"
   },
   {
     "id": 34,
@@ -881,7 +914,8 @@
     "answer": "C",
     "explanation": "Classificação exata dos comandos SQL:\n- **DDL (Definição de Estrutura):** `CREATE`, `ALTER`, `DROP`, `TRUNCATE`.\n- **DML (Manipulação de Dados):** `INSERT`, `UPDATE`, `DELETE` (e `SELECT`, que muitos autores separam como **DQL**).\n- **DCL (Controle de Acesso/Permissões):** `GRANT` (concede privilégios) e `REVOKE` (revoga privilégios).\n- **TCL (Controle de Transações):** `COMMIT`, `ROLLBACK`, `SAVEPOINT`.",
     "tip": "Questão recorrente! `TRUNCATE` é classificado como **DDL** (não dispara triggers de linha e não costuma ser desfeito facilmente em vários SGBDs), enquanto `DELETE` é **DML**.",
-    "diagram_key": "sql_joins"
+    "diagram_key": "sql_joins",
+    "qtype": "mcq"
   },
   {
     "id": 35,
@@ -907,7 +941,8 @@
     "answer": "B",
     "explanation": "Em SQL:\n- **`WHERE`** filtra **linhas individuais antes** do agrupamento e **NÃO** aceita funções de agregação (`AVG`, `SUM`, `COUNT`, `MAX`, `MIN`).\n- **`GROUP BY`** agrupa os registros.\n- **`HAVING`** filtra os **grupos já agregados** e aceita funções de agregação (`HAVING AVG(salario) > 5000`).\nOrdem obrigatória das cláusulas no comando: `SELECT -> FROM -> WHERE -> GROUP BY -> HAVING -> ORDER BY`.",
     "tip": "Lembre da regra de ouro do SQL: **WHERE filtra linhas; HAVING filtra grupos (com agregação)**.",
-    "diagram_key": "sql_joins"
+    "diagram_key": "sql_joins",
+    "qtype": "mcq"
   },
   {
     "id": 36,
@@ -933,7 +968,8 @@
     "answer": "A",
     "explanation": "Significado exato de **ACID**:\n- **A — Atomicidade:** \"tudo ou nada\" (todas as operações são efetivadas via `COMMIT` ou todas são revertidas via `ROLLBACK`).\n- **C — Consistência:** leva o banco de um estado válido a outro estado válido, respeitando todas as regras/restrições de integridade.\n- **I — Isolamento:** transações concorrentes não interferem nos estados intermediários umas das outras.\n- **D — Durabilidade:** após o `COMMIT`, as alterações persistem permanentemente mesmo em caso de queda de energia ou falha do sistema (garantido via logs de transação/WAL).",
     "tip": "ACID cai em quase toda prova de Analista de Sistemas! Associe: *Tudo ou nada* = **A**tomicidade; *Regras válidas* = **C**onsistência; *Concorrência sem interferência* = **I**solamento; *Persiste após falha/commit* = **D**urabilidade.",
-    "diagram_key": "sql_acid"
+    "diagram_key": "sql_acid",
+    "qtype": "mcq"
   },
   {
     "id": 37,
@@ -959,7 +995,8 @@
     "answer": "E",
     "explanation": "A alternativa E está **incorreta** por dois motivos: índices **ocupam espaço adicional em disco** (estruturas separadas de busca) e **tornam inserções/atualizações/exclusões mais lentas**, pois o SGBD precisa atualizar todos os índices afetados a cada modificação de linha. Todas as demais (A, B, C e D) estão perfeitamente corretas.",
     "tip": "Trade-off clássico de DBA: **Índices aceleram leituras (`SELECT`), mas consomem disco e oneram escritas (`INSERT/UPDATE/DELETE`)**.",
-    "diagram_key": "sql_joins"
+    "diagram_key": "sql_joins",
+    "qtype": "mcq"
   },
   {
     "id": 38,
@@ -985,7 +1022,8 @@
     "answer": "C",
     "explanation": "- **TCP (Transmission Control Protocol):** orientado à conexão (*three-way handshake*: SYN, SYN-ACK, ACK), confiável, retransmite pacotes perdidos, garante ordem, faz controle de fluxo e congestionamento. Ex.: HTTP/1.1, HTTPS, SSH, SMTP, FTP.\n- **UDP (User Datagram Protocol):** sem conexão, \"melhor esforço\" (*best-effort*), sem garantia de entrega ou ordem, porém muito rápido e leve. Ex.: DNS (consultas padrão), DHCP, SNMP, streaming/VoIP.\nErro de (D): roteamento IP ocorre na camada de **Internet/Rede** (protocolo IP).",
     "tip": "Decore o *three-way handshake* do TCP: **SYN -> SYN-ACK -> ACK**.",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 39,
@@ -1011,7 +1049,8 @@
     "answer": "B",
     "explanation": "Conferindo as portas padrão oficiais (memorize todas!):\n- **FTP:** 20 (dados) e **21** (controle) — transferência de arquivos.\n- **SSH:** **22** — acesso remoto seguro/criptografado. (**Telnet** é porta **23**, em texto claro!).\n- **SMTP:** **25** (ou 587/465) — **envio** de e-mails.\n- **DNS:** **53** — resolução de nomes em IP.\n- **DHCP:** **67/68** (UDP) — atribuição automática de IP.\n- **HTTP:** **80** | **HTTPS:** **443**.\n- **POP3:** **110** (recebimento) | **IMAP:** **143** (recebimento sincronizado).\nLogo, somente a letra B está 100% correta!",
     "tip": "Portas de rede são questão quase garantida em concursos municipais de TI. Atenção especial à troca clássica **SSH (22) vs Telnet (23)** e **SMTP (25 — envio) vs POP3 (110) / IMAP (143 — recebimento)**.",
-    "diagram_key": "ports"
+    "diagram_key": "ports",
+    "qtype": "mcq"
   },
   {
     "id": 40,
@@ -1037,7 +1076,8 @@
     "answer": "B",
     "explanation": "No sistema octal do Linux:\n- **`r` (read / leitura) = 4**\n- **`w` (write / escrita) = 2**\n- **`x` (execute / execução) = 1**\n- **`-` (sem permissão) = 0**\n\nDecompondo **`750`**:\n- Dono (`7` = 4 + 2 + 1): **`rwx`** (leitura, escrita e execução)\n- Grupo (`5` = 4 + 0 + 1): **`r-x`** (leitura e execução)\n- Outros (`0` = 0 + 0 + 0): **`---`** (nenhuma permissão)\nResultado simbólico: **`rwxr-x---`**.",
     "tip": "Decore os valores **4-2-1 (r-w-x)** e também a diferença entre `chmod` (altera permissões) e `chown` (altera o dono/grupo do arquivo).",
-    "diagram_key": "linux_win"
+    "diagram_key": "linux_win",
+    "qtype": "mcq"
   },
   {
     "id": 41,
@@ -1063,7 +1103,8 @@
     "answer": "B",
     "explanation": "O **AD DS (Active Directory Domain Services)** é o serviço central de diretório, autenticação (via protocolo Kerberos/LDAP) e gerenciamento de domínios no Windows Server, integrando-se às **GPOs** para políticas de segurança e configuração. Sobre os distratores: IIS (D) é o servidor web da Microsoft; WSUS (E) gerencia distribuição de atualizações Windows; WSL (A) executa ambiente Linux no Windows.",
     "tip": "Em Windows Server, saiba os papéis principais: **AD DS** (domínio/autenticação/GPO), **DNS** (obrigatório para o AD), **DHCP** (IPs automáticos), **IIS** (servidor Web), **Hyper-V** (virtualização) e **NTFS** (sistema de arquivos com ACLs e criptografia EFS).",
-    "diagram_key": "linux_win"
+    "diagram_key": "linux_win",
+    "qtype": "mcq"
   },
   {
     "id": 42,
@@ -1089,7 +1130,8 @@
     "answer": "B",
     "explanation": "- **Confidencialidade:** acesso somente a autorizados (criptografia simétrica como **AES**, ou assimétrica como **RSA**). *Hash NÃO é reversível e NÃO garante confidencialidade!*\n- **Integridade:** dado intacto, sem alteração indevida (**funções hash** como SHA-256, HMAC, assinatura digital).\n- **Disponibilidade:** acesso sempre que necessário pelos autorizados (redundância, failover, nobreak, backup, proteção contra DDoS).\n- **Não repúdio / Autenticidade:** garantidos por **assinatura digital** (com chave privada do remetente — criptografia **assimétrica**!).\n- Erro de (E): **AES** é **simétrica** (uma única chave secreta compartilhada para cifrar e decifrar); par pública/privada é criptografia **assimétrica** (RSA, ECC).",
     "tip": "Regra de ouro de Assinatura Digital: assina-se com a **chave PRIVADA do remetente** e verifica-se com a **chave PÚBLICA do remetente** (garante autenticidade, integridade e não repúdio — mas NÃO confidencialidade!).",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 43,
@@ -1115,7 +1157,8 @@
     "answer": "C",
     "explanation": "Definições literais do art. 5º da LGPD (memorize as 4 figuras!):\n- **Titular:** pessoa natural a quem se referem os dados pessoais.\n- **Controlador:** pessoa natural ou jurídica (de direito público ou privado) a quem competem as **decisões** referentes ao tratamento de dados pessoais (ex.: a própria Prefeitura).\n- **Operador:** realiza o tratamento de dados pessoais **em nome do controlador** (ex.: empresa contratada que hospeda/processa o sistema).\n- **Encarregado (DPO):** pessoa indicada pelo controlador e operador para atuar como **canal de comunicação** entre o controlador, os titulares e a ANPD.",
     "tip": "A AVANÇASP adora cobrar a letra seca do art. 5º da LGPD (Controlador vs Operador vs Encarregado, e definição de Dado Pessoal Sensível e Dado Anonimizado).",
-    "diagram_key": "lgpd_roles"
+    "diagram_key": "lgpd_roles",
+    "qtype": "mcq"
   },
   {
     "id": 44,
@@ -1141,7 +1184,8 @@
     "answer": "B",
     "explanation": "Definição clássica de **PDTI** (baseada no Guia de Elaboração de PDTI do SISP/Governo Federal): instrumento de diagnóstico, planejamento e gestão dos recursos e processos de TI para atender às necessidades de informação da organização em um período definido, promovendo **alinhamento estratégico entre TI e negócio**, priorização de investimentos, contratações e controle orçamentário. Deve ser monitorado e revisado periodicamente.",
     "tip": "Sempre que uma questão falar de PDTI ou Governança de TI, a palavra-chave vencedora é **alinhamento estratégico da TI aos objetivos da organização (negócio)**.",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 45,
@@ -1167,7 +1211,8 @@
     "answer": "B",
     "explanation": "Conceitos campeões de prova em ITIL:\n- **Incidente:** interrupção não planejada ou queda na qualidade de um serviço -> objetivo: **restaurar o serviço o mais rápido possível** (mesmo via solução de contorno / *workaround*).\n- **Problema:** **causa** (real ou potencial) de um ou mais incidentes -> objetivo: investigar causa-raiz e reduzir probabilidade/impacto.\n- **Erro Conhecido (*Known Error*):** um problema que já foi analisado (causa-raiz identificada), mas ainda não foi definitivamente resolvido.\n- **Requisição de Serviço:** pedido padrão pré-aprovado do usuário (ex.: reset de senha, instalação de software padrão) — **não** é falha/incidente!",
     "tip": "Resumo relâmpago ITIL: **Incidente = restaurar rápido** | **Problema = causa-raiz** | **Requisição = pedido padrão** | **Mudança = alteração controlada**.",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 46,
@@ -1193,7 +1238,8 @@
     "answer": "E",
     "explanation": "Estrutura oficial dos 5 domínios do COBIT:\n- **Governança (1 domínio):** **EDM** (*Evaluate, Direct and Monitor* — Avaliar, Dirigir e Monitorar).\n- **Gestão (4 domínios — PBRM: Planejar, Construir, Executar, Monitorar):**\n  - **APO:** Alinhar, Planejar e Organizar.\n  - **BAI:** Construir, Adquirir e Implementar.\n  - **DSS:** Entregar, Servir e Suportar.\n  - **MEA:** Monitorar, Avaliar e Analisar.",
     "tip": "Decore: **1 domínio de Governança (EDM)** e **4 domínios de Gestão (APO, BAI, DSS, MEA)**.",
-    "diagram_key": "uml_diagram"
+    "diagram_key": "uml_diagram",
+    "qtype": "mcq"
   },
   {
     "id": 47,
@@ -1219,7 +1265,8 @@
     "answer": "A",
     "explanation": "Os 5 grupos de processos clássicos de projetos:\n1. **Iniciação:** autoriza formalmente o projeto via **Termo de Abertura do Projeto (TAP / Project Charter)** e identifica as partes interessadas (*stakeholders*).\n2. **Planejamento:** define escopo (EAP/WBS), cronograma, custos, riscos, qualidade, comunicações.\n3. **Execução:** realiza o trabalho definido no plano para produzir as entregas.\n4. **Monitoramento e Controle:** acompanha, mede progresso, gerencia mudanças e desvios.\n5. **Encerramento:** formaliza aceitação final, lições aprendidas e fechamento contratual.",
     "tip": "Associe imediatamente: **TAP (Termo de Abertura)** = **Iniciação**; **EAP (Estrutura Analítica do Projeto / WBS)** = **Planejamento**.",
-    "diagram_key": "cobit_domains"
+    "diagram_key": "cobit_domains",
+    "qtype": "mcq"
   },
   {
     "id": 48,
@@ -1245,7 +1292,8 @@
     "answer": "B",
     "explanation": "Comparativo definitivo dos 3 modelos de serviço em nuvem (NIST):\n- **IaaS (Infraestrutura como Serviço):** provedor fornece servidores virtuais (VMs), rede e storage; o **cliente** gerencia SO, middleware, runtime, aplicações e dados (ex.: AWS EC2, Azure VMs).\n- **PaaS (Plataforma como Serviço):** provedor gerencia infraestrutura, SO e runtime; o **cliente** gerencia apenas suas **aplicações e dados** (ex.: Heroku, Google App Engine, Azure App Service).\n- **SaaS (Software como Serviço):** provedor gerencia tudo; o **cliente** apenas utiliza o software pronto via navegador/app e configura parâmetros de usuário (ex.: Gmail, Microsoft 365, Google Workspace).",
     "tip": "Lembre da escadinha de controle do cliente: **IaaS** (controla SO + App + Dados) -> **PaaS** (controla App + Dados) -> **SaaS** (apenas usa o software).",
-    "diagram_key": "cobit_domains"
+    "diagram_key": "cobit_domains",
+    "qtype": "mcq"
   },
   {
     "id": 49,
@@ -1271,7 +1319,8 @@
     "answer": "B",
     "explanation": "Diferença fundamental cobrada em praticamente toda prova moderna de TI:\n- **VMs:** o *hypervisor* virtualiza o hardware, e cada VM carrega seu próprio **Guest OS completo** (kernel próprio) -> mais pesadas, inicialização mais lenta, maior isolamento e liberdade de rodar SOs diferentes no mesmo host.\n- **Containers:** compartilham o **kernel do SO host** usando recursos como *namespaces* (isolamento) e *cgroups* (limitação de recursos) -> muito mais leves, portáteis e rápidos para subir.\nErro de (E): hipervisor **Tipo 1 (bare-metal)** roda **diretamente sobre o hardware** (ex.: VMware ESXi, Hyper-V, KVM); quem roda sobre um SO hospedeiro é o **Tipo 2 (hosted)** (ex.: VirtualBox, VMware Workstation).",
     "tip": "Memorize: **Container = compartilha kernel do host** | **VM = possui Guest OS próprio** | **Hypervisor Tipo 1 = direto no hardware** | **Tipo 2 = sobre SO**.",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 50,
@@ -1297,7 +1346,8 @@
     "answer": "C",
     "explanation": "O analista de sistemas público está sujeito ao dever de **sigilo profissional**, aos princípios da Administração Pública (legalidade, impessoalidade, moralidade) e à **LGPD** (princípios da finalidade, necessidade e segurança). Usar credenciais privilegiadas para fins particulares configura grave violação ética, funcional (infração disciplinar) e legal (acesso indevido/vazamento de dados pessoais).",
     "tip": "Em questões de Ética e Sigilo Profissional no setor público, desconfie sempre de alternativas que flexibilizam regras por \"boa intenção\", \"amizade\", \"urgência informal\" ou \"sem deixar rastro\". A resposta certa sempre reforça legalidade, finalidade institucional, sigilo e rastreabilidade.",
-    "diagram_key": "security_cid"
+    "diagram_key": "security_cid",
+    "qtype": "mcq"
   },
   {
     "id": 51,
@@ -1323,7 +1373,8 @@
     "answer": "C",
     "explanation": "O texto conclui explicitamente: *\"Por isso, a cultura de segurança exige educação permanente dos usuários, combinada com controles técnicos bem configurados\"*, sintetizando o argumento central (alternativa C). As demais exageram ou contradizem o texto (*inúteis*, *invulnerabilidade absoluta*, *exclusivamente*).",
     "tip": "Desconfie sempre de alternativas com palavras absolutas (*exclusivamente, sempre, nunca, totalmente, inúteis*) quando o texto adota tom equilibrado.",
-    "diagram_key": "gramatica"
+    "diagram_key": "gramatica",
+    "qtype": "mcq"
   },
   {
     "id": 52,
@@ -1349,7 +1400,8 @@
     "answer": "B",
     "explanation": "**\"Conquanto\"** é sinônimo perfeito de **\"embora\"** (ambas são conjunções subordinativas **concessivas** e regem o verbo no modo subjuntivo: *Conquanto reduzam...*). Atenção às pegadinhas clássicas da AVANÇASP:\n- *Portanto / Logo* (A, E): **conclusivas**.\n- *Porquanto* (C): **causal / explicativa** (= porque).\n- *Contanto que* (D): **condicional** (= desde que).",
     "tip": "Memorize o trio de conjunções que derruba candidatos na AVANÇASP: **Conquanto** (= embora -> concessiva), **Porquanto** (= porque -> causal/explicativa), **Contanto que** (= desde que -> condicional).",
-    "diagram_key": "gramatica"
+    "diagram_key": "gramatica",
+    "qtype": "mcq"
   },
   {
     "id": 53,
@@ -1375,7 +1427,8 @@
     "answer": "C",
     "explanation": "Os três termos caracterizam substantivos imediatamente anteriores (*senha reutilizada*, *clique apressado*, *anexo fraudulento*), exercendo função de adjunto adnominal com valor de **adjetivo** (*reutilizada* e *apressado* são particípios empregados como adjetivos; *fraudulento* é adjetivo propriamente dito).",
     "tip": "Para identificar classes de palavras, verifique sempre a que termo a palavra se liga: se qualifica/caracteriza um **substantivo**, é **adjetivo**; se modifica verbo, adjetivo ou outro advérbio, é **advérbio**.",
-    "diagram_key": "gramatica"
+    "diagram_key": "gramatica",
+    "qtype": "mcq"
   },
   {
     "id": 54,
@@ -1401,7 +1454,8 @@
     "answer": "D",
     "explanation": "Regra número 1 de pontuação em concursos: **NUNCA se separa o sujeito do seu verbo com uma única vírgula!** Em (D), *\"Os analistas de sistemas da secretaria\"* é o sujeito e *\"revisaram\"* é o verbo — a vírgula entre eles é proibida. As demais estão corretas: (A) adjunto adverbial deslocado longo; (B) oração adjetiva explicativa entre vírgulas; (C) enumeração de termos coordenados; (E) aposto explicativo entre vírgulas.",
     "tip": "Na dúvida em questões de pontuação, ache primeiro o **sujeito**, o **verbo** e o **objeto direto/indireto**: nunca pode haver uma vírgula isolada separando Sujeito + Verbo ou Verbo + Complemento!",
-    "diagram_key": "gramatica"
+    "diagram_key": "gramatica",
+    "qtype": "mcq"
   },
   {
     "id": 55,
@@ -1427,7 +1481,8 @@
     "answer": "B",
     "explanation": "**\"Silêncio ensurdecedor\"** une duas ideias logicamente contraditórias num mesmo sintagma (silêncio = ausência de som; ensurdecedor = som altíssimo), caracterizando **paradoxo** (especificamente **oximoro**). Sobre os distratores: *Metonímia* = substituição por contiguidade; *Anáfora* = repetição de palavra no início de versos/frases; *Catacrese* = metáfora desgastada por falta de termo próprio (*pé da mesa, braço da cadeira*).",
     "tip": "Diferencie **Antítese** (oposição de ideias compatíveis: *dia e noite*, *riso e choro*) de **Paradoxo** (contradição lógica na mesma ideia: *silêncio ensurdecedor*, *fogo que arde sem se ver*).",
-    "diagram_key": "gramatica"
+    "diagram_key": "gramatica",
+    "qtype": "mcq"
   },
   {
     "id": 56,
@@ -1453,7 +1508,8 @@
     "answer": "C",
     "explanation": "Na transposição da voz ativa para a passiva analítica:\n- O objeto direto (*o novo módulo de auditoria*) vira **sujeito paciente**.\n- O verbo no pretérito perfeito (*implementaram*) vira locução `ser` no mesmo tempo (**foi**) + particípio (**implementado**).\n- O sujeito agente (*os analistas*) vira **agente da passiva** (*pelos analistas*).\nResultado exato: **\"O novo módulo de auditoria foi implementado pelos analistas.\"** (letra C).",
     "tip": "Ao passar da ativa para a passiva, o auxiliar **SER** deve ficar rigorosamente no **mesmo tempo verbal** do verbo original (*implementam -> é implementado*; *implementaram -> foi implementado*; *implementarão -> será implementado*).",
-    "diagram_key": "gramatica"
+    "diagram_key": "gramatica",
+    "qtype": "mcq"
   },
   {
     "id": 57,
@@ -1479,7 +1535,8 @@
     "answer": "A",
     "explanation": "1. **Anexo** é adjetivo e concorda com o substantivo (*as certidões* -> **anexas**). (Apenas a locução *em anexo* é invariável).\n2. **Meio** com sentido de *um pouco* é advérbio e permanece **invariável** (**meio** preocupada — nunca *meia preocupada*!).\n3. **Obrigado** é adjetivo e concorda em gênero e número com quem agradece (*as próprias analistas* -> **Obrigadas**).",
     "tip": "Trio de ouro de concordância nominal: **anexo/incluso** (concordam), **meio = um pouco** (invariável), **bastante = muito** (advérbio, invariável) vs **bastantes = muitos** (adjetivo/pronome, varia).",
-    "diagram_key": "gramatica"
+    "diagram_key": "gramatica",
+    "qtype": "mcq"
   },
   {
     "id": 58,
@@ -1505,7 +1562,8 @@
     "answer": "C",
     "explanation": "Em (C), *acesso* exige preposição **a** + artigo feminino **a** (*área restrita*) = **à área restrita**; e *proibido* rege preposição **a** sem artigo antes de plural indeterminado (*a pessoas*). Erros das demais: (A) *compatível* rege preposição **com** (*compatível com*); (B) **a** no singular antes de palavra no plural (*falhas*) **nunca** leva crase (*a falhas* ou *às falhas*); (D) *preferível* rege **a** (*preferível ao novo*); (E) proibida crase antes de verbo (*a configurar*).",
     "tip": "Regra infalível da crase: **`a` singular + palavra no plural = crase nem a pau!**",
-    "diagram_key": "crase"
+    "diagram_key": "crase",
+    "qtype": "mcq"
   },
   {
     "id": 59,
@@ -1531,7 +1589,8 @@
     "answer": "C",
     "explanation": "Em (C), **\"há\"** indica tempo decorrido (= faz cerca de duas horas), perfeitamente correto! Erros das demais: (A) explicação/causa usa **porque** (junto e sem acento); (B) substantivado precedido de artigo (\"o\") usa **porquê** (junto e com acento); (D) reparo/arrumação é **conserto** com S (*concerto* com C é musical); (E) alterar/corrigir é **retificar** (*ratificar* significa **confirmar**!).",
     "tip": "Parônimos favoritos da banca: **ratificar** (confirmar) vs **retificar** (corrigir); **conserto** (reparo) vs **concerto** (música); **mandado** (ordem judicial) vs **mandato** (cargo/procuração); **eminente** (ilustre/alto) vs **iminente** (prestes a acontecer).",
-    "diagram_key": "gramatica"
+    "diagram_key": "gramatica",
+    "qtype": "mcq"
   },
   {
     "id": 60,
@@ -1557,7 +1616,8 @@
     "answer": "B",
     "explanation": "Segundo o Manual de Redação da Presidência da República (3ª ed.):\n- **Prefeitos Municipais** recebem o tratamento de **Vossa Excelência** (abreviatura: **V. Exa.** — sem \"xª\" elevado, conforme a 3ª ed., e não se usa abreviação para o Presidente da República).\n- Usa-se **Vossa** quando se fala **COM** a autoridade; usa-se **Sua** quando se fala **A RESPEITO DE** (sobre) a autoridade.\n- **Vossa Magnificência** é para Reitores de Universidades; **Vossa Senhoria** é para demais autoridades e particulares.\n- A 3ª edição aboliu o uso de *Digníssimo (DD.)* e *Ilustríssimo (Ilmo.)*!",
     "tip": "Lembre da regra de ouro: **Vossa = COM quem eu falo**; **Sua = DE quem eu falo**. E **Prefeito = Vossa Excelência**!\n\n---\n\n## BLOCO II — MATEMÁTICA E RACIOCÍNIO LÓGICO (Q061 a Q070)",
-    "diagram_key": "redacao_oficial"
+    "diagram_key": "redacao_oficial",
+    "qtype": "mcq"
   },
   {
     "id": 61,
@@ -1583,7 +1643,8 @@
     "answer": "C",
     "explanation": "Calculamos o MDC(180, 252):\n- 180 = 2² × 3² × 5\n- 252 = 2² × 3² × 7\n- MDC(180, 252) = 2² × 3² = 4 × 9 = 36 metros (comprimento de cada pedaço).\n\nAtenção ao comando da questão: ela pediu **quantos pedaços** serão obtidos ao todo (e não o tamanho de cada pedaço, que é 36 na letra E!):\n- Do rolo de 180 m: 180 ÷ 36 = 5 pedaços.\n- Do rolo de 252 m: 252 ÷ 36 = 7 pedaços.\n- Total: 5 + 7 = 12 pedaços.",
     "tip": "Em questões de MDC, sempre confira se a banca quer o **tamanho** de cada parte (o próprio MDC = 36) ou a **quantidade total de partes** (180/36 + 252/36 = 12).",
-    "diagram_key": "math_formulas"
+    "diagram_key": "math_formulas",
+    "qtype": "mcq"
   },
   {
     "id": 62,
@@ -1609,7 +1670,8 @@
     "answer": "D",
     "explanation": "Se houve desconto de 25%, o valor pago (R4.500,00) corresponde a100\\% - 25\\% = 75\\%do preço original (P):\n0,75 × P = 4.500 ⇒ P = (4.500 / 0,75) = (4.500 × 4 / 3) = 1.500 × 4 = R  6.000,00\nAtenção à armadilha clássica (letra B): somar 25% sobre 4.500 dá 5.625, o que está ERRADO porque 25% de 6.000 é 1.500, não 1.125!",
     "tip": "Nunca \"devolva\" um desconto somando a mesma porcentagem sobre o valor já descontado. Monte sempre a equação 0,75 P = valor final.",
-    "diagram_key": "math_formulas"
+    "diagram_key": "math_formulas",
+    "qtype": "mcq"
   },
   {
     "id": 63,
@@ -1635,7 +1697,8 @@
     "answer": "B",
     "explanation": "Mais técnicos implica **menos** horas -> grandezas **inversamente proporcionais** (multiplica em linha reta!):\n5 × 18 = 9 × x ⇒ 90 = 9x ⇒ x = 10  horas.",
     "tip": "Em regra de três simples, sempre pergunte antes de multiplicar: \"se uma grandeza dobra, a outra dobra (direta -> cruza) ou cai pela metade (inversa -> multiplica reto)?\".",
-    "diagram_key": "math_formulas"
+    "diagram_key": "math_formulas",
+    "qtype": "mcq"
   },
   {
     "id": 64,
@@ -1661,7 +1724,8 @@
     "answer": "D",
     "explanation": "- Volume em metros cúbicos: V = 2,5 × 2,0 × 1,2 = 5,0 × 1,2 = 6,0 m³.\n- Conversão fundamental de medidas: **1 m³ = 1.000 litros** (e 1 dm³ = 1 litro).\n- Logo: 6,0 × 1.000 = 6.000 litros.",
     "tip": "Memorize as 3 conversões de medidas mais cobradas pela AVANÇASP: 1 m³ = 1.000 L; 1 hectare = 10.000 m²; 1 hora = 60 min = 3.600 s.",
-    "diagram_key": "math_formulas"
+    "diagram_key": "math_formulas",
+    "qtype": "mcq"
   },
   {
     "id": 65,
@@ -1687,7 +1751,8 @@
     "answer": "E",
     "explanation": "Use sempre a relação Soma = Média × Quantidade:\n- Soma inicial das idades dos 5 analistas: 5 × 32 = 160.\n- Nova soma com 6 analistas: 6 × 34 = 204.\n- Idade do 6º analista: 204 - 160 = 44 anos.",
     "tip": "Quando a questão der médias antes e depois de entrar/sair um elemento, transforme imediatamente cada média em **Soma Total** — a resposta sai em duas multiplicações e uma subtração!",
-    "diagram_key": "math_formulas"
+    "diagram_key": "math_formulas",
+    "qtype": "mcq"
   },
   {
     "id": 66,
@@ -1713,7 +1778,8 @@
     "answer": "C",
     "explanation": "Primeiro convertemos o tempo para **meses** (pois a taxa pedida é mensal):\n- t = 1 ano e  4 meses = 12 + 4 = 16 meses.\n- Aplicando J = C × i × t:\n1.200 = 5.000 × i × 16 ⇒ 1.200 = 80.000 · i ⇒ i = (1.200 / 80.000) = (12 / 800) = (3 / 200) = 0,015 = 1,5% ao mês.\nConferência: 5.000 × 0,015 × 16 = 75 × 16 = 1.200.",
     "tip": "Sempre converta o tempo para a unidade pedida na taxa antes de aplicar J = C · i · t.",
-    "diagram_key": "math_formulas"
+    "diagram_key": "math_formulas",
+    "qtype": "mcq"
   },
   {
     "id": 67,
@@ -1739,7 +1805,8 @@
     "answer": "B",
     "explanation": "- Percentual de rede: 100% - (35% + 40%) = 100% - 75% = 25%.\n- Total de chamados de rede: 25% de 400 = (1 / 4) × 400 = 100 chamados.\n- Chamados críticos de rede: 20% de 100 = 20 chamados.",
     "tip": "\"De\" em matemática é multiplicação: 20%  de  25%  de  400 = 0,20 × 0,25 × 400 = 0,05 × 400 = 20.",
-    "diagram_key": "math_formulas"
+    "diagram_key": "math_formulas",
+    "qtype": "mcq"
   },
   {
     "id": 68,
@@ -1765,7 +1832,8 @@
     "answer": "D",
     "explanation": "A soma dos ângulos internos de qualquer triângulo é sempre **180°**.\nSe o terceiro ângulo mede x, o segundo mede 2x:\n54° + 2x + x = 180° ⇒ 3x = 126° ⇒ x = 42°\nOs três ângulos são: 54°, 42° e 2 × 42° = 84°.\nPortanto, o maior ângulo mede **84°**.",
     "tip": "Lembre: soma dos ângulos internos de um triângulo = 180°; de um quadrilátero = 360°; ângulos complementares somam 90°; suplementares somam 180°.",
-    "diagram_key": "math_formulas"
+    "diagram_key": "math_formulas",
+    "qtype": "mcq"
   },
   {
     "id": 69,
@@ -1791,7 +1859,8 @@
     "answer": "C",
     "explanation": "Temos P → Q, onde P = *\"não há energia elétrica\"* e Q = *\"o servidor será desligado\"*.\nA equivalência **contrapositiva** inverte a ordem e nega ambas as partes (¬ Q → ¬ P):\n- ¬ Q: *\"o servidor não for desligado\"*\n- ¬ P: *\"há energia elétrica\"* (negação de \"não há energia elétrica\")\nLogo: **\"Se o servidor não for desligado, então há energia elétrica\"** (letra C).\nAs alternativas A (¬ P → ¬ Q, inversa) e B (Q → P, recíproca) são falácias clássicas que NÃO equivalem à condicional original!",
     "tip": "Regra da Contrapositiva: **Inverte tudo e Nega tudo** (P → Q ≡ ¬ Q → ¬ P).",
-    "diagram_key": "logic_table"
+    "diagram_key": "logic_table",
+    "qtype": "mcq"
   },
   {
     "id": 70,
@@ -1817,7 +1886,8 @@
     "answer": "D",
     "explanation": "Representando por diagramas de Venn:\n- O conjunto **Analistas de Sistemas (A)** está totalmente contido no conjunto **Sabem Programar (P)**: A ⊆ P.\n- Existe ao menos um elemento na interseção entre **Servidores Municipais (S)** e **Analistas de Sistemas (A)**: S ∩ A ≠ ∅.\n- Como todo elemento de A pertence a P, esse elemento que está em S ∩ A obrigatoriamente também está em S ∩ P.\nLogo, conclui-se necessariamente que **\"Alguns servidores municipais sabem programar\"** (letra D).",
     "tip": "Em diagramas lógicos, \"Todo A é B\" desenha A dentro de B — isso **nunca** permite inverter para \"Todo B é A\" (letra B é a pegadinha mais clássica!).\n\n---\n\n## BLOCO III — CONHECIMENTOS ESPECÍFICOS: ANALISTA DE SISTEMAS (Q071 a Q100)",
-    "diagram_key": "logic_table"
+    "diagram_key": "logic_table",
+    "qtype": "mcq"
   },
   {
     "id": 71,
@@ -1843,7 +1913,8 @@
     "answer": "B",
     "explanation": "- **Cascata (Waterfall):** sequencial rígido (Requisitos -> Projeto -> Implementação -> Testes -> Manutenção); só funciona bem quando requisitos são estáveis e bem compreendidos desde o início; software executável só aparece tarde.\n- **Espiral (Barry Boehm):** evolucionário/iterativo orientado a **riscos** — cada volta da espiral passa por 4 quadrantes: (1) Determinação de objetivos, (2) **Análise de riscos**, (3) Desenvolvimento e testes, (4) Planejamento da próxima iteração.",
     "tip": "Viu **\"análise de riscos\"** em questão de modelo de ciclo de vida? Marque **Modelo Espiral** sem hesitar!",
-    "diagram_key": "eng_sw"
+    "diagram_key": "eng_sw",
+    "qtype": "mcq"
   },
   {
     "id": 72,
@@ -1869,7 +1940,8 @@
     "answer": "B",
     "explanation": "- **Kanban:** gestão visual do fluxo de trabalho, foco em **fluxo contínuo** (não exige Sprints nem papéis prescritivos como Scrum), **limitação de WIP** (Work In Progress) e melhoria contínua (Kaizen).\n- **XP (Extreme Programming):** foco em excelência técnica de engenharia — **Programação em Pares** (dois devs no mesmo código: piloto e navegador), **TDD** (escreve o teste *antes* do código de produção: *Red -> Green -> Refactor*), integração contínua, refatoração, código coletivo e cliente presente.",
     "tip": "Associe: **Kanban = quadro visual + fluxo contínuo + limite de WIP** | **XP = Pair Programming + TDD + Refatoração + Integração Contínua**.",
-    "diagram_key": "eng_sw"
+    "diagram_key": "eng_sw",
+    "qtype": "mcq"
   },
   {
     "id": 73,
@@ -1895,7 +1967,8 @@
     "answer": "C",
     "explanation": "Os principais elementos gráficos do **BPMN 2.0**:\n- **Eventos (Círculos):** algo que acontece (Início = borda fina; Intermediário = borda dupla; Fim = borda grossa).\n- **Atividades / Tarefas (Retângulos de cantos arredondados):** trabalho executado.\n- **Gateways (Losangos):** controlam ramificações/junções do fluxo — **Exclusivo (XOR, com X)** segue apenas um caminho; **Paralelo (AND, com +)** dispara/sincroniza todos os caminhos; **Inclusivo (OR, com O)** segue um ou mais caminhos verdadeiros.\n- **Piscinas (Pools) e Raias (Lanes):** organizam participantes/organizações e papéis/setores.",
     "tip": "Decore o trio de formas do BPMN: **Círculo = Evento** | **Retângulo arredondado = Atividade** | **Losango = Gateway** (`X` exclusivo, `+` paralelo, `O` inclusivo).",
-    "diagram_key": "uml_diagram"
+    "diagram_key": "uml_diagram",
+    "qtype": "mcq"
   },
   {
     "id": 74,
@@ -1921,7 +1994,8 @@
     "answer": "B",
     "explanation": "- **Agregação (todo-parte fraca):** losango **vazio (branco)** do lado do **TODO**. A parte pode continuar existindo sem o todo (ex.: *Turma* e *Aluno*).\n- **Composição (todo-parte forte):** losango **preenchido (preto)** do lado do **TODO**. Ciclo de vida dependente — destruiu o todo, destrói a parte (ex.: *NotaFiscal* e *ItemNotaFiscal*).\n- Seta triangular vazia (letra C) é **Generalização/Herança** (linha contínua) ou **Realização de Interface** (linha tracejada).",
     "tip": "Macete visual infalível: **Composição = Losango Cheio (forte)** | **Agregação = Losango Vazio (fraco)** — e o losango fica SEMPRE encostado no **TODO**!",
-    "diagram_key": "uml_diagram"
+    "diagram_key": "uml_diagram",
+    "qtype": "mcq"
   },
   {
     "id": 75,
@@ -1947,7 +2021,8 @@
     "answer": "E",
     "explanation": "A letra E é claramente incorreta: **testes unitários** validam a menor unidade testável do código (função, método ou classe) e são escritos e executados pelos **desenvolvedores** durante a codificação (em ambiente de desenvolvimento/CI), **nunca** pelo usuário final em produção! A sequência clássica dos 4 níveis de teste é: **Unitário -> Integração -> Sistema -> Aceitação (Homologação)**.",
     "tip": "Memorize as 3 duplas clássicas de testes: **Caixa-Preta** (funcional/entradas-saídas) vs **Caixa-Branca** (estrutural/código interno); **Alfa** (no ambiente do desenvolvedor) vs **Beta** (no ambiente do cliente); **Regressão** (retestar após mudança para garantir que nada quebrou).",
-    "diagram_key": "eng_sw"
+    "diagram_key": "eng_sw",
+    "qtype": "mcq"
   },
   {
     "id": 76,
@@ -1973,7 +2048,8 @@
     "answer": "B",
     "explanation": "- **Busca Binária** (em vetor **ordenado**): divide o espaço de busca pela metade a cada passo -> complexidade **O(log n)** (letra B correta!).\n- Erros das demais:\n  - (A) Invertido: na BST, subárvore esquerda tem valores **menores** e direita tem valores **maiores**.\n  - (C) Tabela Hash tem tempo **médio O(1)** (constante!).\n  - (D) Raiz -> Esquerda -> Direita é **pré-ordem**; **em-ordem (in-order)** é **Esquerda -> Raiz -> Direita** (que imprime uma BST em ordem crescente!); **pós-ordem** é Esquerda -> Direita -> Raiz.\n  - (E) Busca linear no pior caso percorre todo o vetor -> **O(n)**.",
     "tip": "Ordem crescente de complexidade Big-O (do mais rápido ao mais lento): O(1) < O(log n) < O(n) < O(n log n) < O(n²) < O(2^n).",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 77,
@@ -1999,7 +2075,8 @@
     "answer": "C",
     "explanation": "Em Java e C#, uma classe só pode estender (`extends` / `:`) **uma única classe pai** (herança simples de classes), mas pode implementar (`implements` / `:`) **várias interfaces** simultaneamente (simulando polimorfismo múltiplo de contratos). Erros das demais: (A) classes abstratas **não** podem ser instanciadas diretamente; (D) interfaces definem contratos de comportamento (e constantes), não estado de instância; (E) `final`/`sealed` **impede** sobrescrita/herança.",
     "tip": "Saiba também a diferença entre **Sobrecarga (*Overloading*)** (mesmo nome de método na mesma classe com assinaturas/parâmetros diferentes — tempo de compilação) e **Sobrescrita (*Overriding*)** (subclasse redefine método da superclasse com mesma assinatura — polimorfismo em tempo de execução).",
-    "diagram_key": "uml_diagram"
+    "diagram_key": "uml_diagram",
+    "qtype": "mcq"
   },
   {
     "id": 78,
@@ -2025,7 +2102,8 @@
     "answer": "D",
     "explanation": "Trata-se da implementação recursiva clássica do **fatorial** (n!):\n- `calcular(5)` = 5 × calcular(4)\n- `calcular(4)` = 4 × calcular(3)\n- `calcular(3)` = 3 × calcular(2)\n- `calcular(2)` = 2 × calcular(1)\n- `calcular(1)` = 1 (caso base!)\nMultiplicando na volta da pilha de recursão: 5 × 4 × 3 × 2 × 1 = 120.",
     "tip": "Toda função recursiva precisa de um **caso base (condição de parada)** — sem ele, ocorre estouro da pilha de chamadas (*Stack Overflow*).",
-    "diagram_key": "dev_web"
+    "diagram_key": "dev_web",
+    "qtype": "mcq"
   },
   {
     "id": 79,
@@ -2051,7 +2129,8 @@
     "answer": "B",
     "explanation": "Comparativo clássico de concursos:\n- **SOAP (Simple Object Access Protocol):** **protocolo** padronizado; formato **XML** (Envelope, Header, Body); contrato formal via **WSDL**; suporte robusto a padrões corporativos (**WS-Security**, WS-ReliableMessaging); independente de transporte (HTTP, SMTP, JMS).\n- **REST (Representational State Transfer):** **estilo arquitetural** sobre HTTP; usa recursos identificados por **URIs** e verbos HTTP (`GET`, `POST`, `PUT`, `DELETE`); leve e flexível (**JSON** predominante, mas aceita XML/texto); *stateless* (sem estado no servidor); documentação comum via OpenAPI/Swagger.",
     "tip": "Associe direto: **SOAP = XML + WSDL + Protocolo** | **REST = Estilo Arquitetural + HTTP + URI + JSON + Stateless**.",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 80,
@@ -2077,7 +2156,8 @@
     "answer": "B",
     "explanation": "Distinção clássica em APIs REST:\n- **`401 Unauthorized`:** falha de **autenticação** (quem é você? Token ausente, inválido ou expirado).\n- **`403 Forbidden`:** falha de **autorização** (eu sei quem você é, mas você está proibido de acessar este recurso).\n- Outros importantes: `200 OK`, `201 Created` (criação via POST), `204 No Content` (sucesso sem corpo), `400 Bad Request` (sintaxe/payload inválido), `404 Not Found`, `500 Internal Server Error`, `503 Service Unavailable`.",
     "tip": "Decore a dupla campeã de APIs: **401 = Não autenticado** | **403 = Autenticado, mas sem permissão (Proibido)**.",
-    "diagram_key": "eng_sw"
+    "diagram_key": "eng_sw",
+    "qtype": "mcq"
   },
   {
     "id": 81,
@@ -2103,7 +2183,8 @@
     "answer": "C",
     "explanation": "**Prepared Statements (consultas parametrizadas)** fazem o SGBD compilar o plano SQL antes de vincular os parâmetros como valores literais — assim, mesmo que um atacante digite `' OR '1'='1`, o banco trata o texto como dado literal, nunca como comando SQL! Além disso, aplica-se o **princípio do menor privilégio** (oposto da letra D) e validação sempre no **servidor** (validação só em JS pode ser burlada facilmente).",
     "tip": "Viu **SQL Injection**? A defesa número 1 sempre é **Prepared Statements (consultas parametrizadas)**! Viu **XSS (Cross-Site Scripting)**? A defesa número 1 é **escapar/sanitizar saídas HTML + Content Security Policy (CSP)**.",
-    "diagram_key": "sql_joins"
+    "diagram_key": "sql_joins",
+    "qtype": "mcq"
   },
   {
     "id": 82,
@@ -2129,7 +2210,8 @@
     "answer": "B",
     "explanation": "Comportamento exato dos JOINs em SQL:\n- **`INNER JOIN`**: retorna somente as linhas que têm correspondência nas **duas** tabelas (descartaria os 2 departamentos vazios).\n- **`LEFT JOIN` (ou `LEFT OUTER JOIN`)**: retorna **todas** as linhas da tabela à **esquerda** (`DEPARTAMENTO`) e as correspondentes da direita (`FUNCIONARIO`); onde não houver correspondência, preenche com **`NULL`**.\n- **`RIGHT JOIN`**: retorna todas da tabela à direita.\n- **`FULL OUTER JOIN`**: retorna todas de ambas as tabelas.\n- **`CROSS JOIN`**: produto cartesiano (letra E).",
     "tip": "Lembre: `LEFT JOIN` preserva tudo da tabela que aparece **antes** (à esquerda) da palavra `LEFT JOIN`.",
-    "diagram_key": "sql_joins"
+    "diagram_key": "sql_joins",
+    "qtype": "mcq"
   },
   {
     "id": 83,
@@ -2155,7 +2237,8 @@
     "answer": "B",
     "explanation": "Ações referenciais de chave estrangeira em SQL:\n- **`RESTRICT` / `NO ACTION`** (padrão): bloqueia exclusão/atualização do pai se houver filhos.\n- **`ON DELETE CASCADE`**: exclui automaticamente os registros filhos dependentes (atenção ao risco de exclusão em cascata acidental!).\n- **`ON DELETE SET NULL`**: define a FK nos registros filhos como `NULL` (exige que a coluna FK aceite `NULL`).\n- **`ON DELETE SET DEFAULT`**: atribui o valor padrão definido para a coluna FK.",
     "tip": "Conheça também os 4 tipos de integridade em BD: **Integridade de Entidade** (PK não pode ser nula nem duplicada), **Integridade Referencial** (FK deve apontar para PK existente ou ser nula), **Integridade de Domínio** (tipo/intervalo/CHECK válidos) e **Integridade de Usuário** (regras de negócio).",
-    "diagram_key": "sql_joins"
+    "diagram_key": "sql_joins",
+    "qtype": "mcq"
   },
   {
     "id": 84,
@@ -2181,7 +2264,8 @@
     "answer": "B",
     "explanation": "- **`BEGIN` / `START TRANSACTION`**: inicia a transação.\n- **`COMMIT`**: confirma permanentemente todas as alterações realizadas na transação.\n- **`ROLLBACK`**: desfaz todas as alterações realizadas desde o início da transação (ou até um **`SAVEPOINT`** específico, se usado `ROLLBACK TO SAVEPOINT nome`).",
     "tip": "Em controle de concorrência, saiba também o que é **Deadlock** (impasse): duas ou mais transações ficam bloqueadas eternamente esperando recursos bloqueados uma pela outra (o SGBD detecta e aborta/faz rollback em uma delas).",
-    "diagram_key": "sql_acid"
+    "diagram_key": "sql_acid",
+    "qtype": "mcq"
   },
   {
     "id": 85,
@@ -2207,7 +2291,8 @@
     "answer": "B",
     "explanation": "Quadro definitivo de Backup (campeão absoluto em concursos!):\n- **Completo (Full):** copia TUDO. Gravação mais lenta, ocupa mais espaço, **restauração mais rápida** (só precisa dele).\n- **Diferencial:** copia tudo o que mudou desde o **último Full**. Gravação intermediária (cresce a cada dia); restauração rápida (**último Full + último Diferencial**).\n- **Incremental:** copia apenas o que mudou desde o **último backup de qualquer tipo** (Full ou Incremental anterior). **Gravação mais rápida e menor espaço**, porém **restauração mais lenta e sensível** (precisa do **último Full + TODOS os incrementais na sequência**!).",
     "tip": "Decore a regra de restauração: **Diferencial = Full + Último Diferencial (2 etapas)** | **Incremental = Full + Todos os Incrementais (cadeia completa)**.",
-    "diagram_key": "backup_types"
+    "diagram_key": "backup_types",
+    "qtype": "mcq"
   },
   {
     "id": 86,
@@ -2233,7 +2318,8 @@
     "answer": "B",
     "explanation": "- **PostgreSQL:** open-source (licença permissiva), objeto-relacional, **MVCC**, linguagem procedural **PL/pgSQL**, excelente suporte a `JSONB` e extensões como PostGIS.\n- **SQL Server (Microsoft):** linguagem procedural **T-SQL (Transact-SQL)** — não PL/SQL!\n- **Oracle:** linguagem procedural **PL/SQL** (suporta triggers, materialized views, particionamento, RAC etc.).\n- **MySQL:** o motor padrão com suporte a **ACID, transações e chaves estrangeiras** é o **`InnoDB`** (o antigo `MyISAM` **não** suporta transações ACID nem integridade referencial por FK!).",
     "tip": "Associe cada SGBD à sua linguagem procedural: **Oracle = PL/SQL** | **SQL Server = T-SQL** | **PostgreSQL = PL/pgSQL** | **MySQL = InnoDB (ACID)**.",
-    "diagram_key": "sql_joins"
+    "diagram_key": "sql_joins",
+    "qtype": "mcq"
   },
   {
     "id": 87,
@@ -2259,7 +2345,8 @@
     "answer": "C",
     "explanation": "Em uma rede `/24`, restam 32 - 24 = 8 bits para a porção de host:\n- Total de endereços no bloco: 2^8 = 256 (de `.0` até `.255`).\n- Subtraem-se **2 endereços reservados**: o primeiro (`.0`, endereço de **rede**) e o último (`.255`, endereço de **broadcast**).\n- Endereços utilizáveis para hosts: 2^h - 2 = 2^8 - 2 = 256 - 2 = 254 (de `192.168.10.1` até `192.168.10.254`).",
     "tip": "Fórmula mágica de hosts IPv4 em CIDR `/n`: **2^((32 - n)) - 2**. Exemplos rápidos: `/24` -> 254 hosts; `/25` -> 126 hosts; `/26` -> 62 hosts; `/27` -> 30 hosts; `/28` -> 14 hosts; `/30` -> 2 hosts (links ponto-a-ponto).",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 88,
@@ -2285,7 +2372,8 @@
     "answer": "A",
     "explanation": "- **VLAN (IEEE 802.1Q):** segmentação **lógica** na Camada 2 (switch) -> cria múltiplos domínios de broadcast isolados, melhora desempenho e segurança (ex.: separar VLAN Financeiro de VLAN Visitantes).\n- **NAT:** traduz endereços IP privados (RFC 1918: `10.x.x.x`, `172.16.x.x–172.31.x.x`, `192.168.x.x`) em IPs públicos para acesso à internet (NÃO é criptografia!).\n- **VPN:** cria um **túnel criptografado** seguro sobre uma rede pública (internet), permitindo acesso remoto seguro à rede privada corporativa (ex.: IPsec, OpenVPN, WireGuard).",
     "tip": "Memorize as 3 faixas de IP privado (RFC 1918): **`10.0.0.0/8`**, **`172.16.0.0/12`** (`172.16` a `172.31`) e **`192.168.0.0/16`**.",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 89,
@@ -2311,7 +2399,8 @@
     "answer": "A",
     "explanation": "Mapa dos diretórios Linux mais cobrados pela AVANÇASP:\n- **`/etc`**: arquivos de **configuração** do sistema e aplicativos (ex.: `/etc/passwd`, `/etc/fstab`, `/etc/hosts`).\n- **`/var`**: dados **variáveis** (logs em `/var/log`, filas de impressão, bancos, spools).\n- **`/boot`**: kernel (`vmlinuz`) e bootloader (GRUB).\n- **`/home`**: diretórios pessoais dos usuários comuns (o do administrador é `/root`).\n- **`/bin` e `/sbin`**: binários essenciais (usuários e superusuário/administração).\n- **`/tmp`**: arquivos temporários.\n- **`/dev`**: arquivos de dispositivos.\nE no `systemd`: `systemctl start/stop/restart/status/enable <serviço>`.",
     "tip": "Decore os 4 diretórios campeões de prova: **`/etc`** (configurações), **`/var/log`** (logs), **`/boot`** (inicialização/kernel) e **`/root`** (home do superusuário).",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 90,
@@ -2337,7 +2426,8 @@
     "answer": "B",
     "explanation": "Comandos essenciais de administração Linux:\n- **`ps aux` / `top` / `htop`**: visualizar processos em execução (`kill` encerra processos pelo PID).\n- **`grep`**: buscar padrões/strings dentro de arquivos ou saídas de texto.\n- **`df -h`**: espaço em disco dos sistemas de arquivos (`du -sh`: tamanho de diretórios).\n- **`free -h`**: uso de memória RAM e swap.\n- **`tar`**: compactação/empacotamento de arquivos.\n- **`tail -f`**: acompanhar em tempo real o final de um arquivo de log.",
     "tip": "O comando **`grep`** (filtrar linhas por padrão) e **`tail -f`** (monitorar logs ao vivo) são presença constante em provas de Analista de Sistemas!",
-    "diagram_key": "linux_win"
+    "diagram_key": "linux_win",
+    "qtype": "mcq"
   },
   {
     "id": 91,
@@ -2363,7 +2453,8 @@
     "answer": "B",
     "explanation": "- **DMZ (Zona Desmilitarizada):** sub-rede \"tampão\" entre a internet (não confiável) e a LAN interna (confiável), abrigando serviços acessíveis externamente (servidor Web, e-mail, proxy reverso). Se um servidor na DMZ for comprometido, o invasor ainda não tem acesso livre à LAN interna!\n- **IDS (*Intrusion Detection System*):** **Detecta** e gera alertas (passivo — não bloqueia).\n- **IPS (*Intrusion Prevention System*):** **Detecta e Bloqueia/Previne** ativamente (atua *in-line* no tráfego).",
     "tip": "Olhe a letra do meio da sigla: I**D**S = **D**etecção (avisa); I**P**S = **P**revenção (bloqueia).",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 92,
@@ -2389,7 +2480,8 @@
     "answer": "B",
     "explanation": "- **Certificado Digital (X.509):** documento eletrônico emitido por uma **Autoridade Certificadora (AC)** que vincula uma entidade à sua **CHAVE PÚBLICA** (a chave privada NUNCA vai no certificado e NUNCA é compartilhada!). Possui validade e pode ser revogado via **LCR/CRL** ou **OCSP**.\n- **Assinatura Digital:** calcula-se o **hash** do documento e cifra-se esse hash com a **chave PRIVADA do remetente**. Qualquer pessoa valida usando a **chave PÚBLICA do remetente**. Garante: **Autenticidade, Integridade e Não Repúdio** — **NÃO garante confidencialidade** (o documento pode ser lido normalmente; para sigilo, cifra-se o conteúdo com a chave pública do destinatário ou chave simétrica).",
     "tip": "A afirmação \"assinatura digital garante confidencialidade\" é uma das **pegadinhas nº 1** de segurança em concursos! Assinatura = **A-I-N** (Autenticidade, Integridade, Não repúdio).",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 93,
@@ -2415,7 +2507,8 @@
     "answer": "B",
     "explanation": "- **RPO (*Recovery Point Objective* — Ponto de Recuperação):** olha para o **passado** — quanto de **dados** podemos aceitar perder (define a frequência dos backups/replicação). Ex.: RPO = 15 min -> precisa replicar/fazer backup a cada 15 min.\n- **RTO (*Recovery Time Objective* — Tempo de Recuperação):** olha para o **futuro** — quanto **tempo** o sistema pode ficar fora do ar até voltar a operar.\n- Quanto **menores** (mais próximos de zero) o RPO e o RTO, **maior** o investimento necessário (alta disponibilidade/replicação síncrona).",
     "tip": "Macete instantâneo: **RP**O = **P**erda de dados (ponto no tempo); **RT**O = **T**empo de parada (downtime máximo).",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 94,
@@ -2441,7 +2534,8 @@
     "answer": "B",
     "explanation": "Segundo o art. 5º, II da LGPD, **dado pessoal sensível** é aquele sobre:\n- **origem racial ou étnica**;\n- **convicção religiosa**;\n- **opinião política**;\n- **filiação a sindicato ou a organização de caráter religioso, filosófico ou político**;\n- **dado referente à saúde ou à vida sexual**;\n- **dado genético ou biométrico**, quando vinculado a uma pessoa natural.\n\n**Atenção:** CPF, RG, endereço, salário e dados bancários são dados pessoais comuns (importantes e protegidos, mas **NÃO** são classificados como \"sensíveis\" no rol taxativo do art. 5º, II da LGPD!). Além disso, **dados anonimizados** (letra E) em regra **não** são considerados dados pessoais pela LGPD, salvo se o processo de anonimização puder ser revertido.",
     "tip": "A pegadinha clássica da LGPD é colocar **CPF / dado financeiro / salário** como se fosse \"dado pessoal sensível\". Não caia nessa!",
-    "diagram_key": "lgpd_roles"
+    "diagram_key": "lgpd_roles",
+    "qtype": "mcq"
   },
   {
     "id": 95,
@@ -2467,7 +2561,8 @@
     "answer": "D",
     "explanation": "A alternativa D está **incorreta**: o art. 23, III da LGPD determina expressamente que as pessoas jurídicas de direito público (como Prefeituras) **DEVEM indicar um Encarregado** quando realizarem operações de tratamento de dados pessoais, bem como adotar medidas de segurança técnicas e administrativas (art. 46). As demais alternativas (A, B, C e E) refletem fielmente os arts. 6º, 7º, 18 e 23 da LGPD.",
     "tip": "Guarde a diferença: o Poder Público **pode** dispensar consentimento para execução de políticas públicas e cumprimento de obrigação legal, mas **NÃO** está dispensado de transparência, finalidade, segurança nem de nomear Encarregado (DPO)!",
-    "diagram_key": "lgpd_roles"
+    "diagram_key": "lgpd_roles",
+    "qtype": "mcq"
   },
   {
     "id": 96,
@@ -2493,7 +2588,8 @@
     "answer": "A",
     "explanation": "Na ITIL, saiba distinguir as 3 siglas de acordos:\n- **SLA (*Service Level Agreement*):** acordo entre o **provedor de TI e o cliente** (externo ou interno de negócio).\n- **OLA (*Operational Level Agreement*):** acordo interno entre **equipes da própria TI** (ex.: Service Desk e equipe de Banco de Dados) para sustentar o SLA.\n- **UC (*Underpinning Contract* / Contrato de Apoio):** contrato formal entre a TI e um **fornecedor externo** terceirizado.",
     "tip": "Decore a escada de acordos ITIL: **Cliente <-> TI = SLA** | **TI <-> TI = OLA** | **TI <-> Fornecedor Externo = UC**.",
-    "diagram_key": "itil_incident"
+    "diagram_key": "itil_incident",
+    "qtype": "mcq"
   },
   {
     "id": 97,
@@ -2519,7 +2615,8 @@
     "answer": "B",
     "explanation": "Em governança e contratação de TI no setor público (jurisprudência pacífica do TCU e boas práticas da IN SGD/ME nº 94/2022 e Lei nº 14.133/2021):\n- Deve-se priorizar **remuneração vinculada a resultados/entregas e SLAs** (níveis mínimos de serviço), e não mera alocação de postos/horas sem mensuração.\n- **Estudo Técnico Preliminar (ETP)** e análise de viabilidade são feitos na **fase preparatória (planejamento)**, *antes* da licitação/contratação!\n- Governança de TI (COBIT) é responsabilidade da **alta direção / conselho**, sempre alinhada às metas institucionais.",
     "tip": "Em gestão de contratos de TI no setor público, guarde: **Planejar antes (ETP/TR)** -> **Medir por entregas e SLAs** -> **Fiscalizar formalmente (Fiscal Técnico + Fiscal Administrativo + Gestor do Contrato)**.",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 98,
@@ -2545,7 +2642,8 @@
     "answer": "D",
     "explanation": "Os 4 modelos de implantação de nuvem definidos pelo NIST:\n- **Nuvem Pública:** infraestrutura provisionada para uso aberto ao público em geral (compartilhada, multi-tenant; ex.: AWS, Azure, GCP).\n- **Nuvem Privada:** infraestrutura exclusiva para uma única organização (on-premises ou hospedada).\n- **Nuvem Comunitária:** infraestrutura compartilhada por várias organizações com interesses/requisitos comuns (ex.: consórcio de municípios ou universidades públicas).\n- **Nuvem Híbrida:** composição de duas ou mais nuvens distintas (tipicamente **Privada + Pública**) que permanecem entidades únicas, porém integradas por tecnologia padronizada para portabilidade de dados e aplicações (como *cloud bursting* em picos de carga).",
     "tip": "Não confunda **Modelos de Serviço** (IaaS, PaaS, SaaS) com **Modelos de Implantação** (Pública, Privada, Comunitária, Híbrida)!",
-    "diagram_key": "eng_sw"
+    "diagram_key": "eng_sw",
+    "qtype": "mcq"
   },
   {
     "id": 99,
@@ -2571,7 +2669,8 @@
     "answer": "B",
     "explanation": "- **Kubernetes (K8s):** principal orquestrador de containers do mercado — gerencia **Pods**, escalonamento automático, *rolling updates*, balanceamento de carga e autorrecuperação.\n- **Microsserviços:** decompõem a aplicação em serviços pequenos, fracamente acoplados, independentemente implantáveis e geralmente com base de dados própria (o oposto de **monólito**, descrito na letra A).\n- **CI/CD:** *Continuous Integration / Continuous Delivery (ou Deployment)* — automação de build, testes e entrega contínua de software.\n- **API Gateway:** ponto único de entrada para clientes consumirem microsserviços (roteamento, autenticação/autorização, rate limiting, logging).\n- Containers são **efêmeros** (stateless); dados persistentes devem ficar em **Volumes** externos ou bancos gerenciados.",
     "tip": "Trio de ouro de Arquitetura Moderna: **Docker** (empacota/executa containers) + **Kubernetes** (orquestra containers em cluster) + **CI/CD** (integração e entrega contínua automatizadas).",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 100,
@@ -2597,7 +2696,8 @@
     "answer": "B",
     "explanation": "A alternativa B sintetiza perfeitamente os tópicos *\"documentação técnica; treinamento de usuários; suporte técnico especializado; ética e sigilo profissional\"* do edital:\n- **Manifesto Ágil** valoriza *\"software em funcionamento mais que documentação abrangente\"*, o que **NÃO** significa proibir documentação — documenta-se o necessário para sustentar manutenção e continuidade!\n- Reter código/senhas corporativas como \"segredo pessoal\" (letra C) viola frontalmente a ética profissional e o interesse público (patrimônio da Administração).\n- **Níveis de Suporte:** **N1** (Service Desk — triagem e resoluções rápidas/conhecidas), **N2** (suporte técnico aprofundado de infraestrutura/sistemas), **N3** (especialistas/desenvolvedores/fornecedores — correção de bugs em código, patches, problemas complexos de BD).",
     "tip": "Memorize os 3 níveis de suporte técnico (**N1 = triagem/primeiro contato; N2 = análise técnica especializada; N3 = engenharia/código/alta complexidade**).",
-    "diagram_key": "uml_diagram"
+    "diagram_key": "uml_diagram",
+    "qtype": "mcq"
   },
   {
     "id": 101,
@@ -2623,7 +2723,8 @@
     "answer": "C",
     "explanation": "O último período sintetiza a tese central: *\"Investir na governança de dados é, portanto, investir na eficiência de cada política pública\"*, complementando a ideia de que indicadores confiáveis embasam melhores decisões (letra C). As alternativas A, B e D contradizem frontalmente o texto; (E) extrapola, pois o texto diz *\"comparável ao orçamento financeiro\"*, e não que o orçamento perdeu importância.",
     "tip": "Fique atento a **extrapolações** (letra E): dizer que X é \"comparável a Y\" não significa que \"Y deixou de ter importância\".",
-    "diagram_key": "gramatica"
+    "diagram_key": "gramatica",
+    "qtype": "mcq"
   },
   {
     "id": 102,
@@ -2649,7 +2750,8 @@
     "answer": "B",
     "explanation": "- **Todavia** (assim como *mas, porém, contudo, entretanto, no entanto*): conjunção coordenativa **adversativa** (oposição/contraste).\n- **Portanto** (assim como *logo, por isso, pois [posposto ao verbo], assim, destarte*): conjunção coordenativa **conclusiva**.",
     "tip": "Decore os dois blocos mais cobrados de conjunções coordenativas: **Adversativas** (*mas, porém, contudo, todavia, entretanto, no entanto*) e **Conclusivas** (*logo, portanto, por isso, por conseguinte, assim*).",
-    "diagram_key": "gramatica"
+    "diagram_key": "gramatica",
+    "qtype": "mcq"
   },
   {
     "id": 103,
@@ -2675,7 +2777,8 @@
     "answer": "C",
     "explanation": "Pergunte ao verbo **gerar**: *O quê gera?* -> sujeito composto (*bases duplicadas, formulários mal desenhados ou registros desatualizados*). *Geram o quê?* -> **diagnósticos distorcidos** (complemento verbal ligado diretamente ao verbo transitivo direto **sem preposição** = **Objeto Direto**).",
     "tip": "Perguntas rápidas de análise sintática: *Quem/O quê + verbo?* = Sujeito; *Verbo + o quê/quem (sem preposição)?* = **Objeto Direto**; *Verbo + de quê/a quê/em quê (com preposição)?* = **Objeto Indireto**.",
-    "diagram_key": "gramatica"
+    "diagram_key": "gramatica",
+    "qtype": "mcq"
   },
   {
     "id": 104,
@@ -2701,7 +2804,8 @@
     "answer": "C",
     "explanation": "Em (C), *\"bebeu três xícaras\"* substitui o conteúdo (café) pelo continente/recipiente (xícaras) — caso clássico de **metonímia**! Analisando as demais: (A) **Metáfora** (comparação implícita: nuvem = oceano); (B) **Personificação/Prosopopeia** (*servidor morreu de vergonha*); (D) **Antítese** (*entra/sai*); (E) **Ironia** (dizer \"maravilhosa\" para algo péssimo).",
     "tip": "Casos clássicos de **Metonímia** na banca: autor pela obra (*ler Machado*), marca pelo produto (*comprar Bombril*), continente pelo conteúdo (*beber um copo*), parte pelo todo (*pedir a mão em casamento*).",
-    "diagram_key": "gramatica"
+    "diagram_key": "gramatica",
+    "qtype": "mcq"
   },
   {
     "id": 105,
@@ -2727,7 +2831,8 @@
     "answer": "B",
     "explanation": "Os **3 casos clássicos de crase FACULTATIVA** (decore o macete **\"ATÉ MINHA MARIA\"**!):\n1. Depois da preposição **ATÉ** (*foi até a/à secretaria*).\n2. Antes de **pronome possessivo feminino no singular** (*à/a minha supervisora*, *à/a sua equipe*).\n3. Antes de **nomes próprios femininos** de pessoas (*entreguei à/a Maria*).\n\nNas demais, a crase é **obrigatória**: (A) *dedicar-se a* + *a elaboração*; (C) horas exatas (*às 16h*); (D) locução adverbial feminina (*às pressas*); (E) *referir-se a* + *aquela* = *àquela*.",
     "tip": "Macete imbatível da crase facultativa: **\"ATÉ MINHA MARIA\"** (preposição *até* + *possessivo feminino singular* + *nome próprio feminino*).",
-    "diagram_key": "crase"
+    "diagram_key": "crase",
+    "qtype": "mcq"
   },
   {
     "id": 106,
@@ -2753,7 +2858,8 @@
     "answer": "A",
     "explanation": "Regras do Novo Acordo Ortográfico adoradas pela AVANÇASP:\n- **Ditongos abertos `ei` e `oi` em paroxítonas perderam o acento:** *ideia, heroico, assembleia, jiboia, plateia*. (Atenção: **oxítonas** mantêm! Ex.: *herói, papéis, troféu, anéis*).\n- **Vogais dobradas `oo` e `ee` perderam o acento:** *voo, enjoo, leem, veem, creem*.\n- **Gratuito** (assim como *circuito, fortuito, intuito*) é paroxítona com ditongo `ui`, pronunciada *gra-TUI-to*, **sem acento** (nunca *gratuíto*!).",
     "tip": "Lembre: `ideia`, `assembleia`, `heroico`, `voo`, `leem`, `gratuito` e `rubrica` (paroxítona: *ru-BRI-ca*) **NÃO** levam acento!",
-    "diagram_key": "gramatica"
+    "diagram_key": "gramatica",
+    "qtype": "mcq"
   },
   {
     "id": 107,
@@ -2779,7 +2885,8 @@
     "answer": "D",
     "explanation": "Com nomes próprios no plural (países, estados, obras):\n- **Com artigo plural** (*Os Estados Unidos*, *As Minas Gerais*): verbo no **plural** (letra C correta!).\n- **Sem artigo** (*Minas Gerais*, *Campinas*, *Alagoas*): verbo no **singular** -> o correto em (D) seria **\"Minas Gerais possui...\"**!\nAs demais estão perfeitas: (A) *Mais de um* leva verbo no singular (salvo reciprocidade); (B) expressão partitiva (*A maioria dos usuários*) admite singular (*aprovou*) ou plural (*aprovaram*); (E) com *quem*, o verbo pode ficar na 3ª pessoa (*desenvolveu*) ou concordar com o antecedente (*desenvolvi*).",
     "tip": "Regra do artigo com topônimos plurais: **tem artigo (`Os/As`) -> verbo no plural; sem artigo -> verbo no singular** (*Campinas cresce*; *Os Andes impressionam*).",
-    "diagram_key": "gramatica"
+    "diagram_key": "gramatica",
+    "qtype": "mcq"
   },
   {
     "id": 108,
@@ -2805,7 +2912,8 @@
     "answer": "C",
     "explanation": "Regras absolutas do pronome relativo **CUJO** (indica posse entre dois substantivos):\n1. **NUNCA** se usa artigo (`o/a/os/as`) depois de *cujo* -> elimina A (*cujo o*) e B (*cuja a*)!\n2. Concorda em gênero e número com o substantivo **seguinte** (*cujos resultados*).\n3. Se o verbo seguinte exigir preposição (*depender **de***), a preposição vai **antes** de *cujo* -> **\"de cujos resultados dependemos\"** (letra C 100% correta!).\n4. Só pode ser usado quando há ideia de posse entre dois substantivos (em D e E não há posse; o correto seria *que*).",
     "tip": "**Cujo o / Cuja a** está SEMPRE errado em provas de concurso! E se o verbo pede preposição, ela migra para antes do *cujo* (*em cujas mãos*, *a cujo diretor*, *de cujos dados*).",
-    "diagram_key": "gramatica"
+    "diagram_key": "gramatica",
+    "qtype": "mcq"
   },
   {
     "id": 109,
@@ -2831,7 +2939,8 @@
     "answer": "B",
     "explanation": "Diferença clássica de provas de Português de Nível Superior:\n- **Oração subordinada adjetiva RESTRITIVA (SEM vírgulas):** delimita/restringe o conjunto -> apenas **aqueles** servidores que concluíram o treinamento receberam certificado (nem todos concluíram).\n- **Oração subordinada adjetiva EXPLICATIVA (COM vírgulas):** generaliza/acrescenta informação sobre **todo** o conjunto -> **todos** os servidores públicos concluíram o treinamento e todos receberam certificado.",
     "tip": "**SEM vírgula = Restritiva (parte do todo)** | **COM vírgula = Explicativa (todo o conjunto)**.",
-    "diagram_key": "gramatica"
+    "diagram_key": "gramatica",
+    "qtype": "mcq"
   },
   {
     "id": 110,
@@ -2857,7 +2966,8 @@
     "answer": "C",
     "explanation": "- **I — Correta:** Clareza, objetividade e norma-padrão (sem gírias, regionalismos ou jargões desnecessários) são pilares do Manual da Presidência.\n- **II — Correta:** A 3ª edição do Manual unificou aviso, ofício e memorando no **Padrão Ofício** (expediente oficial único).\n- **III — Incorreta:** Viola frontalmente os atributos da **impessoalidade**, **objetividade** e **concisão** (além do princípio constitucional da impessoalidade — art. 37 da CF/88).",
     "tip": "Lembre dos outros tipos clássicos citados em provas de Redação Oficial: **Ata** (registro fiel de reunião/sessão), **Atestado/Declaração** (comprova fato/situação), **Certidão** (reproduz informação constante em registro público), **Portaria** (ato administrativo normativo ou ordinatório interno de autoridade).\n\n---\n\n## BLOCO II — MATEMÁTICA E RACIOCÍNIO LÓGICO (Q111 a Q120)",
-    "diagram_key": "redacao_oficial"
+    "diagram_key": "redacao_oficial",
+    "qtype": "mcq"
   },
   {
     "id": 111,
@@ -2883,7 +2993,8 @@
     "answer": "D",
     "explanation": "1. Fração já utilizada: (2 / 5) + (1 / 4) = (8 + 5 / 20) = (13 / 20).\n2. Fração restante: 1 - (13 / 20) = (7 / 20) da jornada (T).\n3. Convertendo 2h 48min para minutos: 2 × 60 + 48 = 168 minutos.\n4. Resolvendo a equação:\n(7 / 20) T = 168 ⇒ T = (168 × 20 / 7) = 24 × 20 = 480 minutos = 8 horas.",
     "tip": "Sempre converta horas e minutos mistos (como 2h48min) para **minutos puros** antes de fazer contas com frações ou regra de três — evita o erro comum de escrever \"2,48 horas\"!",
-    "diagram_key": "math_formulas"
+    "diagram_key": "math_formulas",
+    "qtype": "mcq"
   },
   {
     "id": 112,
@@ -2909,7 +3020,8 @@
     "answer": "C",
     "explanation": "- Convertendo para a mesma unidade (MB): 1,25 GB = 1,25 × 1.000 = 1.250 MB.\n- Montando regra de três direta:\n(150 / 1.250) = (12 / x) ⇒ 150x = 1.250 × 12 = 15.000 ⇒ x = (15.000 / 150) = 100 segundos.\n(Alternativamente: taxa = 150 / 12 = 12,5 MB/s ⇒ t = 1.250 / 12,5 = 100 s.)",
     "tip": "Sempre iguale as unidades (GB -> MB; km -> m; h -> min) logo na primeira linha do rascunho.",
-    "diagram_key": "math_formulas"
+    "diagram_key": "math_formulas",
+    "qtype": "mcq"
   },
   {
     "id": 113,
@@ -2935,7 +3047,8 @@
     "answer": "D",
     "explanation": "- Aumento absoluto: 1.160 - 800 = 360 solicitações.\n- Aumento percentual sobre o **valor inicial** (800):\nVariação % = (360 / 800) × 100% = (36 / 80) × 100% = (9 / 20) × 100% = 0,45 × 100% = 45%\nConferência: 800 × 1,45 = 1.160.",
     "tip": "Fórmula da variação percentual: (Valor Final - Valor Inicial / Valor Inicial) × 100% — o denominador é **SEMPRE** o valor inicial (base de comparação)!",
-    "diagram_key": "math_formulas"
+    "diagram_key": "math_formulas",
+    "qtype": "mcq"
   },
   {
     "id": 114,
@@ -2961,7 +3074,8 @@
     "answer": "C",
     "explanation": "Seja B = Básicas e P = Profissionais:\n1. B + P = 20 ⇒ B = 20 - P\n2. 150B + 400P = 4.750\n\nSubstituindo (1) em (2):\n150(20 - P) + 400P = 4.750\n3.000 - 150P + 400P = 4.750\n250P = 1.750 ⇒ P = (1.750 / 250) = 7 licenças Profissionais.\nConferência: 7 × 400 = 2.800; 13 × 150 = 1.950; 2.800 + 1.950 = 4.750.",
     "tip": "Note que 13 (o número de licenças Básicas) aparece na letra E como distrator! Sempre releia qual incógnita o enunciado pediu.",
-    "diagram_key": "math_formulas"
+    "diagram_key": "math_formulas",
+    "qtype": "mcq"
   },
   {
     "id": 115,
@@ -2987,7 +3101,8 @@
     "answer": "C",
     "explanation": "Pela fórmula do montante em juros simples: M = C · (1 + i · t):\n13.000 = C · (1 + 0,02 × 15)\n13.000 = C · (1 + 0,30) = 1,30 · C\nC = (13.000 / 1,30) = R10.000,00\nConferência:J = 10.000 \\times 0,02 \\times 15 = 3.000 \\implies M = 10.000 + 3.000 = 13.000$.",
     "tip": "Quando a questão der o **Montante** e pedir o **Capital**, use direto M = C(1 + i · t) — jamais desconte 30% de 13.000 (que daria a pegadinha da letra A: R$ 9.100,00!).",
-    "diagram_key": "math_formulas"
+    "diagram_key": "math_formulas",
+    "qtype": "mcq"
   },
   {
     "id": 116,
@@ -3013,7 +3128,8 @@
     "answer": "C",
     "explanation": "- Área total do terreno retangular: A_total = 30 × 20 = 600 m².\n- Área da sala técnica quadrada: A_sala = 8 × 8 = 64 m².\n- Área livre restante: 600 - 64 = 536 m².",
     "tip": "Atenção à pegadinha da letra D (600 - 32 = 568), que ocorre se o candidato calcular o **perímetro** do quadrado (4 × 8 = 32) em vez da **área** (8² = 64)!",
-    "diagram_key": "math_formulas"
+    "diagram_key": "math_formulas",
+    "qtype": "mcq"
   },
   {
     "id": 117,
@@ -3039,7 +3155,8 @@
     "answer": "D",
     "explanation": "Regras oficiais de negação dos quantificadores lógicos:\n- Negação de **\"TODO A é B\"** = **\"ALGUM A não é B\"** / **\"PELO MENOS UM A não é B\"** / **\"EXISTE A que não é B\"** (Macete **PEA + NÃO**: **P**elo menos um / **E**xiste / **A**lgum + **NÃO**).\n- Negação de **\"NENHUM A é B\"** = **\"ALGUM A é B\"** (Pelo menos um A é B).\n- Erro clássico (letras A e B): a negação de \"Todo\" **NUNCA** é \"Nenhum\"! Basta existir **um único** servidor desatualizado para tornar falsa a frase \"Todos estão atualizados\".",
     "tip": "Negação de quantificadores é figurinha carimbada! **Todo <-> Algum não** | **Nenhum <-> Algum**.",
-    "diagram_key": "logic_table"
+    "diagram_key": "logic_table",
+    "qtype": "mcq"
   },
   {
     "id": 118,
@@ -3065,7 +3182,8 @@
     "answer": "C",
     "explanation": "Montando a tabela dedutiva passo a passo:\n1. Pela afirmação (4): **Bruno = Finanças**.\n2. Sobram Saúde e Educação para Ana e Carla. Pela afirmação (1), Ana não trabalha na Saúde -> logo **Ana = Educação** e **Carla = Saúde**.\n3. Pela afirmação (3), quem trabalha na Educação programa em Python -> logo **Ana = Educação / Python**.\n4. Sobram Java e C# para Bruno e Carla. Pela afirmação (2), Bruno não programa em C# -> logo **Bruno = Finanças / Java** e **Carla = Saúde / C#**.\nResposta exata: **Carla — C#** (letra C).",
     "tip": "Questões de associação lógica (\"relações arbitrárias entre pessoas, lugares e coisas\" — texto literal do edital!) resolvem-se sem erro desenhando uma tabelinha de 3 linhas x 3 colunas no rascunho.",
-    "diagram_key": "logic_table"
+    "diagram_key": "logic_table",
+    "qtype": "mcq"
   },
   {
     "id": 119,
@@ -3091,7 +3209,8 @@
     "answer": "C",
     "explanation": "- Uma disjunção inclusiva (**OU**: A ∨ B) só é **FALSA** no único caso em que **AMBAS** as partes são **FALSAS**!\n  - Portanto: *\"O banco de dados caiu\"* = **F** (logo, **não caiu**); e *\"A rede ficou lenta\"* = **F** (logo, **não ficou lenta**).\n- Agora analisamos a Proposição 2 (B → C): como o antecedente B é **F**, a condicional F → C é automaticamente **VERDADEIRA** tanto se C for Verdadeiro quanto se C for Falso! Assim, **não** é possível concluir se o usuário abriu ou não chamado (elimina D e E).\n- Única conclusão 100% necessária: **\"O banco de dados não caiu e a rede não ficou lenta\"** (letra C).",
     "tip": "Decore os 3 \"casos únicos\" da tabela-verdade:\n- **E (∧):** só é V quando ambos são V (V + V = V).\n- **OU (∨):** só é F quando ambos são F (F + F = F).\n- **SE... ENTÃO (→):** só é F no caso **\"Vera Fischer\"** (V -> F = F).",
-    "diagram_key": "logic_table"
+    "diagram_key": "logic_table",
+    "qtype": "mcq"
   },
   {
     "id": 120,
@@ -3117,7 +3236,8 @@
     "answer": "D",
     "explanation": "Analisamos letras e números separadamente:\n- **Letras (posição no alfabeto):**\n  - A = 1\n  - C = 3 (+2)\n  - F = 6 (+3)\n  - J = 10 (+4)\n  - Próxima: 10 + 5 = 15 ⇒ letra **O** (K=11, L=12, M=13, N=14, **O=15**).\n- **Números:**\n  - 2 -> 6 (+4) -> 12 (+6) -> 20 (+8) -> próximo: 20 + 10 = 30 (também 1× 2, 2× 3, 3× 4, 4× 5, 5× 6 = 30).\nLogo, o próximo código é **O30** (letra D).",
     "tip": "Em sequências alfanuméricas, escreva rapidinho o alfabeto numerado (A=1... Z=26) no canto do rascunho para não errar a contagem nos dedos sob pressão!\n\n---\n\n## BLOCO III — CONHECIMENTOS ESPECÍFICOS: ANALISTA DE SISTEMAS (Q121 a Q150)",
-    "diagram_key": "logic_table"
+    "diagram_key": "logic_table",
+    "qtype": "mcq"
   },
   {
     "id": 121,
@@ -3143,7 +3263,8 @@
     "answer": "A",
     "explanation": "- **Diagrama de Sequência:** mostra interações entre objetos em função do **tempo** (eixo vertical, de cima para baixo), usando *lifelines* (linhas tracejadas verticais), barras de ativação, mensagens síncronas (seta cheia), assíncronas (ponta aberta) e retorno (linha tracejada).\n- **Diagrama de Atividades:** modela fluxos de trabalho/algoritmos — usa **losango** para decisão (`if/else`) e **barra preta grossa** (*fork/join*) para **execução paralela/concorrente**! Suporta sim **raias (*swimlanes*/partições)** para dividir responsabilidades.",
     "tip": "Decore no Diagrama de Atividades: **Losango = Decisão (condicional)** | **Barra grossa = Paralelismo (`fork` divide / `join` sincroniza)**.",
-    "diagram_key": "uml_diagram"
+    "diagram_key": "uml_diagram",
+    "qtype": "mcq"
   },
   {
     "id": 122,
@@ -3169,7 +3290,8 @@
     "answer": "C",
     "explanation": "Principais técnicas de elicitação de requisitos (Sommerville):\n- **Etnografia / Observação:** o analista observa o usuário no ambiente real de trabalho para descobrir requisitos implícitos e sociais/organizacionais.\n- **Entrevistas:** conversa estruturada (roteiro fechado) ou aberta com stakeholders.\n- **Brainstorming:** sessão criativa em grupo para gerar grande volume de ideias sem críticas iniciais.\n- **JAD (*Joint Application Design*):** workshops estruturados reunindo usuários, gestores e analistas para definir requisitos em consenso rapidamente.\n- **Prototipação:** construção de modelos/telas interativas para validar requisitos visualmente com o usuário.",
     "tip": "Palavra-chave **\"observar o usuário no ambiente real / requisitos implícitos\"** = **Etnografia**. **APF** (letra E) é métrica de estimativa de tamanho funcional de software, não técnica de entrevista!",
-    "diagram_key": "eng_sw"
+    "diagram_key": "eng_sw",
+    "qtype": "mcq"
   },
   {
     "id": 123,
@@ -3195,7 +3317,8 @@
     "answer": "C",
     "explanation": "Simbologia clássica de fluxogramas:\n- **Oval / Retângulo de pontas totalmente arredondadas:** **Terminal** (Início / Fim).\n- **Retângulo:** **Processo / Operação** (cálculo, atribuição, ação).\n- **Losango:** **Decisão** (condição booleana com desvios Sim/Não).\n- **Paralelogramo:** **Entrada / Saída de dados** (leitura/exibição).\n- **Cilindro:** **Banco de Dados / Armazenamento em disco**.\n- **Círculo pequeno:** **Conector** (na mesma página).",
     "tip": "Os 4 símbolos básicos que mais caem: **Oval = Início/Fim**, **Retângulo = Processo**, **Losango = Decisão**, **Paralelogramo = Entrada/Saída**.",
-    "diagram_key": "eng_sw"
+    "diagram_key": "eng_sw",
+    "qtype": "mcq"
   },
   {
     "id": 124,
@@ -3221,7 +3344,8 @@
     "answer": "B",
     "explanation": "As 4 estratégias clássicas de implantação de sistemas:\n- **Direta (*Big Bang*):** desliga o antigo e liga o novo de uma vez — menor custo operacional, porém **maior risco**.\n- **Em Paralelo:** sistema antigo e novo rodam **juntos** por um período para validação cruzada — **menor risco**, porém maior custo/trabalho duplicado.\n- **Piloto:** implanta o sistema completo primeiro em uma única unidade/setor representativo antes de expandir para toda a organização.\n- **Faseada (Incremental):** substitui o sistema aos poucos, módulo por módulo (ex.: primeiro Cadastro, depois Tributos, depois Dívida Ativa).",
     "tip": "Decore os extremos: **Big Bang** = desliga tudo e liga o novo (risco máximo); **Paralela** = ambos rodam juntos (risco mínimo, custo operacional maior).",
-    "diagram_key": "eng_sw"
+    "diagram_key": "eng_sw",
+    "qtype": "mcq"
   },
   {
     "id": 125,
@@ -3247,7 +3371,8 @@
     "answer": "C",
     "explanation": "As 8 características da **ISO/IEC 25010** (substituta da antiga ISO 9126):\n1. Adequação Funcional\n2. Eficiência de Desempenho\n3. Compatibilidade\n4. Usabilidade\n5. Confiabilidade (inclui disponibilidade e tolerância a falhas)\n6. Segurança\n7. **Manutenibilidade** (modularidade, reusabilidade, analisabilidade, modificabilidade, testabilidade)\n8. Portabilidade (adaptabilidade, instalabilidade, capacidade para substituir)",
     "tip": "Atenção à diferença entre **Manutenibilidade** (facilidade de modificar/corrigir o código) e **Portabilidade** (facilidade de transferir/instalar o software de um ambiente/SO/hardware para outro).",
-    "diagram_key": "eng_sw"
+    "diagram_key": "eng_sw",
+    "qtype": "mcq"
   },
   {
     "id": 126,
@@ -3273,7 +3398,8 @@
     "answer": "A",
     "explanation": "- **Vetor (Array):** memória **contígua** -> acesso aleatório por índice em **O(1)**, porém inserção/remoção no meio exige deslocar elementos (O(n)).\n- **Lista Encadeada:** nós ligados por ponteiros em memória **não contígua** -> inserção/remoção no início em O(1), porém acesso ao k-ésimo elemento exige percorrer a lista (O(n)).\n- **Ordenação (complexidades):**\n  - *Bubble Sort*, *Insertion Sort*, *Selection Sort*: pior caso **O(n²)**.\n  - *Merge Sort* e *Heap Sort*: garantem **O(n log n)** até no pior caso!\n  - *Quick Sort*: caso médio **O(n log n)** (pior caso O(n²) se o pivô for mal escolhido).",
     "tip": "Resumo rápido de ordenação: simples = O(n²); avançados (*Merge, Heap, Quick* médio) = O(n log n).",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 127,
@@ -3299,7 +3425,8 @@
     "answer": "B",
     "explanation": "- **Singleton (Criacional):** garante instância única + ponto global de acesso (ex.: gerenciador de configurações ou pool de conexões).\n- Erros das demais:\n  - (A) **SRP (Responsabilidade Única):** uma classe deve ter **um único motivo para mudar** (uma única responsabilidade coesa).\n  - (C) No **MVC**: **Model** = dados e regras de negócio; **View** = interface/apresentação; **Controller** = recebe requisições e coordena Model e View.\n  - (D) Converter interface incompatível é **Adapter** (Estrutural); **Observer** (Comportamental) define assinatura um-para-muitos (publicador/assinantes) para notificar mudanças de estado.\n  - (E) **OCP (Aberto/Fechado):** entidades devem ser **abertas para extensão**, porém **fechadas para modificação**.",
     "tip": "Decore os 3 padrões GoF que mais aparecem em provas de TI: **Singleton** (instância única), **Factory** (delegar criação de objetos) e **Observer** (notificação de eventos) + **MVC**!",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 128,
@@ -3325,7 +3452,8 @@
     "answer": "B",
     "explanation": "- **JWT (JWS):** `Header.Payload.Signature` (3 partes em Base64URL). **Atenção:** o `Payload` é apenas **codificado em Base64URL** (qualquer um pode decodificar e ler!), protegido contra adulteração pela **assinatura** — nunca guarde segredos/senhas no payload de um JWT comum!\n- **`sessionStorage`**: dura apenas enquanto a aba/janela estiver aberta; **`localStorage`**: persiste mesmo após fechar o navegador.\n- **Cookie `HttpOnly`**: **impede** o acesso via JavaScript (`document.cookie`), protegendo tokens de sessão contra ataques **XSS**! Já a flag `Secure` restringe o envio apenas a conexões **HTTPS**.",
     "tip": "Memorize as 3 partes do JWT: **Header . Payload . Signature** e a flag **`HttpOnly`** (bloqueia leitura por JS contra XSS).",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 129,
@@ -3351,7 +3479,8 @@
     "answer": "B",
     "explanation": "Fazendo o teste de mesa passo a passo:\n- `i = 1`: não é 3, não é 5 -> `total = 0 + 1 = 1`\n- `i = 2`: não é 3, não é 5 -> `total = 1 + 2 = 3`\n- `i = 3`: **`continue`** pula o restante desta iteração (não soma o 3!) e vai para `i = 4`\n- `i = 4`: não é 3, não é 5 -> `total = 3 + 4 = 7`\n- `i = 5`: **`break`** encerra imediatamente todo o laço `for` (não soma 5 nem chega em 6!)\nResultado final: `total` = **7**.",
     "tip": "Diferença clássica de laços: **`continue`** pula **apenas a iteração atual**; **`break`** interrompe **todo o laço** imediatamente.",
-    "diagram_key": "dev_web"
+    "diagram_key": "dev_web",
+    "qtype": "mcq"
   },
   {
     "id": 130,
@@ -3377,7 +3506,8 @@
     "answer": "B",
     "explanation": "Fluxo padrão de branching no Git:\n- Criar e trocar para nova branch: `git checkout -b <nome>` (ou forma moderna `git switch -c <nome>`).\n- Voltar para a branch destino: `git checkout main` (ou `git switch main`).\n- Integrar a branch de feature na branch atual: `git merge feature-relatorio`.\n- Extras úteis: `git stash` guarda alterações não commitadas temporariamente; `git revert` cria um novo commit desfazendo um commit anterior (seguro para branches compartilhadas); `git log` exibe o histórico.",
     "tip": "Decore `git checkout -b` / `git switch -c` (cria + entra na branch) e `git merge` (mescla na branch atual).",
-    "diagram_key": "uml_diagram"
+    "diagram_key": "uml_diagram",
+    "qtype": "mcq"
   },
   {
     "id": 131,
@@ -3403,7 +3533,8 @@
     "answer": "B",
     "explanation": "- **CORS:** controla requisições entre origens diferentes no navegador via cabeçalhos como `Access-Control-Allow-Origin` (letra B correta!).\n- **JSON vs XML:** JSON é **mais leve e menos verboso** que XML (usa pares `\"chave\": valor` em vez de tags `<tag>...</tag>`).\n- **Mensageria assíncrona (RabbitMQ/Kafka):** promove **desacoplamento temporal** — o produtor publica na fila/tópico e segue adiante mesmo que o consumidor esteja temporariamente offline ou sob pico de carga!\n- **Webhook:** é o inverso de *polling* (*push* baseado em eventos) — o servidor envia uma requisição HTTP `POST` para a URL cadastrada pelo cliente assim que o evento ocorre.",
     "tip": "Associe: **Mensageria = assíncrona e desacoplada** | **Webhook = notificação HTTP orientada a eventos (sem polling)** | **CORS = controle de acesso entre origens no navegador**.",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 132,
@@ -3429,7 +3560,8 @@
     "answer": "C",
     "explanation": "Regra fundamental de mapeamento MER -> Relacional:\n- **1:N (um-para-muitos):** a PK do lado **1** migra como FK para a tabela do lado **N**.\n- **N:N (muitos-para-muitos):** exige **SEMPRE a criação de uma tabela associativa (intermediária)** contendo as FKs das duas entidades + os atributos próprios do relacionamento!\n- Colocar lista separada por vírgulas (letra A) viola diretamente a **1FN** (atomicidade).",
     "tip": "**1:N -> FK vai para o lado N** | **N:N -> Cria tabela associativa**. Questão clássica de modelagem!",
-    "diagram_key": "sql_joins"
+    "diagram_key": "sql_joins",
+    "qtype": "mcq"
   },
   {
     "id": 133,
@@ -3455,7 +3587,8 @@
     "answer": "C",
     "explanation": "Pegadinha clássica de SQL!\n- **`COUNT(*)`**: conta **todas as linhas** da tabela, **incluindo** aquelas que contêm valores `NULL` -> retorna **10**.\n- **`COUNT(coluna)`**: conta apenas as linhas em que aquela coluna **NÃO é `NULL`** -> retorna 10 - 3 = 7.\n- Lembre também do operador `LIKE` em SQL: `%` substitui **zero ou mais caracteres**; `_` (underline) substitui **exatamente 1 caractere**. E comparações com nulo usam sempre **`IS NULL`** / **`IS NOT NULL`** (nunca `= NULL`!).",
     "tip": "Três regras de ouro sobre `NULL` em SQL: (1) `COUNT(*)` conta nulos, `COUNT(col)` ignora nulos; (2) sempre use `IS NULL`, nunca `= NULL`; (3) `COALESCE(col, 'valor')` substitui nulos por um valor padrão.",
-    "diagram_key": "sql_joins"
+    "diagram_key": "sql_joins",
+    "qtype": "mcq"
   },
   {
     "id": 134,
@@ -3481,7 +3614,8 @@
     "answer": "B",
     "explanation": "Operadores de conjunto em SQL (empilham linhas de consultas com o mesmo número e tipos compatíveis de colunas):\n- **`UNION`**: une e **elimina duplicatas** (custo extra de deduplicação).\n- **`UNION ALL`**: une e **preserva todas as linhas** (inclusive repetidas — melhor desempenho quando não há duplicatas ou se quer mantê-las).\n- **`INTERSECT`**: retorna apenas as linhas presentes em **ambas** as consultas.\n- **`EXCEPT`** (ou `MINUS` no Oracle): retorna as linhas da primeira consulta que **não** existem na segunda.",
     "tip": "Memorize: **`UNION` = sem duplicatas** | **`UNION ALL` = com tudo (inclusive duplicatas, mais rápido)**.",
-    "diagram_key": "sql_joins"
+    "diagram_key": "sql_joins",
+    "qtype": "mcq"
   },
   {
     "id": 135,
@@ -3507,7 +3641,8 @@
     "answer": "B",
     "explanation": "Os 3 fenômenos clássicos de concorrência no padrão SQL-92 e os 4 níveis de isolamento:\n- **Leitura Suja (*Dirty Read*):** ler dado modificado por transação **ainda não confirmada (`uncommitted`)**. Impedida a partir de `READ COMMITTED`.\n- **Leitura Não Repetível (*Non-Repeatable Read*):** ler a mesma linha duas vezes dentro da mesma transação e obter valores diferentes porque outra transação a alterou e deu `COMMIT` no meio. Impedida a partir de `REPEATABLE READ`.\n- **Leitura Fantasma (*Phantom Read*):** executar a mesma consulta com `WHERE` duas vezes e aparecerem/sumirem **novas linhas** inseridas/excluídas por outra transação confirmada. Impedida por `SERIALIZABLE` (nível mais restritivo).",
     "tip": "Lembre da ordem dos 4 níveis de isolamento (do mais permissivo ao mais rigoroso): **Read Uncommitted -> Read Committed -> Repeatable Read -> Serializable**.",
-    "diagram_key": "sql_acid"
+    "diagram_key": "sql_acid",
+    "qtype": "mcq"
   },
   {
     "id": 136,
@@ -3533,7 +3668,8 @@
     "answer": "A",
     "explanation": "- **Backup Lógico** (`pg_dump`, `mysqldump`, Oracle Data Pump): exporta estrutura + dados de forma lógica; excelente portabilidade e restauração granular de tabelas, porém mais lento em bancos gigantescos.\n- **Backup Físico:** copia diretamente os arquivos binários de dados do SGBD; muito mais rápido em grandes volumes e base para **PITR** quando combinado com os **logs de transação arquivados** (WAL / Binlog / Archive Redo Log), que permitem restaurar o banco exatamente até o segundo anterior a um `DELETE` acidental!\n- **Regra de ouro de backup:** *backup não testado é backup inexistente* — deve-se validar restaurações periodicamente!",
     "tip": "Guarde a regra **3-2-1 de Backup**: **3** cópias dos dados, em **2** mídias diferentes, com pelo menos **1** cópia fora do local (*offsite*/nuvem/imutável contra ransomware).",
-    "diagram_key": "backup_types"
+    "diagram_key": "backup_types",
+    "qtype": "mcq"
   },
   {
     "id": 137,
@@ -3559,7 +3695,8 @@
     "answer": "B",
     "explanation": "- **Criptografia em repouso (*at rest* — ex.: TDE):** protege os arquivos do banco e backups armazenados em disco/storage contra roubo físico ou acesso indevido ao arquivo bruto. (Já **em trânsito / *in transit*** usa **TLS/SSL** na comunicação cliente <-> SGBD).\n- **RBAC (*Role-Based Access Control*)** + **Princípio do Menor Privilégio:** concede permissões a papéis (*roles*) e atribui usuários a esses papéis com apenas o mínimo acesso necessário para exercerem suas funções.",
     "tip": "Distinga os dois estados dos dados em segurança: **em repouso** (disco/backup -> AES/TDE) vs **em trânsito** (rede -> TLS/HTTPS/IPsec).",
-    "diagram_key": "backup_types"
+    "diagram_key": "backup_types",
+    "qtype": "mcq"
   },
   {
     "id": 138,
@@ -3585,7 +3722,8 @@
     "answer": "B",
     "explanation": "Mapeamento clássico OSI (memorize de olhos fechados!):\n- **Camada 1 (Física):** cabos, **Hub**, repetidor (trabalha com bits; 1 domínio de colisão único).\n- **Camada 2 (Enlace):** **Switch** (endereços **MAC**, quadros/frames; isola domínios de colisão), Bridge.\n- **Camada 3 (Rede):** **Roteador** (endereços **IP**, pacotes), **ICMP** (diagnóstico: `ping`, `traceroute`), **ARP** (resolve **IP -> endereço MAC** na rede local — não confunda com DNS, que resolve Nome -> IP!).\n- **Camada 7 (Aplicação):** HTTP, HTTPS, DNS, DHCP, SMTP, **SNMP** (*Simple Network Management Protocol* — gerenciamento e monitoramento de equipamentos de rede, portas UDP 161/162).",
     "tip": "As 3 confusões favoritas da banca em redes: **DNS** (Nome -> IP) vs **ARP** (IP -> MAC); **SMTP** (e-mail) vs **SNMP** (monitoramento de rede); **Hub (L1) -> Switch (L2/MAC) -> Roteador (L3/IP)**.",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 139,
@@ -3611,7 +3749,8 @@
     "answer": "B",
     "explanation": "- **IPv4:** **32 bits** (4 octetos decimais, ~4,3 bilhões de IPs); loopback `127.0.0.1`; usa broadcast.\n- **IPv6:** **128 bits** (8 blocos hexadecimais de 16 bits, ex.: `2001:0db8:0000:0000:0000:0000:0000:0001` -> abreviado `2001:db8::1`); loopback **`::1`**; **NÃO existe broadcast** (usa *unicast, multicast e anycast*); cabeçalho **fixo de 40 bytes** (mais simples e rápido para roteadores!).\n- Erro de (C): a compressão **`::`** só pode aparecer **UMA única vez** no mesmo endereço IPv6 (senão ficaria ambíguo quantos blocos de zeros foram omitidos em cada lado!).",
     "tip": "Quatro fatos de IPv6 que caem direto: **128 bits**, **hexadecimal**, **sem broadcast**, e **`::` no máximo 1 vez** (loopback = `::1`).",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 140,
@@ -3637,7 +3776,8 @@
     "answer": "B",
     "explanation": "Regras de ouro de permissões no **Windows Server** (muito cobradas em provas de TI!):\n1. Dentro apenas das permissões NTFS (ou apenas de Compartilhamento): permissões de múltiplos grupos são **cumulativas** (somam-se), exceto **Negar (`Deny`)**, que **sempre prevalece sobre Permitir (`Allow`)**.\n2. Quando o usuário acessa **pela rede**, combinam-se Compartilhamento + NTFS e vence a **MAIS RESTRITIVA**! Entre *Leitura* (SMB) e *Controle Total* (NTFS), a mais restritiva é **Leitura**.\n3. No acesso **local** (direto no console do servidor), valem apenas as permissões **NTFS** (compartilhamento é ignorado).",
     "tip": "Macete Windows Server: **Mesmo tipo = Soma (mas Deny vence Allow)** | **Rede (Compartilhamento + NTFS) = Vence a MAIS RESTRITIVA**.",
-    "diagram_key": "linux_win"
+    "diagram_key": "linux_win",
+    "qtype": "mcq"
   },
   {
     "id": 141,
@@ -3663,7 +3803,8 @@
     "answer": "A",
     "explanation": "- **`/etc/passwd`**: lista contas de usuários (login, UID, GID, home, shell); legível por todos, mas sem o hash real da senha (mostra um `x`).\n- **`/etc/shadow`**: guarda os **hashes das senhas** e políticas de expiração; legível apenas pelo **`root`**!\n- **UID do `root`**: é sempre **`0`** (zero!). Usuários comuns normalmente começam em 1000.\n- **`chmod`** = muda **permissões** (*change mode*); **`chown`** = muda **dono/grupo** (*change owner*).\n- **`useradd` / `adduser`** = cria usuário; **`usermod`** = modifica; **`userdel`** = remove usuário; **`passwd`** = altera senha.",
     "tip": "Decore: **`root` = UID 0** | **Hashes de senhas = `/etc/shadow`** | **`chmod` = modo/permissão** vs **`chown` = dono/owner**.",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 142,
@@ -3689,7 +3830,8 @@
     "answer": "A",
     "explanation": "- **Ransomware:** cifra arquivos/discos e exige resgate -> defesa crítica: patch management, EDR, menor privilégio e **backup offline/imutável (3-2-1)**.\n- **Phishing:** engenharia social (e-mail/SMS/site falso) para enganar o usuário e roubar credenciais/dados.\n- **DDoS:** ataque distribuído que sobrecarrega recursos/banda para derrubar a **Disponibilidade** do serviço.\n- **MFA (Autenticação Multifator):** exige **dois ou mais fatores de CATEGORIAS DISTINTAS**: (1) *Algo que você sabe* (senha/PIN), (2) *Algo que você tem* (token, app autenticador, smartcard), (3) *Algo que você é* (biometria). Duas senhas NÃO são MFA!\n- **Zero-Day:** vulnerabilidade recém-descoberta e explorada **antes** que exista patch/correção oficial do fabricante (\"0 dias\" para correção).",
     "tip": "Questão clássica de MFA: **2 fatores da mesma categoria (ex.: senha + pergunta secreta) NÃO configuram MFA!** Precisa combinar categorias diferentes (Saber + Ter + Ser).",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 143,
@@ -3715,7 +3857,8 @@
     "answer": "A",
     "explanation": "Ponto sutil e **MUITO** cobrado em concursos de Prefeituras e órgãos públicos!\n- **Art. 48 da LGPD:** o controlador deverá comunicar à **ANPD e ao titular** a ocorrência de incidente de segurança que possa acarretar **risco ou dano relevante** aos titulares (informando natureza dos dados, titulares envolvidos, medidas de segurança, riscos e ações de mitigação).\n- **Art. 52, § 3º da LGPD (PEGADINHA DE OURO!):** Os órgãos e entidades do **Poder Público** sujeitam-se às sanções administrativas da LGPD (como advertência, publicização da infração, bloqueio/eliminação de dados), **EXCETO às multas pecuniárias** (incisos II e III do caput — multa simples de até 2% limitada a R$ 50 milhões e multa diária), sem prejuízo da responsabilização de agentes públicos!",
     "tip": "Decore o art. 52, § 3º da LGPD: **Poder Público NÃO leva multa pecuniária da ANPD**, mas leva advertência, publicização da infração e demais sanções + responsabilização dos servidores!",
-    "diagram_key": "lgpd_roles"
+    "diagram_key": "lgpd_roles",
+    "qtype": "mcq"
   },
   {
     "id": 144,
@@ -3741,7 +3884,8 @@
     "answer": "C",
     "explanation": "As **4 Dimensões do Gerenciamento de Serviços na ITIL 4** (que evoluíram dos antigos \"4 Ps\" da ITIL v3 — Pessoas, Produtos, Parceiros, Processos):\n1. **Organizações e Pessoas**\n2. **Informação e Tecnologia**\n3. **Parceiros e Fornecedores**\n4. **Fluxos de Valor e Processos**\nTodas são influenciadas pelos fatores externos do modelo **PESTLE** (Político, Econômico, Social, Tecnológico, Legal, Ambiental).",
     "tip": "Lembre também dos **7 Princípios Orientadores da ITIL 4**: Foco no valor; Comece onde você está; Progrida iterativamente com feedback; Colabore e promova visibilidade; Pense e trabalhe holisticamente; Mantenha de forma simples e prática; Otimize e automatize.",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 145,
@@ -3767,7 +3911,8 @@
     "answer": "B",
     "explanation": "- **Caminho Crítico (CPM):** é o caminho de **maior duração** no diagrama de rede -> define a **duração total mínima do projeto**. Suas atividades têm **folga zero**: se qualquer uma atrasar 1 dia, o projeto inteiro atrasa 1 dia!\n- **Estudo de Viabilidade:** avalia antes da execução se o projeto é viável sob os prismas **Técnico** (tecnologia/infraestrutura/equipe), **Econômico/Financeiro** (custo-benefício/ROI) e **Operacional/Legal** (aderência a processos e leis).\n- **EAP (WBS):** decomposição hierárquica orientada às **entregas** do escopo total do projeto.",
     "tip": "Paradoxo famoso do Caminho Crítico que sempre cai: é o caminho **MAIS LONGO** da rede, que determina o **MENOR TEMPO** possível para concluir o projeto, com **FOLGA ZERO**!",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 146,
@@ -3793,7 +3938,8 @@
     "answer": "A",
     "explanation": "Significado exato de **RACI**:\n- **R — *Responsible* (Responsável pela execução):** quem coloca a mão na massa e executa a tarefa (pelo menos 1 por linha).\n- **A — *Accountable* (Aprovador / Responsável final / Prestador de contas):** quem responde pelo resultado e aprova a entrega — regra de ouro: **EXATAMENTE UM \"A\" por atividade!**\n- **C — *Consulted* (Consultado):** especialista ouvido antes/durante (comunicação bidirecional).\n- **I — *Informed* (Informado):** mantido atualizado sobre progresso/decisões (comunicação unidirecional).",
     "tip": "Questão clássica de COBIT/Projetos: **1 único `A` por linha** (para não ficar \"ninguém é dono\") e **pelo menos 1 `R`**!",
-    "diagram_key": "uml_diagram"
+    "diagram_key": "uml_diagram",
+    "qtype": "mcq"
   },
   {
     "id": 147,
@@ -3819,7 +3965,8 @@
     "answer": "C",
     "explanation": "Os 3 tipos de Mudança na ITIL:\n- **Mudança Padrão (*Standard*):** baixo risco, bem conhecida, repetitiva e **pré-autorizada** (não precisa passar pelo CAB/autoridade a cada vez).\n- **Mudança Normal (*Normal*):** precisa ser agendada, avaliada e **autorizada** conforme o fluxo padrão (baixo, médio ou alto risco).\n- **Mudança Emergencial (*Emergency*):** precisa ser implementada com **máxima urgência** (ex.: corrigir um incidente grave em produção ou vulnerabilidade crítica sendo explorada); passa por autorização acelerada (ECAB) e a documentação detalhada pode ser concluída logo após a aplicação.",
     "tip": "Palavra-chave **\"baixo risco + pré-autorizada\"** = **Mudança Padrão**! **\"Urgência imediata / incidente grave\"** = **Mudança Emergencial**.",
-    "diagram_key": "security_cid"
+    "diagram_key": "security_cid",
+    "qtype": "mcq"
   },
   {
     "id": 148,
@@ -3845,7 +3992,8 @@
     "answer": "A",
     "explanation": "- **Responsabilidade Compartilhada:** o provedor é responsável pela segurança **DA** nuvem (datacenter físico, energia, rede física, hipervisores); o cliente é sempre responsável pela segurança **NA** nuvem — em TODOS os modelos (IaaS, PaaS e SaaS), **dados, identidades/contas e controle de acesso dos usuários** são responsabilidade do **cliente**! Em IaaS, o cliente também cuida do SO convidado, patches e firewall da VM.\n- **As 5 Características Essenciais do NIST:** (1) Autoatendimento sob demanda; (2) Amplo acesso à rede; (3) Pool de recursos (*multi-tenancy*); (4) **Elasticidade rápida** (escalar para cima e para baixo rapidamente); (5) **Serviço medido** (monitoramento e cobrança por uso / *pay-as-you-go*).",
     "tip": "Regra de ouro da nuvem: **Provedor = Segurança DA nuvem (infraestrutura física)** | **Cliente = Segurança NA nuvem (SEMPRE dono dos dados e acessos!)**.",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 149,
@@ -3871,7 +4019,8 @@
     "answer": "B",
     "explanation": "Analogia perfeita com POO que nunca falha na prova:\n- **`Dockerfile`** = código-fonte da classe (receita de texto com `FROM`, `COPY`, `RUN`, `EXPOSE`, `CMD`).\n- **Imagem Docker** = a **Classe** compilada (template imutável em camadas, armazenado em um **Registry** como Docker Hub ou Harbor).\n- **Container Docker** = o **Objeto** (instância viva em execução a partir da imagem — você pode subir dezenas de containers da mesma imagem!).\n- **Docker Compose**: ferramenta declarativa (via arquivo `docker-compose.yml`) para definir e subir múltiplos containers interconectados (ex.: app web + banco PostgreSQL + Redis) com um único comando.",
     "tip": "Lembre da analogia: **Imagem está para Classe assim como Container está para Objeto (instância em execução)**!",
-    "diagram_key": "osi_layers"
+    "diagram_key": "osi_layers",
+    "qtype": "mcq"
   },
   {
     "id": 150,
@@ -3897,6 +4046,1267 @@
     "answer": "B",
     "explanation": "Instalar software proprietário sem licença na Administração Pública viola a **Lei de Software (Lei nº 9.609/1998)**, a **Lei de Direitos Autorais**, o princípio da **legalidade** e a **segurança da informação** (cracks são vetor clássico de ransomware e backdoors). A conduta ética, técnica e proativa do Analista de Sistemas é **recusar formalmente** a ilegalidade, justificar os riscos e apresentar soluções lícitas (como software livre/open-source ou processo regular de licenciamento).",
     "tip": "Em questões éticas da AVANÇASP, a alternativa correta sempre combina **firmeza legal/ética** (recusar a irregularidade) + **postura profissional construtiva** (orientar formalmente e apresentar alternativa legal/segura).",
+    "diagram_key": "itil_incident",
+    "qtype": "mcq"
+  },
+  {
+    "id": 151,
+    "code": "F001",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Modelagem UML",
+    "subtopic": "Casos de Uso — include vs extend",
+    "difficulty": "dificil",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "No Diagrama de Casos de Uso (UML), qual a diferença entre <<include>> e <<extend>> e para onde aponta a seta tracejada em cada um?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "<<include>> = OBRIGATÓRIO (seta: Base → Incluído).\n<<extend>> = OPCIONAL/CONDICIONAL (seta: Extensão → Base).",
+    "explanation": "O relacionamento <<include>> indica que o caso de uso base sempre incorpora o comportamento do caso incluído (ex.: Emitir Certidão → Autenticar Usuário). Já <<extend>> adiciona comportamento opcional sob condição, com a seta apontando da extensão de volta para a base.",
+    "tip": "Macete AVANÇASP: Include vai para o Incluído (Base → Incluído); Extend volta para a BasE (Extensão → Base).",
+    "diagram_key": "uml_diagram"
+  },
+  {
+    "id": 152,
+    "code": "F002",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Modelagem UML",
+    "subtopic": "Diagrama de Classes — Agregação vs Composição",
+    "difficulty": "medio",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "No Diagrama de Classes da UML, como diferenciar visualmente e conceitualmente Agregação de Composição, e em qual lado fica o losango?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "Losango fica SEMPRE do lado do TODO.\n• Agregação = losango VAZIO (parte sobrevive sem o todo).\n• Composição = losango PREENCHIDO (destruiu o todo, destrói a parte).",
+    "explanation": "Agregação representa todo-parte fraca (ex.: Departamento e Professor). Composição representa dependência existencial forte (ex.: Pedido e ItemPedido).",
+    "tip": "Nunca desenhe o losango junto à classe 'parte' — a AVANÇASP adora inverter o lado do losango ou trocar vazio por cheio!",
+    "diagram_key": "uml_diagram"
+  },
+  {
+    "id": 153,
+    "code": "F003",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Modelagem UML",
+    "subtopic": "4 Diagramas do Edital (Estrutural x Comportamental)",
+    "difficulty": "facil",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Dos 4 diagramas UML citados no edital de Limeira (Classes, Casos de Uso, Sequência e Atividades), qual é ESTRUTURAL e quais são COMPORTAMENTAIS?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• Estrutural (1): Diagrama de Classes.\n• Comportamentais (3): Casos de Uso, Sequência e Atividades.",
+    "explanation": "Classes modela a estrutura estática (atributos/métodos). Casos de Uso mostra atores/funcionalidades; Sequência mostra ordem temporal vertical de mensagens (lifelines); Atividades mostra fluxo de trabalho (losango = decisão, barra grossa fork/join = paralelismo).",
+    "tip": "Em Diagrama de Atividades, lembre: barra preta grossa = execução paralela (fork/join), não condicional!",
+    "diagram_key": "uml_diagram"
+  },
+  {
+    "id": 154,
+    "code": "F004",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Engenharia de Software e Ágil",
+    "subtopic": "Scrum, Kanban e XP",
+    "difficulty": "facil",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Cite a característica principal que diferencia Scrum, Kanban e Extreme Programming (XP).",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• Scrum: Sprints, 3 papéis (PO, SM, Developers) e 3 artefatos.\n• Kanban: quadro visual, fluxo contínuo e limite de WIP (sem Sprints obrigatórias).\n• XP: práticas técnicas de código (Pair Programming, TDD, refatoração, integração contínua).",
+    "explanation": "O Product Owner gerencia o Product Backlog e maximiza valor; o Scrum Master remove impedimentos; o Kanban foca em limitar trabalho em progresso (WIP) para expor gargalos; o XP cria o teste ANTES do código de produção (TDD: Red → Green → Refactor).",
+    "tip": "Viu 'análise explícita de riscos' em modelo tradicional? A resposta é Modelo ESPIRAL (Barry Boehm)!",
+    "diagram_key": "eng_sw"
+  },
+  {
+    "id": 155,
+    "code": "F005",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Engenharia de Software e Ágil",
+    "subtopic": "BPMN 2.0 — Simbologia",
+    "difficulty": "medio",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Na notação BPMN, o que representam: Círculo, Retângulo de cantos arredondados e Losango (com X, + e O)?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• Círculo = Evento (Início fino, Intermediário duplo, Fim grosso).\n• Retângulo arredondado = Atividade/Tarefa.\n• Losango = Gateway (X Exclusivo/XOR, + Paralelo/AND, O Inclusivo/OR).",
+    "explanation": "Gateways controlam divergência e convergência de fluxos. Piscinas (Pools) representam organizações/participantes e Raias (Lanes) dividem setores/papéis internos.",
+    "tip": "Não confunda losango do BPMN (Gateway) com barra grossa da UML (fork/join): no BPMN, paralelismo é Losango com '+'!",
+    "diagram_key": "eng_sw"
+  },
+  {
+    "id": 156,
+    "code": "F006",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Engenharia de Software e Ágil",
+    "subtopic": "Testes e Tipos de Manutenção",
+    "difficulty": "medio",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Diferencie Manutenção Corretiva, Adaptativa e Evolutiva, e explique o que é Teste de Regressão.",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• Corretiva: corrige defeitos/bugs.\n• Adaptativa: adapta a mudanças externas (nova lei, SO, SGBD).\n• Evolutiva: adiciona funcionalidades ou melhorias.\n• Regressão: retestar o sistema após mudança para garantir que nada que funcionava quebrou.",
+    "explanation": "Além disso, Caixa-Preta testa entradas/saídas sem ver o código; Caixa-Branca analisa estrutura interna/caminhos do código; Testes Unitários são feitos pelos desenvolvedores (nunca pelo usuário em produção!).",
+    "tip": "Nova alíquota de imposto / novo SO / novo banco de dados = Manutenção ADAPTATIVA!",
+    "diagram_key": "eng_sw"
+  },
+  {
+    "id": 157,
+    "code": "F007",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Programação, POO, Web e Git",
+    "subtopic": "Pilha vs Fila e Complexidade Big-O",
+    "difficulty": "facil",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Qual a política de acesso da Pilha e da Fila, e qual a complexidade de tempo (Big-O) da Busca Binária e da Tabela Hash (caso médio)?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• Pilha (Stack) = LIFO (topo).\n• Fila (Queue) = FIFO (entra no fim, sai no início).\n• Busca Binária (vetor ordenado) = O(log n).\n• Tabela Hash (caso médio) = O(1).",
+    "explanation": "Em uma Árvore Binária de Busca (BST), subárvore esquerda < raiz < subárvore direita, e o percurso em-ordem (in-order: Esq → Raiz → Dir) lista os elementos em ordem crescente. Busca linear = O(n); Merge/Heap Sort pior caso = O(n log n).",
+    "tip": "Busca Binária EXIGE vetor previamente ordenado!",
+    "diagram_key": "dev_web"
+  },
+  {
+    "id": 158,
+    "code": "F008",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Programação, POO, Web e Git",
+    "subtopic": "POO — Pilares, Abstrata vs Interface e SOLID",
+    "difficulty": "medio",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Explique Encapsulamento vs Polimorfismo, e a diferença entre Classe Abstrata e Interface em Java/C#.",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• Encapsulamento: ocultar estado interno (private) e expor interface controlada.\n• Polimorfismo: mesmo método, comportamentos diferentes (override/overload).\n• Classe Abstrata: não pode ser instanciada (herança simples).\n• Interface: contrato de métodos (uma classe pode implementar MÚLTIPLAS interfaces).",
+    "explanation": "Nos princípios SOLID: SRP = Responsabilidade Única (1 motivo para mudar); OCP = Aberto para extensão, Fechado para modificação. No padrão Singleton: garante apenas UMA instância global da classe.",
+    "tip": "Em Java e C#: herança de classe é SIMPLES (1 superclasse), mas implementação de interfaces é MÚLTIPLA!",
+    "diagram_key": "dev_web"
+  },
+  {
+    "id": 159,
+    "code": "F009",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Programação, POO, Web e Git",
+    "subtopic": "APIs REST — Verbos HTTP e Idempotência",
+    "difficulty": "medio",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Quais verbos HTTP são idempotentes em REST e qual a diferença entre os códigos de status HTTP 401 e 403?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• Idempotentes: GET, PUT e DELETE (POST NÃO é idempotente!).\n• 401 Unauthorized = NÃO autenticado (sem login/token inválido).\n• 403 Forbidden = Autenticado, mas SEM PERMISSÃO.",
+    "explanation": "GET também é método seguro (não altera estado). Outros códigos-chave: 200 OK, 201 Created, 204 No Content, 400 Bad Request, 404 Not Found, 500 Internal Server Error, 503 Service Unavailable.",
+    "tip": "A dupla 401 vs 403 e 'POST não é idempotente' caem com altíssima frequência!",
+    "diagram_key": "dev_web"
+  },
+  {
+    "id": 160,
+    "code": "F010",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Programação, POO, Web e Git",
+    "subtopic": "SOAP vs REST",
+    "difficulty": "facil",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Cite 3 diferenças diretas entre o protocolo SOAP e o estilo arquitetural REST.",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• SOAP: protocolo rígido, formato XML obrigatório, contrato formal WSDL, extensões como WS-Security.\n• REST: estilo sobre HTTP/URI, leve (JSON predominante), stateless, sem WSDL obrigatório.",
+    "explanation": "SOAP é independente de transporte (pode usar HTTP, SMTP, JMS) e traz padronização corporativa pesada. REST explora diretamente os verbos HTTP (GET/POST/PUT/DELETE) e códigos de status.",
+    "tip": "Viu 'WSDL' ou 'envelope XML' na questão? É SOAP!",
+    "diagram_key": "dev_web"
+  },
+  {
+    "id": 161,
+    "code": "F011",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Programação, POO, Web e Git",
+    "subtopic": "Segurança Web — SQL Injection, XSS, Cookie HttpOnly e JWT",
+    "difficulty": "dificil",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Qual a principal defesa contra SQL Injection? Para que serve a flag HttpOnly em cookies? E o payload de um JWT padrão é criptografado?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• SQL Injection: Prepared Statements (consultas parametrizadas).\n• Cookie HttpOnly: impede leitura via JavaScript (protege sessão contra XSS).\n• JWT (Header.Payload.Signature): o Payload NÃO é criptografado — é apenas codificado em Base64URL (legível por qualquer um!).",
+    "explanation": "Nunca armazene senhas ou segredos no payload de um JWT comum (JWS): a assinatura protege apenas contra adulteração (integridade/autenticidade), não sigilo!",
+    "tip": "Pegadinha clássica: afirmar que JWT padrão criptografa o payload ou que validação só em JavaScript evita SQL Injection!",
+    "diagram_key": "dev_web"
+  },
+  {
+    "id": 162,
+    "code": "F012",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Programação, POO, Web e Git",
+    "subtopic": "HTML5, CSS3 e JavaScript",
+    "difficulty": "facil",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Em CSS, qual a diferença entre #menu e .menu, e entre display: none e visibility: hidden? E em JS, o que faz ===?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• #menu seleciona ID único; .menu seleciona CLASSE.\n• display: none remove do layout; visibility: hidden oculta mas MANTÉM o espaço ocupado.\n• === compara VALOR e TIPO (igualdade estrita, sem coerção).",
+    "explanation": "Em HTML5, <header>, <nav>, <main>, <article>, <section> e <footer> são tags semânticas (melhoram acessibilidade e SEO). Em JS, '5' == 5 é true, mas '5' === 5 é false.",
+    "tip": "Trocar # por . e display: none por visibility: hidden são clássicos de questões rápidas!",
+    "diagram_key": "dev_web"
+  },
+  {
+    "id": 163,
+    "code": "F013",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Programação, POO, Web e Git",
+    "subtopic": "Versionamento com Git",
+    "difficulty": "facil",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Qual a diferença entre git fetch e git pull? E entre git commit e git push? Qual comando cria e já muda para uma nova branch?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• git fetch: baixa alterações do remoto SEM mesclar.\n• git pull: baixa + mescla automaticamente (fetch + merge).\n• git commit: grava no histórico LOCAL; git push: envia ao REMOTO.\n• Nova branch: git checkout -b <nome> (ou git switch -c <nome>).",
+    "explanation": "Fluxo básico: git clone (copia remoto) → git add (staging area) → git commit (repositório local) → git push (repositório remoto). git stash guarda alterações temporariamente sem commitar.",
+    "tip": "Lembre: git commit NÃO envia nada para o GitHub — é 100% local!",
+    "diagram_key": "dev_web"
+  },
+  {
+    "id": 164,
+    "code": "F014",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Banco de Dados e SQL",
+    "subtopic": "Normalização — 1FN, 2FN e 3FN",
+    "difficulty": "dificil",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Qual problema específico cada Forma Normal (1FN, 2FN e 3FN) elimina em um banco de dados relacional?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• 1FN: elimina atributos multivalorados/compostos (valores ATÔMICOS).\n• 2FN: elimina dependência PARCIAL (em chave primária composta).\n• 3FN: elimina dependência TRANSITIVA (atributo não-chave dependendo de outro não-chave).",
+    "explanation": "Exemplo 2FN: em PEDIDO_ITEM(id_pedido, id_produto, nome_produto), nome_produto depende só de id_produto (parte da PK). Exemplo 3FN: em CLIENTE(id, cep, nome_cidade), nome_cidade depende de cep (não-chave).",
+    "tip": "Decore a trinca: 1FN = Atômico | 2FN = Parcial (chave composta) | 3FN = Transitiva (não-chave → não-chave).",
+    "diagram_key": "sql_joins"
+  },
+  {
+    "id": 165,
+    "code": "F015",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Banco de Dados e SQL",
+    "subtopic": "Sublinguagens SQL (DDL, DML, DCL, TCL)",
+    "difficulty": "facil",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Classifique os comandos CREATE, TRUNCATE, DELETE, GRANT, REVOKE, COMMIT e ROLLBACK em DDL, DML, DCL ou TCL.",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• DDL: CREATE, ALTER, DROP e TRUNCATE.\n• DML: INSERT, UPDATE, DELETE (e SELECT/DQL).\n• DCL: GRANT e REVOKE.\n• TCL: COMMIT, ROLLBACK e SAVEPOINT.",
+    "explanation": "Pegadinha recorrente: TRUNCATE remove todas as linhas redefinindo a estrutura/alocação da tabela e é classificado como DDL (diferente de DELETE, que é DML e permite WHERE linha a linha).",
+    "tip": "A AVANÇASP adora testar se você sabe que GRANT/REVOKE são DCL e TRUNCATE é DDL!",
+    "diagram_key": "sql_joins"
+  },
+  {
+    "id": 166,
+    "code": "F016",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Banco de Dados e SQL",
+    "subtopic": "SQL — WHERE vs HAVING, COUNT e NULL",
+    "difficulty": "dificil",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Qual a diferença entre WHERE e HAVING, e entre COUNT(*) e COUNT(coluna) quando há valores NULL?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• WHERE: filtra LINHAS antes do GROUP BY (NÃO aceita AVG/SUM/COUNT).\n• HAVING: filtra GRUPOS após GROUP BY (ACEITA agregações).\n• COUNT(*): conta TODAS as linhas (inclui NULL).\n• COUNT(coluna): IGNORA valores NULL.",
+    "explanation": "Ordem obrigatória no SQL: SELECT → FROM → WHERE → GROUP BY → HAVING → ORDER BY. E comparações com nulo usam SEMPRE IS NULL / IS NOT NULL (nunca = NULL!).",
+    "tip": "Também lembre: UNION remove duplicatas; UNION ALL mantém todas as linhas (mais rápido).",
+    "diagram_key": "sql_joins"
+  },
+  {
+    "id": 167,
+    "code": "F017",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Banco de Dados e SQL",
+    "subtopic": "JOINs e Modelagem N:N",
+    "difficulty": "medio",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "O que retorna um LEFT JOIN quando não há correspondência na tabela da direita? E como mapear um relacionamento N:N do MER para tabelas?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• LEFT JOIN: retorna TODAS as linhas da tabela à esquerda e preenche com NULL as colunas da direita sem correspondência.\n• Relacionamento N:N: exige SEMPRE criar uma terceira TABELA ASSOCIATIVA contendo as FKs das duas entidades.",
+    "explanation": "Em relacionamento 1:N, a chave primária do lado 1 migra como chave estrangeira (FK) para a tabela do lado N. Já ON DELETE CASCADE exclui automaticamente os filhos ao apagar o pai.",
+    "tip": "Nunca resolva N:N colocando uma lista separada por vírgulas numa coluna — isso viola a 1FN!",
+    "diagram_key": "sql_joins"
+  },
+  {
+    "id": 168,
+    "code": "F018",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Banco de Dados e Transações",
+    "subtopic": "Propriedades ACID e Níveis de Isolamento",
+    "difficulty": "medio",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "O que significa cada letra de ACID e o que é uma Leitura Suja (Dirty Read)?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• A = Atomicidade (tudo ou nada)\n• C = Consistência (regras válidas)\n• I = Isolamento (sem interferência concorrente)\n• D = Durabilidade (persiste após COMMIT)\n• Dirty Read: ler dado modificado por outra transação que AINDA NÃO deu COMMIT.",
+    "explanation": "Ordem dos níveis de isolamento (do menos ao mais restritivo): Read Uncommitted → Read Committed (evita Dirty Read) → Repeatable Read (evita leitura não repetível) → Serializable (evita leitura fantasma).",
+    "tip": "Durabilidade é garantida por logs de transação (WAL no PostgreSQL / Redo Log no Oracle).",
+    "diagram_key": "sql_acid"
+  },
+  {
+    "id": 169,
+    "code": "F019",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Banco de Dados e Backup",
+    "subtopic": "Backup Full, Diferencial, Incremental e PITR",
+    "difficulty": "dificil",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Qual a diferença na RESTAURAÇÃO entre Backup Diferencial e Incremental? E o que é PITR?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• Diferencial: restaura em 2 etapas (Último Full + Último Diferencial).\n• Incremental: gravação mais rápida, porém restauração lenta/sensível (Último Full + TODOS os incrementais na ordem).\n• PITR: Point-in-Time Recovery (restaura até um segundo exato usando Backup Físico + logs WAL/Archive).",
+    "explanation": "Regra 3-2-1 de Backup: 3 cópias, em 2 mídias diferentes, sendo 1 cópia offsite/imutável (contra ransomware). E backup lógico (pg_dump/mysqldump) é portável, enquanto físico é mais rápido em bases gigantes.",
+    "tip": "Pegadinha clássica: dizer que para restaurar Incremental basta o Full + o último incremental (FALSO!).",
+    "diagram_key": "backup_types"
+  },
+  {
+    "id": 170,
+    "code": "F020",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Banco de Dados e SQL",
+    "subtopic": "SGBDs do Edital e Trade-off de Índices",
+    "difficulty": "medio",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Associe PostgreSQL, SQL Server, Oracle e MySQL às suas características-chave (linguagem procedural / engine ACID) e diga o trade-off dos Índices.",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• PostgreSQL: open-source, PL/pgSQL, MVCC, JSONB.\n• SQL Server: T-SQL (Transact-SQL).\n• Oracle: PL/SQL.\n• MySQL: InnoDB suporta ACID/FK (MyISAM NÃO!).\n• Índices: aceleram SELECT, mas consomem disco e tornam INSERT/UPDATE/DELETE mais lentos.",
+    "explanation": "Criar índice em todas as colunas de uma tabela é um antipadrão clássico porque cada escrita exige atualizar todas as árvores B-Tree dos índices.",
+    "tip": "A AVANÇASP adora trocar T-SQL (SQL Server) por PL/SQL (Oracle) e InnoDB por MyISAM!",
+    "diagram_key": "sql_joins"
+  },
+  {
+    "id": 171,
+    "code": "F021",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Redes e Protocolos",
+    "subtopic": "Portas Padrão TCP/UDP",
+    "difficulty": "facil",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Quais são as portas padrão de: FTP, SSH, Telnet, SMTP, DNS, DHCP, HTTP, POP3, IMAP, SNMP e HTTPS?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "FTP: 20/21 | SSH: 22 | Telnet: 23 | SMTP: 25 | DNS: 53 | DHCP: 67/68 | HTTP: 80 | POP3: 110 | IMAP: 143 | SNMP: 161/162 | HTTPS: 443.",
+    "explanation": "SMTP (25/587) é ENVIO de e-mail; POP3 (110) e IMAP (143) são RECEBIMENTO. SSH (22) é acesso remoto criptografado; Telnet (23) é em texto claro (inseguro).",
+    "tip": "Portas de rede são praticamente questão certa em provas da AVANÇASP!",
+    "diagram_key": "ports"
+  },
+  {
+    "id": 172,
+    "code": "F022",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Redes e Arquitetura TCP/IP",
+    "subtopic": "OSI, Equipamentos, TCP vs UDP e ARP vs DNS",
+    "difficulty": "medio",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Em qual camada OSI atuam Hub, Switch e Roteador? Qual a diferença entre TCP e UDP? E entre DNS e ARP?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• Hub = L1 (Física) | Switch / VLAN 802.1Q = L2 (Enlace/MAC) | Roteador = L3 (Rede/IP).\n• TCP = orientado à conexão, confiável (SYN → SYN-ACK → ACK); UDP = sem conexão, rápido.\n• DNS = Nome → IP | ARP = IP → MAC.",
+    "explanation": "ICMP (camada 3) é usado pelo comando ping/traceroute para diagnóstico. VLAN segmenta logicamente a rede em múltiplos domínios de broadcast isolados.",
+    "tip": "Não confunda SMTP (e-mail) com SNMP (gerenciamento de rede), nem DNS com ARP!",
+    "diagram_key": "osi_layers"
+  },
+  {
+    "id": 173,
+    "code": "F023",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Redes e Arquitetura TCP/IP",
+    "subtopic": "IPv4 CIDR, NAT/RFC 1918 e IPv6",
+    "difficulty": "dificil",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Qual a fórmula de hosts válidos em IPv4 /n? Quais as 3 faixas privadas (RFC 1918)? E cite 4 fatos essenciais do IPv6.",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• Hosts IPv4 /n = 2^(32 - n) - 2 (ex.: /24 = 254 hosts).\n• IPs Privados: 10.0.0.0/8, 172.16.0.0/12 e 192.168.0.0/16 (usam NAT).\n• IPv6: 128 bits, hexadecimal, loopback ::1, SEM broadcast (usa multicast), compressão '::' no máximo 1 vez.",
+    "explanation": "Subtraem-se 2 endereços no IPv4: endereço de rede (primeiro) e broadcast (último). No IPv6, o cabeçalho é fixo (40 bytes) e mais simples para roteadores.",
+    "tip": "Pegadinha IPv6: usar '::' duas vezes no mesmo endereço (INVÁLIDO!) ou dizer que IPv6 usa broadcast (FALSO!).",
+    "diagram_key": "osi_layers"
+  },
+  {
+    "id": 174,
+    "code": "F024",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Sistemas Operacionais (Linux/Win)",
+    "subtopic": "Linux — Permissões Octais, Diretórios e Comandos",
+    "difficulty": "medio",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "O que faz `chmod 750 arquivo.sh`? Onde ficam configs e hashes de senha no Linux? Qual o UID do root? Diferencie chmod de chown.",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• chmod 750 = rwxr-x--- (Dono: tudo 7; Grupo: ler+exec 5; Outros: nada 0).\n• /etc = configurações | /etc/shadow = hashes de senha (só root) | /var/log = logs | /boot = kernel.\n• root = UID 0.\n• chmod = permissões | chown = dono/grupo.",
+    "explanation": "Valores octais: r=4, w=2, x=1. Comandos campeões: ps aux / top (processos), grep (buscar texto em arquivos), tail -f (logs ao vivo), df -h (espaço em disco), systemctl (serviços systemd).",
+    "tip": "Lembre: /etc/passwd é legível por todos; os hashes reais ficam protegidos em /etc/shadow!",
+    "diagram_key": "linux_win"
+  },
+  {
+    "id": 175,
+    "code": "F025",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Sistemas Operacionais (Linux/Win)",
+    "subtopic": "Windows Server — AD DS e Permissões SMB + NTFS",
+    "difficulty": "dificil",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Para que serve o Active Directory (AD DS) e qual a regra efetiva quando um usuário acessa pela REDE uma pasta com permissão de Compartilhamento (SMB) + NTFS?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• AD DS: serviço de diretório para domínio, autenticação (Kerberos/LDAP), OUs e políticas (GPO).\n• Rede (SMB + NTFS): prevalece SEMPRE a permissão MAIS RESTRITIVA!\n• Regra universal: NEGAR (Deny) sempre vence PERMITIR (Allow).",
+    "explanation": "Exemplo: Compartilhamento = Leitura e NTFS = Controle Total → pela rede, o usuário só terá LEITURA. No acesso local (console), valem apenas as permissões NTFS.",
+    "tip": "Questão clássica de Windows Server: SMB + NTFS na rede = sempre a mais restritiva!",
+    "diagram_key": "linux_win"
+  },
+  {
+    "id": 176,
+    "code": "F026",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Segurança da Informação",
+    "subtopic": "Criptografia, Hash e Assinatura Digital (Pegadinha nº 1)",
+    "difficulty": "dificil",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Classifique AES, RSA e SHA-256. Qual chave é usada para ASSINAR digitalmente um documento e quais propriedades a Assinatura Digital garante (e qual NÃO garante)?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• AES = simétrica (1 chave) | RSA = assimétrica (pública/privada) | SHA-256 = hash (integridade, irreversível).\n• Assinar: chave PRIVADA do remetente (valida com PÚBLICA dele).\n• Garante: Autenticidade, Integridade e Não Repúdio.\n• NÃO garante: CONFIDENCIALIDADE!",
+    "explanation": "Um Certificado Digital (X.509) emitido por uma Autoridade Certificadora (AC) vincula a identidade de alguém à sua CHAVE PÚBLICA — a chave privada nunca vai no certificado.",
+    "tip": "Se a alternativa disser que 'assinatura digital garante confidencialidade' ou 'hash é reversível', risque na hora!",
+    "diagram_key": "security_cid"
+  },
+  {
+    "id": 177,
+    "code": "F027",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Segurança da Informação",
+    "subtopic": "DMZ, IDS vs IPS, MFA e RPO vs RTO",
+    "difficulty": "medio",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Defina rapidamente: DMZ, IDS vs IPS, regra do MFA e diferença entre RPO e RTO.",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• DMZ: sub-rede isolada para servidores expostos (Web/DNS/SMTP), protegendo a LAN.\n• IDS: Detecta/avisa (passivo) | IPS: Previne/bloqueia (ativo).\n• MFA: 2+ fatores de CATEGORIAS DISTINTAS (Saber + Ter + Ser).\n• RPO: Perda máxima de dados tolerável | RTO: Tempo máximo de parada.",
+    "explanation": "Duas senhas (ou senha + pergunta secreta) NÃO configuram MFA porque são da mesma categoria ('algo que você sabe'). Ransomware cifra dados e pede resgate — defesa vital: backup offline/imutável.",
+    "tip": "Macete: I[D]S = Detecta | I[P]S = Previne | R[P]O = Perda de dados | R[T]O = Tempo fora do ar.",
+    "diagram_key": "security_cid"
+  },
+  {
+    "id": 178,
+    "code": "F028",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "LGPD (Lei 13.709/2018)",
+    "subtopic": "Controlador, Operador, Encarregado e Dados Sensíveis",
+    "difficulty": "dificil",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Na LGPD, diferencie Controlador, Operador e Encarregado (DPO). CPF e salário são Dados Pessoais Sensíveis?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• Controlador: toma as DECISÕES (ex.: Prefeitura).\n• Operador: trata dados EM NOME do controlador.\n• Encarregado (DPO): canal de comunicação (Titular ↔ Controlador ↔ ANPD) — OBRIGATÓRIO também no Poder Público!\n• CPF e salário NÃO são dados sensíveis (são dados pessoais comuns).",
+    "explanation": "Rol taxativo de Dados Pessoais Sensíveis (art. 5º, II): origem racial/étnica, convicção religiosa, opinião política, filiação sindical/religiosa/política/filosófica, saúde/vida sexual, dado genético ou biométrico.",
+    "tip": "A pegadinha mais comum da LGPD é chamar CPF, endereço ou salário de 'dado pessoal sensível'!",
+    "diagram_key": "lgpd_roles"
+  },
+  {
+    "id": 179,
+    "code": "F029",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "LGPD (Lei 13.709/2018)",
+    "subtopic": "Poder Público, Incidentes e Sanções (Art. 52 §3º)",
+    "difficulty": "dificil",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "O Poder Público precisa de consentimento para executar políticas públicas previstas em lei? E a ANPD pode aplicar MULTA PECUNIÁRIA (em dinheiro) a uma Prefeitura?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• Consentimento: NÃO precisa para execução de políticas públicas previstas em leis/regulamentos (mantendo transparência e finalidade).\n• Multa pecuniária: NÃO! Pelo art. 52, §3º, o Poder Público NÃO sofre multas pecuniárias da ANPD (mas sofre advertência, publicização da infração, bloqueio/eliminação e responsabilização dos servidores).",
+    "explanation": "Em caso de incidente de segurança com risco ou dano relevante, o controlador deve comunicar à ANPD e ao titular (art. 48).",
+    "tip": "O art. 52, §3º da LGPD (sem multa pecuniária ao Poder Público) derruba muita gente em concurso de Prefeitura!",
+    "diagram_key": "lgpd_roles"
+  },
+  {
+    "id": 180,
+    "code": "F030",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "ITIL e Suporte de TI",
+    "subtopic": "ITIL 4 — Incidente, Problema, Acordos e Mudanças",
+    "difficulty": "medio",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Na ITIL 4, diferencie Incidente de Problema, SLA/OLA/UC e diga o que é uma Mudança Padrão.",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• Incidente: interrupção/queda → foco: RESTAURAR RÁPIDO.\n• Problema: causa-raiz de 1+ incidentes (Erro Conhecido = causa analisada sem solução definitiva).\n• SLA (TI↔Cliente) | OLA (TI↔TI) | UC (TI↔Fornecedor).\n• Mudança Padrão: baixo risco, repetitiva e PRÉ-AUTORIZADA.",
+    "explanation": "As 4 Dimensões da ITIL 4: Organizações e Pessoas; Informação e Tecnologia; Parceiros e Fornecedores; Fluxos de Valor e Processos. Níveis de suporte: N1 (triagem), N2 (técnico), N3 (engenharia/código).",
+    "tip": "Requisição de Serviço (ex.: reset de senha) NÃO é incidente!",
     "diagram_key": "itil_incident"
+  },
+  {
+    "id": 181,
+    "code": "F031",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Governança, COBIT e Projetos",
+    "subtopic": "COBIT, PDTI e Matriz RACI",
+    "difficulty": "medio",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Quais os 5 domínios do COBIT (separando Governança de Gestão)? Para que serve o PDTI? E qual a regra de ouro da Matriz RACI?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• COBIT Governança (1): EDM (Avaliar, Dirigir, Monitorar).\n• COBIT Gestão (4): APO, BAI, DSS, MEA.\n• PDTI: alinhamento estratégico da TI aos objetivos institucionais + planejamento de recursos/contratações.\n• Matriz RACI: deve existir EXATAMENTE UM único 'A' (Accountable/aprovador) por atividade!",
+    "explanation": "R = Responsible (executa), A = Accountable (aprova/presta contas), C = Consulted (consultado), I = Informed (informado).",
+    "tip": "Em Governança/PDTI, a expressão-chave correta é quase sempre 'alinhamento estratégico entre TI e negócio'!",
+    "diagram_key": "cobit_domains"
+  },
+  {
+    "id": 182,
+    "code": "F032",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Governança, COBIT e Projetos",
+    "subtopic": "Projetos (PMBOK) e Contratos Públicos de TI",
+    "difficulty": "medio",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Em qual grupo de processos nasce o TAP e a EAP? O que é o Caminho Crítico (CPM)? E como devem ser pagos contratos de TI no setor público?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• TAP (Termo de Abertura) = Iniciação | EAP/WBS = Planejamento.\n• Caminho Crítico: caminho MAIS LONGO da rede, define a MENOR duração total possível do projeto, com FOLGA ZERO.\n• Contratos de TI: ETP/viabilidade antes da licitação + pagamento por RESULTADOS e SLAs mensuráveis (evitar mera alocação de horas).",
+    "explanation": "Qualquer atraso em uma atividade do Caminho Crítico atrasa diretamente a data final do projeto.",
+    "tip": "Lembre do paradoxo do Caminho Crítico: caminho MAIS LONGO = MENOR tempo total possível (folga = 0)!",
+    "diagram_key": "cobit_domains"
+  },
+  {
+    "id": 183,
+    "code": "F033",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Computação em Nuvem",
+    "subtopic": "IaaS, PaaS, SaaS e Modelos de Implantação",
+    "difficulty": "facil",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "O que o cliente gerencia em IaaS, PaaS e SaaS? Quais os 4 modelos de implantação do NIST?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• IaaS: cliente gerencia SO + App + Dados.\n• PaaS: cliente gerencia apenas App + Dados.\n• SaaS: cliente apenas usa o software (+ seus dados/acessos).\n• Implantação (4): Pública, Privada, Comunitária e Híbrida.",
+    "explanation": "As 5 características essenciais da nuvem (NIST): autoatendimento sob demanda, amplo acesso à rede, pool de recursos, elasticidade rápida e serviço medido (pay-as-you-go).",
+    "tip": "Não confunda Modelos de Serviço (IaaS/PaaS/SaaS) com Modelos de Implantação (Pública/Privada/Comunitária/Híbrida)!",
+    "diagram_key": "cloud_models"
+  },
+  {
+    "id": 184,
+    "code": "F034",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Computação em Nuvem",
+    "subtopic": "Modelo de Responsabilidade Compartilhada em Nuvem",
+    "difficulty": "dificil",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "No Modelo de Responsabilidade Compartilhada em Nuvem (AWS/Azure/GCP), o que é SEMPRE responsabilidade do cliente em TODOS os modelos (IaaS, PaaS e SaaS)?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "SEMPRE do cliente: proteção e classificação dos SEUS DADOS, identidades/contas e controle de acesso dos seus usuários!",
+    "explanation": "O provedor cuida da segurança DA nuvem (datacenter físico, energia, hardware, rede física, hipervisores). O cliente cuida da segurança NA nuvem — em IaaS inclui também patches do SO convidado e firewall das VMs.",
+    "tip": "Nenhuma contratação em nuvem (nem SaaS!) transfere 100% da responsabilidade pelos dados do cidadão ao fornecedor!",
+    "diagram_key": "cloud_models"
+  },
+  {
+    "id": 185,
+    "code": "F035",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Containers e Virtualização",
+    "subtopic": "Docker vs VM, Hypervisor Tipo 1/2 e Kubernetes",
+    "difficulty": "medio",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Qual a diferença arquitetural entre Container (Docker) e VM? Diferencie Hypervisor Tipo 1 e Tipo 2, e diga o papel do Kubernetes (K8s).",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• Container: compartilha o KERNEL do SO host (leve e rápido).\n• VM: cada VM carrega um Guest OS completo próprio.\n• Hypervisor Tipo 1 (bare-metal): direto no hardware | Tipo 2 (hosted): sobre um SO.\n• Kubernetes (K8s): orquestra containers (autoscaling, balanceamento, self-healing).",
+    "explanation": "Analogia Docker: Dockerfile (receita) → Imagem (template/Classe) → Container (instância executável/Objeto). CI/CD = Continuous Integration / Continuous Delivery (ou Deployment).",
+    "tip": "Lembre: dados persistentes em containers devem ficar em VOLUMES externos, não na camada efêmera!",
+    "diagram_key": "docker_vs_vm"
+  },
+  {
+    "id": 186,
+    "code": "F036",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Conhecimentos Específicos",
+    "category": "Ética e Sigilo Profissional",
+    "subtopic": "Conduta do Analista de Sistemas no Setor Público",
+    "difficulty": "facil",
+    "edital_weight": 0.6,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Cite 3 condutas PROIBIDAS eticamente e legalmente ao Analista de Sistemas concursado de uma Prefeitura.",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "1. Usar acesso privilegiado ao BD para consultar dados de terceiros por motivo pessoal/amizade.\n2. Instalar software proprietário sem licença ('crackeado/pirata').\n3. Reter código-fonte ou senhas institucionais como 'segredo pessoal'.",
+    "explanation": "O servidor público deve agir com legalidade, impessoalidade, sigilo profissional, rastreabilidade e proteção de dados (LGPD). Diante de pedido irregular, recuse formalmente e proponha alternativas lícitas (ex.: software livre ou licitação regular).",
+    "tip": "Na AVANÇASP, ética profissional sempre combina firmeza legal + postura técnica construtiva!",
+    "diagram_key": "etica"
+  },
+  {
+    "id": 187,
+    "code": "F037",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Língua Portuguesa",
+    "category": "Redação Oficial",
+    "subtopic": "Pronomes de Tratamento e Concordância",
+    "difficulty": "dificil",
+    "edital_weight": 0.2,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Na Redação Oficial (Manual PR 3ª ed.), qual pessoa verbal se usa com 'Vossa Excelência'? Qual a diferença entre VOSSA e SUA? E qual tratamento recebe o Prefeito?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• Concordância: SEMPRE na 3ª PESSOA (ex.: 'Vossa Excelência designará o seu representante' — NUNCA 'vós'!).\n• VOSSA = COM quem falo | SUA = DE quem falo.\n• Prefeito Municipal = Vossa Excelência (V. Exa.).",
+    "explanation": "A 3ª edição do Manual unificou aviso, ofício e memorando no Padrão Ofício e aboliu 'Digníssimo (DD.)' e 'Ilustríssimo (Ilmo.)'. Fechos oficiais: 'Respeitosamente' (autoridade superior) e 'Atenciosamente' (mesma hierarquia ou inferior).",
+    "tip": "Essa é a pegadinha nº 1 de Redação Oficial da AVANÇASP!",
+    "diagram_key": "redacao_oficial"
+  },
+  {
+    "id": 188,
+    "code": "F038",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Língua Portuguesa",
+    "category": "Crase e Regência",
+    "subtopic": "Crase — Proibições e Casos Facultativos",
+    "difficulty": "medio",
+    "edital_weight": 0.2,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Quais são os 4 casos clássicos de CRASE PROIBIDA e os 3 casos de CRASE FACULTATIVA?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• Proibida: antes de verbo, palavra masculina, palavras repetidas (dia a dia), 'a' singular + plural (a pessoas) e pronomes em geral.\n• Facultativa ('ATÉ MINHA MARIA'): após ATÉ, antes de possessivo feminino singular e antes de nome próprio feminino.",
+    "explanation": "Casos obrigatórios campeões: horas exatas (às 9h, às 14h) e locuções adverbiais/prepositivas/conjuntivas femininas (às pressas, à medida que, à disposição).",
+    "tip": "Macete que salva pontos: 'a' no singular + palavra no plural = crase nem a pau!",
+    "diagram_key": "crase"
+  },
+  {
+    "id": 189,
+    "code": "F039",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Língua Portuguesa",
+    "category": "Crase e Regência",
+    "subtopic": "Regência Verbal e Uso do Pronome CUJO",
+    "difficulty": "dificil",
+    "edital_weight": 0.2,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Qual a regência culta de ASSISTIR (ver), ASPIRAR (desejar), VISAR (objetivar) e PREFERIR? E qual a regra absoluta do pronome CUJO?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• Assistir (ver), Aspirar (desejar) e Visar (objetivar) exigem preposição A.\n• Preferir X A Y (NUNCA use 'muito mais' nem 'do que'!).\n• CUJO: indica posse, concorda com o termo seguinte e NUNCA aceita artigo depois ('cujo o' = ERRADO!).",
+    "explanation": "Se o verbo após 'cujo' exigir preposição (ex.: depender de), a preposição vai ANTES de cujo: 'O projeto de cujos resultados dependemos'.",
+    "tip": "Viu 'cujo o' ou 'cuja a' em alguma alternativa? Elimine imediatamente!",
+    "diagram_key": "crase"
+  },
+  {
+    "id": 190,
+    "code": "F040",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Língua Portuguesa",
+    "category": "Concordância Verbal/Nominal",
+    "subtopic": "Verbos Impessoais e Partícula SE",
+    "difficulty": "dificil",
+    "edital_weight": 0.2,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Como concordam HAVER (existir), FAZER (tempo), EXISTIR, VTD + SE e VTI + SE?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• HAVER (existir) e FAZER (tempo): IMPESSOAIS → sempre 3ª pessoa do SINGULAR ('Houve falhas', 'Faz dois anos').\n• EXISTIR: PESSOAL → concorda ('Existiam falhas').\n• VTD + SE: concorda ('Alugam-se servidores').\n• VTI + SE: fica no SINGULAR ('Trata-se de dados').",
+    "explanation": "Também com topônimos plurais: COM artigo plural ('Os Estados Unidos lideram') → plural; SEM artigo ('Minas Gerais possui') → singular!",
+    "tip": "Contraste campeão da AVANÇASP: 'Alugam-se casas' (plural) vs 'Precisa-se de técnicos' (singular)!",
+    "diagram_key": "gramatica"
+  },
+  {
+    "id": 191,
+    "code": "F041",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Língua Portuguesa",
+    "category": "Concordância Verbal/Nominal",
+    "subtopic": "Anexo, Meio, Bastante e Obrigado",
+    "difficulty": "facil",
+    "edital_weight": 0.2,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Como concordam as palavras ANEXO, EM ANEXO, MEIO (= um pouco) e OBRIGADO?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• ANEXO / INCLUSO / OBRIGADO: concordam em gênero e número ('anexas as certidões', 'elas disseram: Obrigadas').\n• EM ANEXO: invariável.\n• MEIO (= um pouco): advérbio → INVARIÁVEL ('meio preocupada', nunca 'meia preocupada'!).",
+    "explanation": "Bastante como advérbio (= muito) é invariável ('estão bastante cansados'); como adjetivo/pronome (= muitos) varia ('há bastantes motivos').",
+    "tip": "Substitua 'meio' por 'um pouco': se couber, fica sempre 'meio'!",
+    "diagram_key": "gramatica"
+  },
+  {
+    "id": 192,
+    "code": "F042",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Língua Portuguesa",
+    "category": "Interpretação e Coesão",
+    "subtopic": "Conjunções Gêmeas: Conquanto, Porquanto e Contanto que",
+    "difficulty": "dificil",
+    "edital_weight": 0.2,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Qual o sentido exato (valor semântico) de CONQUANTO, PORQUANTO e CONTANTO QUE?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• CONQUANTO = embora (CONCESSIVA).\n• PORQUANTO = porque (CAUSAL / EXPLICATIVA).\n• CONTANTO QUE = desde que (CONDICIONAL).",
+    "explanation": "Também revise: Adversativas (mas, porém, contudo, todavia, entretanto) e Conclusivas (logo, portanto, por isso, destarte).",
+    "tip": "Esse trio de conjunções quase iguais é uma das armadilhas favoritas da AVANÇASP!",
+    "diagram_key": "gramatica"
+  },
+  {
+    "id": 193,
+    "code": "F043",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Língua Portuguesa",
+    "category": "Pontuação e Colocação",
+    "subtopic": "Vírgula Proibida e Orações Adjetivas",
+    "difficulty": "medio",
+    "edital_weight": 0.2,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Qual é a proibição nº 1 do uso da vírgula? E qual a diferença de sentido entre uma oração adjetiva COM vírgulas e SEM vírgulas?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• Proibição nº 1: NUNCA separar Sujeito + Verbo ou Verbo + Objeto com vírgula única.\n• Adjetiva SEM vírgula = RESTRITIVA (apenas parte do grupo).\n• Adjetiva COM vírgula = EXPLICATIVA (refere-se a TODOS do grupo).",
+    "explanation": "Exemplo: 'Os servidores que treinaram receberam certificado' (só os que treinaram) vs 'Os servidores, que treinaram, receberam certificado' (todos treinaram).",
+    "tip": "Achou uma vírgula solta entre o sujeito longo e o verbo? É quase sempre o gabarito da 'INCORRETA'!",
+    "diagram_key": "gramatica"
+  },
+  {
+    "id": 194,
+    "code": "F044",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Língua Portuguesa",
+    "category": "Pontuação e Colocação",
+    "subtopic": "Colocação Pronominal (Fatores de Próclise)",
+    "difficulty": "medio",
+    "edital_weight": 0.2,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Quando a PRÓCLISE (pronome antes do verbo) é obrigatória? E o que é proibido no início de frase?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• Proibido iniciar período com pronome oblíquo átono ('Me envie' = errado → 'Envie-me').\n• Próclise obrigatória (NAIPQ): Negativas (não, nunca), Advérbios sem vírgula, Indefinidos/Interrogativos (tudo, quem), 'Em' + gerúndio ('Em se tratando') e Conjunções subordinativas (que, embora, quando).",
+    "explanation": "Nunca se usa ênclise em verbos no particípio nem no futuro do presente/pretérito sem fator de próclise (usa-se mesóclise no futuro: 'Enviar-se-á').",
+    "tip": "A expressão 'Em se tratando de...' (em + pronome + gerúndio) aparece muito na AVANÇASP!",
+    "diagram_key": "gramatica"
+  },
+  {
+    "id": 195,
+    "code": "F045",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Língua Portuguesa",
+    "category": "Figuras de Linguagem",
+    "subtopic": "6 Figuras de Linguagem Mais Cobradas",
+    "difficulty": "facil",
+    "edital_weight": 0.2,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Defina rapidamente: Metáfora, Metonímia, Hipérbole, Eufemismo, Antítese vs Paradoxo e Prosopopeia.",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• Metáfora: comparação implícita.\n• Metonímia: substituição por contiguidade (autor/obra, continente/conteúdo).\n• Hipérbole: exagero.\n• Eufemismo: suavizar ideia dura.\n• Antítese: opostos compatíveis | Paradoxo: contradição lógica ('silêncio ensurdecedor').\n• Prosopopeia: dar vida a seres inanimados.",
+    "explanation": "Ironia consiste em dizer o contrário do que se pensa com intenção crítica ou humorística.",
+    "tip": "Diferenciar Antítese (dia/noite) de Paradoxo (fogo frio / silêncio gritante) rende ponto fácil!",
+    "diagram_key": "gramatica"
+  },
+  {
+    "id": 196,
+    "code": "F046",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Língua Portuguesa",
+    "category": "Ortografia e Vocabulário",
+    "subtopic": "Novo Acordo Ortográfico e Palavras Campeãs",
+    "difficulty": "facil",
+    "edital_weight": 0.2,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Quais palavras PERDERAM o acento no Novo Acordo (ditongos abertos e vogais dobradas) e qual a grafia certa de: análise, exceção, privilégio e paralisação?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• Sem acento: ideia, assembleia, heroico, jiboia, voo, enjoo, leem, veem, gratuito, circuito, rubrica.\n• Grafia certa: análise (S), exceção (Ç), privilégio (I), paralisação (S — de paralisia).",
+    "explanation": "Atenção: oxítonas com ditongo aberto MANTÊM acento (herói, papéis, troféu, anéis) — apenas as paroxítonas perderam!",
+    "tip": "Gratuito e rubrica são paroxítonas sem acento (gra-TUI-to / ru-BRI-ca)!",
+    "diagram_key": "gramatica"
+  },
+  {
+    "id": 197,
+    "code": "F047",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Língua Portuguesa",
+    "category": "Ortografia e Vocabulário",
+    "subtopic": "Parônimos e Vocabulário Clássico",
+    "difficulty": "medio",
+    "edital_weight": 0.2,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Diferencie: prescindível vs imprescindível; ratificar vs retificar; conserto vs concerto; eminente vs iminente; mandado vs mandato.",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• Prescindível = dispensável | Imprescindível = indispensável.\n• Ratificar = confirmar | Retificar = corrigir/alterar.\n• Conserto = reparo | Concerto = música.\n• Eminente = ilustre/alto | Iminente = prestes a ocorrer.\n• Mandado = ordem judicial | Mandato = cargo/procuração.",
+    "explanation": "E nos porquês: 'por que' (pergunta / pelo qual), 'porque' (explicação/causa), 'por quê' (fim de frase), 'porquê' (substantivo com artigo: 'o porquê').",
+    "tip": "O par 'prescindível' vs 'imprescindível' derruba muitos candidatos que acham que prescindível = essencial!",
+    "diagram_key": "gramatica"
+  },
+  {
+    "id": 198,
+    "code": "F048",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Língua Portuguesa",
+    "category": "Sintaxe e Morfologia",
+    "subtopic": "Transposição para Voz Passiva Analítica",
+    "difficulty": "medio",
+    "edital_weight": 0.2,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Ao passar 'Os analistas implementaram o módulo' para a voz passiva analítica, o que muda e qual a regra do tempo verbal?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "Resultado: 'O módulo FOI implementado pelos analistas.'\nRegra: o auxiliar SER deve ficar RIGOROSAMENTE no mesmo tempo verbal do verbo original (implementaram → foi).",
+    "explanation": "Objeto direto vira sujeito paciente; sujeito agente vira agente da passiva ('pelos analistas'). Presente ('implementam') → 'é implementado'; Futuro ('implementarão') → 'será implementado'.",
+    "tip": "A AVANÇASP cria distratores trocando apenas o tempo do verbo SER ('é', 'era', 'fora', 'foi')!",
+    "diagram_key": "gramatica"
+  },
+  {
+    "id": 199,
+    "code": "F049",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Matemática e Raciocínio Lógico",
+    "category": "Lógica Proposicional e Diagramas",
+    "subtopic": "Negação vs Equivalência da Condicional (P → Q)",
+    "difficulty": "dificil",
+    "edital_weight": 0.2,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Qual é a NEGAÇÃO lógica e quais são as DUAS EQUIVALÊNCIAS lógicas da condicional 'Se P, então Q' (P → Q)?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• Negação (MANÉ): P ∧ ¬Q (Mantém a 1ª E Nega a 2ª).\n• Equivalência 1 (Contrapositiva): ¬Q → ¬P (Inverte e Nega tudo).\n• Equivalência 2 (Disjuntiva / Neymar): ¬P ∨ Q (Nega a 1ª OU Mantém a 2ª).",
+    "explanation": "ATENÇÃO: A negação de 'Se P então Q' NUNCA é outro 'Se... então...' — ela vira um 'E' (conjunção)!",
+    "tip": "Não confunda Negação com Equivalência — essa é a questão mais certa de Raciocínio Lógico na AVANÇASP!",
+    "diagram_key": "logic_table"
+  },
+  {
+    "id": 200,
+    "code": "F050",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Matemática e Raciocínio Lógico",
+    "category": "Lógica Proposicional e Diagramas",
+    "subtopic": "Negação de Quantificadores (TODO / NENHUM)",
+    "difficulty": "dificil",
+    "edital_weight": 0.2,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Como negar corretamente 'TODO A é B' e 'NENHUM A é B'?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• Negação de 'TODO A é B' = 'ALGUM / PELO MENOS UM / EXISTE A que NÃO é B' (macete PEA + NÃO).\n• Negação de 'NENHUM A é B' = 'ALGUM / PELO MENOS UM A é B'.",
+    "explanation": "Erro clássico mortal: achar que a negação de 'Todos os servidores estão atualizados' é 'Nenhum servidor está atualizado'. Basta UM único servidor desatualizado!",
+    "tip": "Nunca negue TODO com NENHUM (nem NENHUM com TODO)!",
+    "diagram_key": "logic_table"
+  },
+  {
+    "id": 201,
+    "code": "F051",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Matemática e Raciocínio Lógico",
+    "category": "Lógica Proposicional e Diagramas",
+    "subtopic": "Casos Únicos da Tabela-Verdade e Leis de De Morgan",
+    "difficulty": "medio",
+    "edital_weight": 0.2,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Qual o único caso em que cada conectivo (E, OU, SE...ENTÃO) tem valor único especial? E como funcionam as Leis de De Morgan?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• E (∧): só é V quando ambos são V (V+V = V).\n• OU (∨): só é F quando ambos são F (F+F = F).\n• SE...ENTÃO (→): só é F no caso V → F ('Vera Fischer').\n• De Morgan: ¬(P ∧ Q) ≡ ¬P ∨ ¬Q | ¬(P ∨ Q) ≡ ¬P ∧ ¬Q.",
+    "explanation": "Se 'A ou B' é FALSA, você sabe com 100% de certeza que A é Falso e B é Falso! Se o antecedente de P → Q é Falso, a condicional inteira já é Verdadeira independentemente de Q.",
+    "tip": "Decore os 3 casos únicos e resolva qualquer questão de tabela-verdade em 30 segundos!",
+    "diagram_key": "logic_table"
+  },
+  {
+    "id": 202,
+    "code": "F052",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Matemática e Raciocínio Lógico",
+    "category": "Lógica Proposicional e Diagramas",
+    "subtopic": "Diagramas Lógicos (Silogismos)",
+    "difficulty": "medio",
+    "edital_weight": 0.2,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "A partir de 'Todo A é B' e 'Algum C é A', o que se conclui necessariamente — e qual inversão é PROIBIDA?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• Conclusão válida: 'Algum C é B' (pois A está dentro de B, então o elemento de C∩A também está em B).\n• Inversão PROIBIDA: 'Todo A é B' NUNCA implica 'Todo B é A'!",
+    "explanation": "Desenhe sempre o círculo menor (A) dentro do círculo maior (B). O que está fora de A ainda pode estar dentro de B.",
+    "tip": "Alternativas que invertem 'Todo A é B' para 'Todo B é A' são a pegadinha clássica de silogismos!",
+    "diagram_key": "logic_table"
+  },
+  {
+    "id": 203,
+    "code": "F053",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Matemática e Raciocínio Lógico",
+    "category": "Aritmética, MMC/MDC e Equações",
+    "subtopic": "Quando usar MMC vs MDC?",
+    "difficulty": "facil",
+    "edital_weight": 0.2,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Em problemas contextualizados, como identificar na hora se a questão pede MMC ou MDC, e qual a pegadinha clássica do MDC?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• MMC: eventos periódicos que voltam a COINCIDIR juntos no futuro.\n• MDC: dividir quantidades no MAIOR tamanho igual possível sem sobras.\n• Pegadinha MDC: conferir se pediu o TAMANHO de cada pedaço (= MDC) ou a QUANTIDADE total de pedaços (soma das divisões!).",
+    "explanation": "Exemplo: cabos de 180m e 252m → MDC = 36m (tamanho); quantidade = 180/36 + 252/36 = 5 + 7 = 12 pedaços.",
+    "tip": "Sempre releia a última linha do enunciado no MDC!",
+    "diagram_key": "math_formulas"
+  },
+  {
+    "id": 204,
+    "code": "F054",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Matemática e Raciocínio Lógico",
+    "category": "Porcentagem, Juros e Proporção",
+    "subtopic": "Porcentagens Sucessivas e Desconto Reverso",
+    "difficulty": "dificil",
+    "edital_weight": 0.2,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Um item sobe 20% e depois cai 15%: qual a variação líquida? E se um produto custou R$ 4.500 já com 25% de desconto, como achar o preço original?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• Variação sucessiva: 1,20 × 0,85 = 1,02 → aumento líquido de +2% (NUNCA +5%!).\n• Desconto reverso: 0,75 × P = 4.500 → P = 4.500 / 0,75 = R$ 6.000 (NUNCA some 25% a 4.500!).",
+    "explanation": "Para calcular aumento percentual entre valor inicial Vi e final Vf: (Vf - Vi) / Vi × 100% — o denominador é SEMPRE o valor inicial!",
+    "tip": "Multiplique sempre por fatores (1 + p) e (1 - p); jamais some ou subtraia taxas sucessivas!",
+    "diagram_key": "math_formulas"
+  },
+  {
+    "id": 205,
+    "code": "F055",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Matemática e Raciocínio Lógico",
+    "category": "Porcentagem, Juros e Proporção",
+    "subtopic": "Regra de Três Composta — Método Processo × Produto",
+    "difficulty": "medio",
+    "edital_weight": 0.2,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Qual a fórmula rápida do método 'Processo × Produto' para resolver Regra de Três Composta sem errar setas?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "(Trabalhadores₁ × Dias₁ × Horas₁) / Produção₁ = (Trabalhadores₂ × Dias₂ × Horas₂) / Produção₂.",
+    "explanation": "Tudo que faz o trabalho (pessoas, máquinas, dias, horas/dia) fica multiplicado no numerador; o resultado produzido (módulos, peças, metros) fica no denominador.",
+    "tip": "Na Regra de Três Simples Inversa (mais técnicos → menos horas), multiplique em linha reta!",
+    "diagram_key": "math_formulas"
+  },
+  {
+    "id": 206,
+    "code": "F056",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Matemática e Raciocínio Lógico",
+    "category": "Porcentagem, Juros e Proporção",
+    "subtopic": "Juros Simples — Juros vs Montante",
+    "difficulty": "facil",
+    "edital_weight": 0.2,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Quais as duas fórmulas de Juros Simples e qual cuidado obrigatório antes de substituir taxa (i) e tempo (t)?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• J = C · i · t\n• M = C + J = C · (1 + i · t)\n• Cuidado obrigatório: taxa (i) e tempo (t) devem estar na MESMA unidade (ambos em meses ou ambos em anos)!",
+    "explanation": "Se a questão der o Montante e pedir o Capital, use M = C(1 + i·t) — nunca desconte a taxa direto sobre o montante!",
+    "tip": "Sempre cheque se a pergunta pede Juros (J) ou Montante (M) — a banca costuma pôr J na letra A!",
+    "diagram_key": "math_formulas"
+  },
+  {
+    "id": 207,
+    "code": "F057",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Matemática e Raciocínio Lógico",
+    "category": "Aritmética, MMC/MDC e Equações",
+    "subtopic": "Média Aritmética Simples e Ponderada",
+    "difficulty": "facil",
+    "edital_weight": 0.2,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Como resolver rápido questões em que entra ou sai um elemento e muda a média? E qual o erro clássico na média ponderada?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• Entrada/saída: transforme sempre em SOMA = Média × Quantidade (ex.: Novo = NovaSoma - SomaAnterior).\n• Média ponderada: divida sempre pela SOMA DOS PESOS (não pela quantidade de provas!).",
+    "explanation": "Exemplo: 5 analistas com média 32 (soma 160); entra o 6º e média vai para 34 (soma 204) → idade do 6º = 204 - 160 = 44.",
+    "tip": "Transformar média em Soma Total resolve a questão em 2 multiplicações!",
+    "diagram_key": "math_formulas"
+  },
+  {
+    "id": 208,
+    "code": "F058",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Matemática e Raciocínio Lógico",
+    "category": "Geometria e Medidas",
+    "subtopic": "Teorema de Pitágoras, Triângulos e Conversão para Litros",
+    "difficulty": "facil",
+    "edital_weight": 0.2,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Quais os ternos pitagóricos mais usados em provas? Quanto soma os ângulos de um triângulo? E quantos litros cabem em 1 m³?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "• Pitágoras (a² = b² + c²): ternos (3, 4, 5), (6, 8, 10), (9, 12, 15) e (5, 12, 13).\n• Soma dos ângulos internos do triângulo = 180° (quadrilátero = 360°).\n• 1 m³ = 1.000 litros (e 1 dm³ = 1 litro).",
+    "explanation": "Áreas essenciais: Retângulo = b·h | Triângulo = (b·h)/2 | Trapézio = (B+b)·h/2 | Círculo = π·r². Cuidado para não confundir perímetro (soma dos lados) com área!",
+    "tip": "Decorar o terno 9-12-15 e 1 m³ = 1.000 L economiza minutos preciosos na prova!",
+    "diagram_key": "math_formulas"
+  },
+  {
+    "id": 209,
+    "code": "F059",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Matemática e Raciocínio Lógico",
+    "category": "Porcentagem, Juros e Proporção",
+    "subtopic": "Divisão Diretamente Proporcional",
+    "difficulty": "facil",
+    "edital_weight": 0.2,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Qual o passo a passo mais rápido para dividir um valor total V de forma diretamente proporcional a a, b e c?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "1. Some as partes: S = a + b + c.\n2. Ache 1 parte (constante k): k = V / S.\n3. Multiplique k pela parte do setor pedido (ex.: c · k).",
+    "explanation": "Exemplo: R$ 144.000 proporcional a 2, 3 e 7 → S = 12 → k = 12.000 → maior parte = 7 × 12.000 = R$ 84.000.",
+    "tip": "Confira sempre QUAL dos setores a pergunta pediu antes de marcar!",
+    "diagram_key": "math_formulas"
+  },
+  {
+    "id": 210,
+    "code": "F060",
+    "simulado": 0,
+    "qtype": "open",
+    "discipline": "Matemática e Raciocínio Lógico",
+    "category": "Sequências Lógicas",
+    "subtopic": "Estratégia para Sequências Numéricas e Alfanuméricas",
+    "difficulty": "medio",
+    "edital_weight": 0.2,
+    "context_title": "",
+    "context_text": "",
+    "prompt": "Qual o primeiro passo prático ao encontrar uma sequência numérica (ex.: 3, 7, 15, 31, 63...) ou alfanumérica (ex.: A2, C6, F12, J20...)?",
+    "code_lang": "",
+    "code_block": "",
+    "options": {},
+    "answer": "1. Calcule as DIFERENÇAS entre termos consecutivos (ex.: +4, +8, +16, +32 → próxima +64).\n2. Em alfanuméricas, separe letras e números e escreva o alfabeto numerado (A=1..Z=26) no rascunho.",
+    "explanation": "Na sequência 3, 7, 15, 31, 63: cada termo é 2×anterior + 1 → 63×2 + 1 = 127. Em A2, C6, F12, J20: letras saltam +2, +3, +4, +5 (O=15) e números +4, +6, +8, +10 (30) → O30.",
+    "tip": "Escrever A=1..Z=26 no cantinho do rascunho evita erro bobo de contagem nos dedos!",
+    "diagram_key": "logic_table"
   }
 ]

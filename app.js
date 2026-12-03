@@ -11,6 +11,7 @@ const state = {
   db: null,
   questions: [],
   qMap: new Map(),
+  filterType: 'all', // all | mcq | open
   filterLevel: 'all',
   filterSim: 'all',
   localServerSync: false,
@@ -231,6 +232,7 @@ async function initApp() {
     await idbSaveDbBytes(dbBytes);
   }
   state.db = new state.SQL.Database(dbBytes);
+  await ensureDbUpgraded();
 
   // Restore GitHub sync settings (token stored locally only)
   const savedCfg = JSON.parse(localStorage.getItem('ankiti_gh_cfg') || '{}');
@@ -243,6 +245,35 @@ async function initApp() {
   setInterval(updateCountdown, 60000);
   refreshAllViews();
   updateDbPanelMeta(dbBytes.length);
+}
+
+async function ensureDbUpgraded() {
+  // Auto-migra bancos v1 (150 questoes) ja salvos no celular sem perder nenhum progresso!
+  const cols = sqlAll(`PRAGMA table_info(questions)`).map((c) => c.name);
+  let changed = false;
+  if (!cols.includes('qtype')) {
+    state.db.run(`ALTER TABLE questions ADD COLUMN qtype TEXT NOT NULL DEFAULT 'mcq'`);
+    changed = true;
+  }
+  const existingCount = sqlOne(`SELECT COUNT(*) AS c FROM questions`).c;
+  if (existingCount < state.questions.length) {
+    for (const q of state.questions) {
+      const preview = (q.prompt || '').replace(/\n/g, ' ').slice(0, 140);
+      state.db.run(
+        `INSERT OR IGNORE INTO questions
+         (id, code, simulado, discipline, category, subtopic, difficulty, edital_weight, answer, prompt_preview, qtype)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+        [q.id, q.code, q.simulado, q.discipline, q.category, q.subtopic, q.difficulty, q.edital_weight, String(q.answer).slice(0, 200), preview, q.qtype || 'mcq']
+      );
+      state.db.run(`INSERT OR IGNORE INTO srs_state (question_id) VALUES (?)`, [q.id]);
+    }
+    state.db.run(`INSERT OR REPLACE INTO app_meta(key, value) VALUES ('total_questions', ?)`, [String(state.questions.length)]);
+    state.db.run(`INSERT OR REPLACE INTO app_meta(key, value) VALUES ('schema_version', '1.1.0')`);
+    changed = true;
+  }
+  if (changed) {
+    await persistDatabase(true);
+  }
 }
 
 function updateCountdown() {
@@ -304,10 +335,10 @@ function refreshDashboard() {
   const cor = stats.cor || 0;
   const acc = att > 0 ? Math.round((100 * cor) / att) : 0;
 
-  $('kpiDue').textContent = dueRow ? dueRow.cnt : 150;
+  $('kpiDue').textContent = dueRow ? dueRow.cnt : state.questions.length;
   $('kpiAcc').textContent = `${acc}%`;
   $('kpiAccSub').textContent = `${att} resposta(s) no SQLite`;
-  $('kpiMastered').textContent = `${stats.mastered || 0} / 150`;
+  $('kpiMastered').textContent = `${stats.mastered || 0} / ${state.questions.length}`;
   $('kpiCritical').textContent = stats.critical || 0;
 
   // Deck progress by discipline
@@ -358,9 +389,33 @@ function buildQueue(mode, extra = {}) {
        ORDER BY (s.lapses * 3 + s.total_wrong * 2) DESC, CASE WHEN s.status = 'new' THEN 1 ELSE 0 END DESC, q.id ASC`,
       [extra.category]
     );
+  } else if (mode === 'open') {
+    const clauses = [`q.qtype = 'open'`];
+    const params = [];
+    if (state.filterLevel !== 'all') {
+      clauses.push(`q.difficulty = ?`);
+      params.push(state.filterLevel);
+    }
+    rows = sqlAll(
+      `SELECT q.id
+       FROM questions q
+       JOIN srs_state s ON s.question_id = q.id
+       WHERE ${clauses.join(' AND ')}
+       ORDER BY
+         CASE WHEN s.status = 'learning' THEN 0
+              WHEN s.due_at IS NOT NULL AND s.due_at <= ? THEN 1
+              WHEN s.status = 'new' THEN 2
+              ELSE 3 END,
+         s.lapses DESC, q.id ASC`,
+      [...params, now]
+    );
   } else if (mode === 'discipline' && extra.discipline) {
     let where = `WHERE q.discipline = ?`;
     const params = [extra.discipline];
+    if (state.filterType !== 'all') {
+      where += ` AND q.qtype = ?`;
+      params.push(state.filterType);
+    }
     if (state.filterLevel !== 'all') {
       where += ` AND q.difficulty = ?`;
       params.push(state.filterLevel);
@@ -379,16 +434,21 @@ function buildQueue(mode, extra = {}) {
       [...params, now]
     );
   } else if (mode === 'mock') {
-    // 50 questions exact Limeira exam distribution (10 Port + 10 Mat + 30 TI)
-    const simClause = state.filterSim !== 'all' ? `AND simulado = ${Number(state.filterSim)}` : '';
-    const p = sqlAll(`SELECT id FROM questions WHERE discipline = 'Língua Portuguesa' ${simClause} ORDER BY ${simClause ? 'id ASC' : 'RANDOM()'} LIMIT 10`);
-    const m = sqlAll(`SELECT id FROM questions WHERE discipline = 'Matemática e Raciocínio Lógico' ${simClause} ORDER BY ${simClause ? 'id ASC' : 'RANDOM()'} LIMIT 10`);
-    const t = sqlAll(`SELECT id FROM questions WHERE discipline = 'Conhecimentos Específicos' ${simClause} ORDER BY ${simClause ? 'id ASC' : 'RANDOM()'} LIMIT 30`);
+    // 50 questions exact Limeira exam distribution (10 Port + 10 Mat + 30 TI — always MCQ)
+    const simNum = Number(state.filterSim);
+    const simClause = state.filterSim !== 'all' && simNum >= 1 && simNum <= 3 ? `AND simulado = ${simNum}` : '';
+    const p = sqlAll(`SELECT id FROM questions WHERE qtype = 'mcq' AND discipline = 'Língua Portuguesa' ${simClause} ORDER BY ${simClause ? 'id ASC' : 'RANDOM()'} LIMIT 10`);
+    const m = sqlAll(`SELECT id FROM questions WHERE qtype = 'mcq' AND discipline = 'Matemática e Raciocínio Lógico' ${simClause} ORDER BY ${simClause ? 'id ASC' : 'RANDOM()'} LIMIT 10`);
+    const t = sqlAll(`SELECT id FROM questions WHERE qtype = 'mcq' AND discipline = 'Conhecimentos Específicos' ${simClause} ORDER BY ${simClause ? 'id ASC' : 'RANDOM()'} LIMIT 30`);
     rows = [...p, ...m, ...t];
   } else {
-    // Smart Anki queue: Learning -> Overdue/Due -> New (respecting level & simulado filters)
+    // Smart Anki queue: Learning -> Overdue/Due -> New (respecting format, level & simulado filters)
     const clauses = [];
     const params = [];
+    if (state.filterType !== 'all') {
+      clauses.push(`q.qtype = ?`);
+      params.push(state.filterType);
+    }
     if (state.filterLevel !== 'all') {
       clauses.push(`q.difficulty = ?`);
       params.push(state.filterLevel);
@@ -411,7 +471,7 @@ function buildQueue(mode, extra = {}) {
          s.lapses DESC,
          s.ease_factor ASC,
          q.id ASC
-       LIMIT 25`,
+       LIMIT 30`,
       [...params, now]
     );
   }
@@ -428,8 +488,9 @@ function startAnkiSession(mode, extra = {}) {
   }
 
   let label = '⚡ Revisão Inteligente (Anki)';
+  if (mode === 'open') label = '🃏 Perguntas Abertas (Clique p/ Virar)';
   if (mode === 'weak') label = '🔥 Treino Intensivo de Falhas';
-  if (mode === 'mock') label = `⏱️ Simulado 50q (${state.filterSim === 'all' ? 'Aleatório' : 'Simulado 0' + state.filterSim})`;
+  if (mode === 'mock') label = `⏱️ Simulado 50q (${state.filterSim === 'all' || state.filterSim === '0' ? 'Aleatório' : 'Simulado 0' + state.filterSim})`;
   if (mode === 'topic') label = `🎯 Foco: ${extra.category}`;
   if (mode === 'discipline') label = `📚 ${extra.discipline}`;
 
@@ -524,6 +585,11 @@ function renderCurrentCard() {
     mastered: '⭐ Dominada'
   };
 
+  if (q.qtype === 'open') {
+    renderOpenFlashcard(q, srs, statusLabels);
+    return;
+  }
+
   const ctxHtml = q.context_text
     ? `<details class="context-box" open>
          <summary>📖 Texto de apoio: ${escapeHtml(q.context_title || 'Leia para responder')}</summary>
@@ -577,6 +643,121 @@ function renderCurrentCard() {
   document.querySelectorAll('#optionsList .opt-btn').forEach((btn) => {
     btn.addEventListener('click', () => handleOptionSelect(btn.dataset.opt));
   });
+}
+
+function renderOpenFlashcard(q, srs, statusLabels) {
+  const prev = previewIntervals(srs);
+  const diag = window.STUDY_DIAGRAMS && window.STUDY_DIAGRAMS[q.diagram_key];
+  const diagHtml = diag
+    ? `<div class="diagram-box">
+         <div class="diagram-title">🧠 Esquema Visual de Memorização — ${escapeHtml(diag.title)}</div>
+         ${diag.svg}
+       </div>`
+    : '';
+
+  const bannerHtml = `
+    <div class="card-banner">
+      <img src="${topicImageFor(q.discipline)}" alt="${escapeHtml(q.discipline)}" />
+      <div class="card-banner-content">
+        <div style="display:flex; gap:6px; flex-wrap:wrap; align-items:center;">
+          <span class="badge badge-purple">🃏 ${q.code} • Pergunta Aberta</span>
+          ${diffBadgeHtml(q.difficulty)}
+          <span class="badge badge-cyan">${escapeHtml(q.category)}</span>
+        </div>
+        <div style="display:flex; gap:6px; align-items:center;">
+          <span class="badge badge-amber">${statusLabels[srs.status] || 'Nova'}</span>
+          ${srs.lapses > 0 ? `<span class="badge badge-red">⚠ ${srs.lapses} erro(s)</span>` : ''}
+        </div>
+      </div>
+    </div>
+  `;
+
+  $('studyStage').innerHTML = `
+    <div class="flip-scene">
+      <div class="flip-card" id="openFlipCard">
+        <!-- FRENTE DO CARTÃO (CLICÁVEL PARA VIRAR) -->
+        <article class="flip-face flip-front" id="openCardFront" role="button" tabindex="0" aria-label="Clique no cartão para virar e ver a resposta">
+          ${bannerHtml}
+          <div class="card-body">
+            <div class="muted" style="font-size:0.78rem; margin-bottom:6px;">
+              ${escapeHtml(q.discipline)} › <strong>${escapeHtml(q.subtopic)}</strong>
+            </div>
+            <p class="open-question-text">${escapeHtml(q.prompt)}</p>
+            <textarea id="openDraftInput" class="open-draft-input" placeholder="Opcional: digite aqui sua resposta mental rápida antes de virar o cartão..."></textarea>
+            <div class="tap-to-flip-bar">
+              <span>👆 Clique ou toque em qualquer lugar do cartão para VIRAR e ver a resposta</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- VERSO DO CARTÃO (RESPOSTA + EXPLICAÇÃO + ANKI) -->
+        <article class="flip-face flip-back" id="openCardBack">
+          ${bannerHtml}
+          <div class="card-body">
+            <div class="flip-back-bar" id="btnFlipBackToFront" title="Clique para voltar à pergunta">
+              <span><strong>Pergunta:</strong> ${escapeHtml(q.prompt).slice(0, 95)}${q.prompt.length > 95 ? '...' : ''}</span>
+              <span style="color:var(--primary-bright); font-weight:700; white-space:nowrap;">🔄 Ver frente</span>
+            </div>
+
+            <div id="userDraftEchoMount"></div>
+
+            <div class="open-answer-box">
+              <div style="font-size:0.76rem; text-transform:uppercase; letter-spacing:0.4px; color:var(--success); margin-bottom:5px; font-weight:800;">✅ Resposta-Chave (Memorize!)</div>
+              ${escapeHtml(q.answer)}
+            </div>
+
+            <div class="explanation-box">
+              <strong>Detalhamento:</strong><br/>${escapeHtml(q.explanation)}
+            </div>
+
+            <div class="tip-box">
+              <strong>💡 Dica AVANÇASP:</strong> ${escapeHtml(q.tip)}
+            </div>
+
+            ${diagHtml}
+
+            <div class="anki-prompt">Você acertou mentalmente? Avalie para agendar a repetição (Anki SM-2):</div>
+            <div class="anki-grid">
+              <button class="anki-btn anki-1" data-rate="1">1 • Errei / De novo<small>${prev.again}</small></button>
+              <button class="anki-btn anki-2" data-rate="2">2 • Difícil<small>${prev.hard}</small></button>
+              <button class="anki-btn anki-3" data-rate="3">3 • Bom<small>${prev.good}</small></button>
+              <button class="anki-btn anki-4" data-rate="4">4 • Fácil<small>${prev.easy}</small></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  `;
+
+  const draftEl = $('openDraftInput');
+  draftEl.addEventListener('click', (e) => e.stopPropagation());
+  draftEl.addEventListener('keydown', (e) => e.stopPropagation());
+
+  $('openCardFront').addEventListener('click', () => toggleOpenCardFlip(true));
+  $('btnFlipBackToFront').addEventListener('click', () => toggleOpenCardFlip(false));
+
+  document.querySelectorAll('#openCardBack .anki-btn').forEach((btn) => {
+    btn.addEventListener('click', () => recordAnkiRating(Number(btn.dataset.rate)));
+  });
+}
+
+function toggleOpenCardFlip(forceFlip) {
+  const card = $('openFlipCard');
+  if (!card) return;
+  const shouldFlip = typeof forceFlip === 'boolean' ? forceFlip : !card.classList.contains('is-flipped');
+  card.classList.toggle('is-flipped', shouldFlip);
+  state.session.revealed = shouldFlip;
+
+  if (shouldFlip) {
+    const draftVal = ($('openDraftInput')?.value || '').trim();
+    const mount = $('userDraftEchoMount');
+    if (mount) {
+      mount.innerHTML = draftVal
+        ? `<div class="user-draft-echo"><strong>📝 Sua resposta anotada:</strong><br/>${escapeHtml(draftVal)}</div>`
+        : '';
+    }
+    if (navigator.vibrate) navigator.vibrate(18);
+  }
 }
 
 function handleOptionSelect(chosenLetter) {
@@ -677,8 +858,11 @@ async function recordAnkiRating(rating) {
   const srs = sqlOne(`SELECT * FROM srs_state WHERE question_id = ?`, [qId]);
 
   const elapsedMs = Math.max(300, Date.now() - sess.cardStartTime);
-  const selected = sess.selectedOption || (rating >= 3 ? q.answer : 'FLIP');
-  const isCorrect = sess.selectedOption ? (sess.selectedOption === q.answer ? 1 : 0) : (rating >= 3 ? 1 : 0);
+  const isOpen = q.qtype === 'open';
+  const selected = isOpen ? 'OPEN' : (sess.selectedOption || (rating >= 3 ? q.answer : 'FLIP'));
+  const isCorrect = isOpen
+    ? (rating >= 3 ? 1 : 0)
+    : (sess.selectedOption ? (sess.selectedOption === q.answer ? 1 : 0) : (rating >= 3 ? 1 : 0));
 
   // SM-2 Spaced Repetition adapted for intense exam prep
   let ef = srs.ease_factor || 2.5;
@@ -1145,12 +1329,21 @@ function bindEvents() {
 
   // Dashboard buttons
   $('btnStartAnki').addEventListener('click', () => startAnkiSession('anki'));
+  $('btnStartOpen').addEventListener('click', () => startAnkiSession('open'));
   $('btnStartWeak').addEventListener('click', () => startAnkiSession('weak'));
   $('btnStartMock').addEventListener('click', () => startAnkiSession('mock'));
   $('btnStartFiltered').addEventListener('click', () => startAnkiSession('anki'));
   $('btnOpenReportsFromHome').addEventListener('click', () => switchView('reports'));
 
   // Filter chips
+  document.querySelectorAll('#typeChips .chip').forEach((chip) => {
+    chip.addEventListener('click', () => {
+      document.querySelectorAll('#typeChips .chip').forEach((c) => c.classList.remove('active'));
+      chip.classList.add('active');
+      state.filterType = chip.dataset.qtype;
+    });
+  });
+
   document.querySelectorAll('#levelChips .chip').forEach((chip) => {
     chip.addEventListener('click', () => {
       document.querySelectorAll('#levelChips .chip').forEach((c) => c.classList.remove('active'));
@@ -1173,7 +1366,15 @@ function bindEvents() {
   });
 
   // Study controls
-  $('btnFlipMode').addEventListener('click', () => revealCardAnswer(null));
+  $('btnFlipMode').addEventListener('click', () => {
+    const qId = state.session.queue[state.session.currentIndex];
+    const q = state.qMap.get(qId);
+    if (q && q.qtype === 'open') {
+      toggleOpenCardFlip();
+    } else {
+      revealCardAnswer(null);
+    }
+  });
   $('btnExitStudy').addEventListener('click', () => {
     clearInterval(state.session.timerInterval);
     state.session.active = false;
@@ -1209,14 +1410,22 @@ function bindEvents() {
     if (!$('view-study').classList.contains('active') || !state.session.active) return;
     if (['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) return;
     const key = e.key.toUpperCase();
+    const qId = state.session.queue[state.session.currentIndex];
+    const q = state.qMap.get(qId);
     if (!state.session.revealed) {
-      if (['A', 'B', 'C', 'D', 'E'].includes(key)) handleOptionSelect(key);
+      if (q && q.qtype !== 'open' && ['A', 'B', 'C', 'D', 'E'].includes(key)) handleOptionSelect(key);
       if (e.code === 'Space') {
         e.preventDefault();
-        revealCardAnswer(null);
+        if (q && q.qtype === 'open') toggleOpenCardFlip(true);
+        else revealCardAnswer(null);
       }
-    } else if (['1', '2', '3', '4'].includes(key)) {
-      recordAnkiRating(Number(key));
+    } else {
+      if (e.code === 'Space' && q && q.qtype === 'open') {
+        e.preventDefault();
+        toggleOpenCardFlip(false);
+      } else if (['1', '2', '3', '4'].includes(key)) {
+        recordAnkiRating(Number(key));
+      }
     }
   });
 }

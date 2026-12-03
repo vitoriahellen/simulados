@@ -629,3 +629,125 @@ body.light .bottom-nav { background: rgba(255, 255, 255, 0.96); }
 
 .muted { color: var(--text-muted); font-size: 0.85rem; }
 .hidden { display: none !important; }
+
+/* ==================== 3D FLIP FLASHCARD (PERGUNTAS ABERTAS) ==================== */
+.flip-scene {
+  perspective: 1400px;
+}
+.flip-card {
+  position: relative;
+  display: grid;
+  transform-style: preserve-3d;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.flip-card.is-flipped {
+  transform: rotateY(180deg);
+}
+.flip-face {
+  grid-area: 1 / 1;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.flip-front {
+  cursor: pointer;
+}
+.flip-front:hover {
+  border-color: var(--primary-bright);
+}
+.flip-card.is-flipped .flip-front {
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+  border: none;
+}
+.flip-back {
+  transform: rotateY(180deg);
+}
+.flip-card:not(.is-flipped) .flip-back {
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+  border: none;
+}
+
+.open-question-text {
+  font-size: 1.14rem;
+  font-weight: 700;
+  line-height: 1.48;
+  margin: 6px 0 16px 0;
+  white-space: pre-line;
+}
+.open-draft-input {
+  width: 100%;
+  min-height: 68px;
+  background: var(--bg-soft);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  margin-bottom: 14px;
+  resize: vertical;
+}
+.open-draft-input:focus {
+  outline: none;
+  border-color: var(--primary-bright);
+}
+.tap-to-flip-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 16px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.22), rgba(6, 182, 212, 0.22));
+  border: 1.5px dashed rgba(56, 189, 248, 0.6);
+  color: var(--primary-bright);
+  font-weight: 800;
+  font-size: 0.94rem;
+  text-align: center;
+}
+body.light .tap-to-flip-bar { color: #0369a1; }
+
+.open-answer-box {
+  background: rgba(16, 185, 129, 0.14);
+  border: 1.5px solid rgba(16, 185, 129, 0.45);
+  border-left: 5px solid var(--success);
+  border-radius: 14px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  font-size: 0.98rem;
+  font-weight: 600;
+  white-space: pre-line;
+}
+.user-draft-echo {
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--purple);
+  border-radius: 12px;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+  font-size: 0.87rem;
+  white-space: pre-line;
+}
+.flip-back-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 12px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+.flip-back-bar:hover { border-color: var(--primary-bright); }
+
