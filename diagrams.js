@@ -291,5 +291,75 @@ window.STUDY_DIAGRAMS = {
       <text x="418" y="68" text-anchor="middle" fill="#fde047" font-size="10">DENY sempre vence ALLOW!</text>
       <text x="418" y="86" text-anchor="middle" fill="#94a3b8" font-size="9.5">AD DS = Domínio, Kerberos/LDAP, OUs e GPOs</text>
     </svg>`
+  },
+  concordancia_pt: {
+    title: "Mapa Visual de Concordância (Anti-Erro AVANÇASP)",
+    svg: `<svg viewBox="0 0 560 116" xmlns="http://www.w3.org/2000/svg">
+      <rect x="10" y="10" width="264" height="96" rx="10" fill="rgba(239,68,68,0.14)" stroke="#f87171"/>
+      <text x="142" y="30" text-anchor="middle" fill="#f87171" font-size="11" font-weight="700">SEMPRE NO SINGULAR (Impessoais)</text>
+      <text x="142" y="50" text-anchor="middle" fill="#e2e8f0" font-size="10">✓ Deve HAVER vagas (auxiliar contagiado!)</text>
+      <text x="142" y="68" text-anchor="middle" fill="#e2e8f0" font-size="10">✓ FAZ dois anos · HOUVE falhas</text>
+      <text x="142" y="88" text-anchor="middle" fill="#fde047" font-size="10">✓ VTI + SE: Trata-se DE / Precisa-se DE</text>
+
+      <rect x="286" y="10" width="264" height="96" rx="10" fill="rgba(16,185,129,0.14)" stroke="#34d399"/>
+      <text x="418" y="30" text-anchor="middle" fill="#34d399" font-size="11" font-weight="700">CONCORDAM NORMALMENTE</text>
+      <text x="418" y="50" text-anchor="middle" fill="#e2e8f0" font-size="10">✓ Devem EXISTIR vagas · Alugam-se casas</text>
+      <text x="418" y="68" text-anchor="middle" fill="#e2e8f0" font-size="10">✓ Anexo / Mesmo / Próprio / Quite / Obrigado</text>
+      <text x="418" y="88" text-anchor="middle" fill="#cbd5e1" font-size="9.5">Invariáveis: meio (um pouco), menos, alerta</text>
+    </svg>`
+  },
+  sintaxe_pt: {
+    title: "Mapa Visual de Sintaxe, Pontuação e Próclise",
+    svg: `<svg viewBox="0 0 560 118" xmlns="http://www.w3.org/2000/svg">
+      <rect x="10" y="10" width="264" height="98" rx="10" fill="rgba(168,85,247,0.14)" stroke="#c084fc"/>
+      <text x="142" y="30" text-anchor="middle" fill="#c084fc" font-size="11" font-weight="700">ADJUNTO vs COMPLEMENTO NOMINAL</text>
+      <text x="142" y="50" text-anchor="middle" fill="#e2e8f0" font-size="10">Adjetivo/Advérbio → SEMPRE Compl. Nominal</text>
+      <text x="142" y="68" text-anchor="middle" fill="#e2e8f0" font-size="10">Abstrato + AGENTE = Adjunto Adnominal</text>
+      <text x="142" y="86" text-anchor="middle" fill="#fde047" font-size="10">Abstrato + PACIENTE = Compl. Nominal</text>
+
+      <rect x="286" y="10" width="264" height="98" rx="10" fill="rgba(56,189,248,0.14)" stroke="#38bdf8"/>
+      <text x="418" y="30" text-anchor="middle" fill="#38bdf8" font-size="11" font-weight="700">VÍRGULA &amp; PRÓCLISE</text>
+      <text x="418" y="50" text-anchor="middle" fill="#f87171" font-size="10" font-weight="700">✗ NUNCA vírgula entre Sujeito e Verbo!</text>
+      <text x="418" y="68" text-anchor="middle" fill="#e2e8f0" font-size="10">Adjetiva: SEM vírg. (parte) | COM (todos)</text>
+      <text x="418" y="86" text-anchor="middle" fill="#34d399" font-size="10">Ontem me disse ✓ | Ontem, disse-me ✓</text>
+    </svg>`
+  },
+  figuras_pt: {
+    title: "Mapa Visual das Figuras de Linguagem (AVANÇASP)",
+    svg: `<svg viewBox="0 0 560 114" xmlns="http://www.w3.org/2000/svg">
+      <rect x="10" y="10" width="174" height="94" rx="10" fill="rgba(56,189,248,0.14)" stroke="#38bdf8"/>
+      <text x="97" y="30" text-anchor="middle" fill="#38bdf8" font-size="10.5" font-weight="700">PALAVRAS</text>
+      <text x="97" y="50" text-anchor="middle" fill="#e2e8f0" font-size="9.5">Metáfora: comparação</text>
+      <text x="97" y="68" text-anchor="middle" fill="#e2e8f0" font-size="9.5">Metonímia: ler Machado</text>
+      <text x="97" y="86" text-anchor="middle" fill="#fde047" font-size="9.5">Catacrese: pé da mesa</text>
+
+      <rect x="193" y="10" width="174" height="94" rx="10" fill="rgba(168,85,247,0.14)" stroke="#c084fc"/>
+      <text x="280" y="30" text-anchor="middle" fill="#c084fc" font-size="10.5" font-weight="700">PENSAMENTO</text>
+      <text x="280" y="50" text-anchor="middle" fill="#e2e8f0" font-size="9.5">Eufemismo: suavizar</text>
+      <text x="280" y="68" text-anchor="middle" fill="#e2e8f0" font-size="9.5">Antítese ≠ Paradoxo</text>
+      <text x="280" y="86" text-anchor="middle" fill="#fde047" font-size="9.5">Sinestesia: 5 sentidos</text>
+
+      <rect x="376" y="10" width="174" height="94" rx="10" fill="rgba(16,185,129,0.14)" stroke="#34d399"/>
+      <text x="463" y="30" text-anchor="middle" fill="#34d399" font-size="10.5" font-weight="700">SINTAXE</text>
+      <text x="463" y="50" text-anchor="middle" fill="#e2e8f0" font-size="9.5">Elipse: termo oculto</text>
+      <text x="463" y="68" text-anchor="middle" fill="#e2e8f0" font-size="9.5">Zeugma: já citado antes</text>
+      <text x="463" y="86" text-anchor="middle" fill="#fde047" font-size="9.5">Anáfora: repete início</text>
+    </svg>`
+  },
+  ortografia_pt: {
+    title: "Ortografia, 4 Porquês & Acentos Diferenciais",
+    svg: `<svg viewBox="0 0 560 116" xmlns="http://www.w3.org/2000/svg">
+      <rect x="10" y="10" width="264" height="96" rx="10" fill="rgba(245,158,11,0.14)" stroke="#fbbf24"/>
+      <text x="142" y="30" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="700">OS 4 PORQUÊS</text>
+      <text x="142" y="49" text-anchor="middle" fill="#e2e8f0" font-size="9.8">por que = por qual motivo / pelo qual</text>
+      <text x="142" y="66" text-anchor="middle" fill="#e2e8f0" font-size="9.8">porque = pois (explicação)</text>
+      <text x="142" y="83" text-anchor="middle" fill="#e2e8f0" font-size="9.8">por quê = fim de frase | o porquê = subst.</text>
+
+      <rect x="286" y="10" width="264" height="96" rx="10" fill="rgba(16,185,129,0.14)" stroke="#34d399"/>
+      <text x="418" y="30" text-anchor="middle" fill="#34d399" font-size="11" font-weight="700">ACENTOS &amp; PARES CAMPEÕES</text>
+      <text x="418" y="49" text-anchor="middle" fill="#e2e8f0" font-size="9.8">Ele contém (sing.) / Eles contêm (plural)</text>
+      <text x="418" y="66" text-anchor="middle" fill="#e2e8f0" font-size="9.8">Mal↔Bem · Mau↔Bom · A fim de = para</text>
+      <text x="418" y="83" text-anchor="middle" fill="#fde047" font-size="9.8">Pôde (passado) · Pôr (verbo) · Têm/Vêm</text>
+    </svg>`
   }
 };

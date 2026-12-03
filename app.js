@@ -389,6 +389,26 @@ function buildQueue(mode, extra = {}) {
        ORDER BY (s.lapses * 3 + s.total_wrong * 2) DESC, CASE WHEN s.status = 'new' THEN 1 ELSE 0 END DESC, q.id ASC`,
       [extra.category]
     );
+  } else if (mode === 'open_portugues') {
+    const clauses = [`q.qtype = 'open'`, `q.discipline = 'Língua Portuguesa'`];
+    const params = [];
+    if (state.filterLevel !== 'all') {
+      clauses.push(`q.difficulty = ?`);
+      params.push(state.filterLevel);
+    }
+    rows = sqlAll(
+      `SELECT q.id
+       FROM questions q
+       JOIN srs_state s ON s.question_id = q.id
+       WHERE ${clauses.join(' AND ')}
+       ORDER BY
+         CASE WHEN s.status = 'learning' THEN 0
+              WHEN s.due_at IS NOT NULL AND s.due_at <= ? THEN 1
+              WHEN s.status = 'new' THEN 2
+              ELSE 3 END,
+         s.lapses DESC, q.id ASC`,
+      [...params, now]
+    );
   } else if (mode === 'open') {
     const clauses = [`q.qtype = 'open'`];
     const params = [];
@@ -488,6 +508,7 @@ function startAnkiSession(mode, extra = {}) {
   }
 
   let label = '⚡ Revisão Inteligente (Anki)';
+  if (mode === 'open_portugues') label = '📘 Reforço Português — 42 Flashcards Abertos';
   if (mode === 'open') label = '🃏 Perguntas Abertas (Clique p/ Virar)';
   if (mode === 'weak') label = '🔥 Treino Intensivo de Falhas';
   if (mode === 'mock') label = `⏱️ Simulado 50q (${state.filterSim === 'all' || state.filterSim === '0' ? 'Aleatório' : 'Simulado 0' + state.filterSim})`;
@@ -1329,6 +1350,7 @@ function bindEvents() {
 
   // Dashboard buttons
   $('btnStartAnki').addEventListener('click', () => startAnkiSession('anki'));
+  $('btnStartPortOpen').addEventListener('click', () => startAnkiSession('open_portugues'));
   $('btnStartOpen').addEventListener('click', () => startAnkiSession('open'));
   $('btnStartWeak').addEventListener('click', () => startAnkiSession('weak'));
   $('btnStartMock').addEventListener('click', () => startAnkiSession('mock'));
