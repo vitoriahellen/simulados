@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="108" fill="#0f172a"/>
+  <rect x="14" y="14" width="484" height="484" rx="96" fill="#172554" stroke="#38bdf8" stroke-width="6"/>
+  <!-- Decorative glow circles -->
+  <circle cx="110" cy="110" r="70" fill="#1d4ed8" opacity="0.35"/>
+  <circle cx="410" cy="410" r="85" fill="#0891b2" opacity="0.35"/>
+  <!-- Back layered flashcard -->
+  <rect x="88" y="132" width="286" height="214" rx="28" fill="#1d4ed8" transform="rotate(-10 231 239)"/>
+  <!-- Middle layered flashcard -->
+  <rect x="110" y="148" width="288" height="216" rx="28" fill="#06b6d4" transform="rotate(-4 254 256)"/>
+  <!-- Front flashcard -->
+  <rect x="126" y="168" width="290" height="218" rx="28" fill="#f8fafc"/>
+  <!-- Code/SQL bars inside card -->
+  <rect x="162" y="206" width="132" height="20" rx="10" fill="#1e3a8a"/>
+  <rect x="162" y="244" width="212" height="14" rx="7" fill="#64748b"/>
+  <rect x="162" y="272" width="172" height="14" rx="7" fill="#94a3b8"/>
+  <!-- Anki 4 difficulty dots -->
+  <circle cx="176" cy="332" r="13" fill="#ef4444"/>
+  <circle cx="216" cy="332" r="13" fill="#f59e0b"/>
+  <circle cx="256" cy="332" r="13" fill="#10b981"/>
+  <circle cx="296" cy="332" r="13" fill="#06b6d4"/>
+  <!-- Lightning badge -->
+  <circle cx="384" cy="148" r="58" fill="#0f172a" stroke="#38bdf8" stroke-width="8"/>
+  <polygon points="392,106 354,154 380,154 370,192 412,140 386,140" fill="#facc15"/>
+</svg>
